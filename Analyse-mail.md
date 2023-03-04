@@ -1,3 +1,7 @@
+Julien Claerhout - 2TL2-3
+
+***
+
 # 1. Fonctionnalités et demandes liée au service 
 
 L'entreprise désire avoir un serveur mail et disposer de trois types d'adresse mail. Chaque email aura un but précis et sera si besoin redirigé vers le bon service.  
@@ -34,3 +38,6 @@ Pour l'aspect sécurité, le protocol S/MIME est idéal. Il permet de chiffrer l
 ### Présentation du choix et justification de la solution sélectionnée  
 
 # 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.  
+
+# Sources
+[S/MIME](https://learn.microsoft.com/fr-fr/exchange/policy-and-compliance/smime/smime?view=exchserver-2019)
