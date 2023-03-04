@@ -25,9 +25,9 @@ Pour l'aspect sécurité, le protocol S/MIME est idéal. Il permet de chiffrer l
 
 # 3. Choix architecturaux 
 
-### Discussion des alternatives possibles  
+### Alternatives possibles  
 [Gestion des identités utilisateurs, stockage des boites mails, ...]  
-### Justification du choix posé  
+### Justification du choix 
 ### Traduction du choix d'architecture en schéma réseau  
 
 # 4. Solutions logicielles  
@@ -40,4 +40,6 @@ Pour l'aspect sécurité, le protocol S/MIME est idéal. Il permet de chiffrer l
 # 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.  
 
 # Sources
-[S/MIME](https://learn.microsoft.com/fr-fr/exchange/policy-and-compliance/smime/smime?view=exchserver-2019)
+[SMTP wikipédia](https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol)  
+[POP/IMAP](https://support.microsoft.com/fr-fr/office/que-sont-les-protocoles-pop-et-imap-ca2c5799-49f9-4079-aefe-ddca85d5b1c9)  
+[S/MIME](https://learn.microsoft.com/fr-fr/exchange/policy-and-compliance/smime/smime?view=exchserver-2019)  
