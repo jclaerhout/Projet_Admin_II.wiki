@@ -26,7 +26,49 @@ Pour l'aspect sécurité, le protocol S/MIME est idéal. Il permet de chiffrer l
 # 3. Choix architecturaux 
 
 ### Alternatives possibles  
-[Gestion des identités utilisateurs, stockage des boites mails, ...]  
+
+**Serveur SMTP possible:** Sendmail, Postfix ou Exim.   
+
+1. **Sendmail**  
+
+Ce MTA est installé par défaut sur la plupart des systèmes Unix mais c'est une solution vieillissante.  
+En effet, Sendmail pourrait disparaître dans les prochaines années. Sa part de marché a considérablement chuté depuis 1996, 80% des serveurs de messageries publics l'utilisent à cette époque pour plus que quelque 4% de nos jours.  
+
+|Avantages|Inconvénients|
+|-------------------------|-------------------------|
+|Configuration impressionnante|Mécanismes de sécurité faibles|
+|Très portable|La personnalisation peut être difficile|
+|Flexibilité considérable|  
+
+Malheureusement, Sendmail ne peut rivaliser avec Postfix ou Exim dans aucun domaine. Aucune raison évidente ne justifie l'installation de ce MTA.
+
+2. **Postfix**  
+
+Postfix a été créé comme alternative à Sendmail. Il vise à être plus performant en terme de rapidité, de sécurité et facilité d’administration.
+Il propose une multitude d'options, de fonctions et de paramètres, avec un design centré sur la sécurité. Il dispose d'un gestionnaire de files d'attente central (contrairement à Exim) et est capable de gérer les files d'attente à un niveau plus élevé et à une vitesse plus impressionnante.
+
+|Avantages|Inconvénients|
+|-------------------------|-------------------------|
+|Orienté sécurité|Difficile à personnaliser|
+|Bonne documentation accessible facilement|
+|Compatible avec Sendmail|
+|Vitesse de mis en file d'attente élevée|
+|Configuration simple|
+
+3. **Exim**  
+
+Exim dispose de fonctionnalités d'intégration exceptionnelles et peut fournir aux administrateurs système ce dont ils ont besoin. Il est capable de prendre en charge la plupart des fonctionnalités MTA et va également avec cPanel, qui est l'un des panneaux de contrôle les plus connus et les plus utilisés disponibles pour les propriétaires de domaine.
+
+|Avantages|Inconvénients|
+|-------------------------|-------------------------|
+|Compatible avec Sendmail|Peut être compliqué à prendre en main|
+|Grande communauté|La vitesse de mise en file d'attente peut être lente|
+|Prise en charge de cPanel|L'architecture est monolithique|
+|Belle évolutivité|
+|Configuration flexible|
+
+Développé pour fonctionner uniquement sur un système d'exploitation Unix.  
+ 
 ### Justification du choix 
 ### Traduction du choix d'architecture en schéma réseau  
 
