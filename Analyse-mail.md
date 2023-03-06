@@ -20,7 +20,8 @@ Mise en place d'un service mail :
 * Un serveur SMTP -> pour les échanges de mails.
 * Un serveur POP/IMAP -> pour le téléchargement et la consultation de mails.
 
-Pour l'aspect sécurité, le protocol S/MIME est idéal. Il permet de chiffrer les courriers électroniques et les signer numériquement.
+Pour l'aspect sécurité, le protocol S/MIME est idéal. Il permet de chiffrer les courriers électroniques et les signer numériquement.  
+Pour finir, il sera nécessaire d'utiliser un logiciel de filtrage pour vérifier la comformité des mails.(SpamAssassin)
 
 
 # 3. Choix architecturaux 
@@ -88,11 +89,12 @@ Serveur d’agent de transfert de courrier qui fournit des services telles que :
 * **Choix SMTP:**  
 
 Nous avons choisis d'utiliser Postfix car il est très répandu et il possède une large documentation. De plus, il a plus d'avantages que d'inconvénients et il est bon dans beaucoup de domaines.  
-Sa plus grosse qualité est son orientation sur la sécurité et la fiabilité.  
+Sa plus grosse qualité est son orientation sur la sécurité et la fiabilité.  De plus, nous le connaissons déjà partiellement grâce au cours d'Admin I.
 
 * **Choix POP/IMAP:**  
 
-Nous avons choisi d'utiliser Dovecot car il est également très répandu et possède une documentation correcte. Il possède de nombreuses qualités décrites ci-dessus.
+Nous avons choisi d'utiliser Dovecot car il est également très répandu et possède une documentation correcte. Il possède de nombreuses qualités décrites ci-dessus.  
+SpamAssassin n'est pas inclut dans la configuration de base mais il est facilement installable.
 
 * **Pour conclure ce point:**
 
