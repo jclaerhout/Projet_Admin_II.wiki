@@ -50,7 +50,7 @@ L'hébergement web est très énergievore, entre l'hébergement en lui même, le
 # les deux meilleurs hébergeurs verts actuel
 
 1. **PlanetHoster**      
-Actuellement le meilleur sur le marché français en therme de performance et de et d'écologie.
+Actuellement le meilleur sur le marché français en therme de performance et d'écologie.
 
 Points positif :    
 - Le DataCenter Canadien et le système de refroidissement est alimenté à 100% grâce à un barrage hydraulique et le DataCenter Français ne tourne qu'avec des énergie renouvelables.
