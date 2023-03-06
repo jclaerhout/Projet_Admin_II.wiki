@@ -43,7 +43,7 @@ L'hébergement web est très énergievore, entre l'hébergement en lui même, le
 
 # les deux meilleurs hébergeurs verts actuel
 
-**PlanetHoster**
+**PlanetHoster**   
 Actuellement le meilleur sur le marché français en therme de performance et de et d'écologie.
 
 Points positif :    
@@ -54,7 +54,7 @@ Points négatif :
 - Ne répond pas à tous les besoins car ne propose que deux variétés d'offres
 - N'a pas un prix d'entrée aussi attractif que ses concurrents.
 
-**Infomaniak**   
+**Infomaniak**      
 C'est l'un des meilleurs hébergements web suisse qui prend énormément d'engagement vert.
 
 Points positif :   
@@ -62,6 +62,10 @@ Points positif :
 - Les dataCenter utilisent l'air extérieur pour le refroidissement
 - Compensation à 200% des émissions de CO2
 - Certification ISO 50001 sur le Management de l’énergie
+
+Points négatif :   
+- Optimisé World Press et Thème Word Press offert (Ce n'est pas le cas de notre client qui va payer pour des fonctionnalités qu'il n'utilisera pas.
+- Nombre de visiteur mensuels limité
 
 
 # Choix de la technologies
