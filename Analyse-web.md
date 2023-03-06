@@ -31,11 +31,28 @@ Serveur web open source populaire qui inclut également un serveur proxy IMAP/PO
 Lighttpd Web Server est gratuit et opensource qui est spécifiquement utile pour les applications qui nécessitent une grande rapidité. C'est un serveur très économique en ressources. Utilisé nativement sous Linux/Unix mais peut aussi être installé sous Windows.
 
 # Comparation des différents choix
+
 Choix | Avantages | Inconvénients 
 --- | ------------- | ----------
 APACHE Web Server | Stable/Fiable/Déploie régulièrement des MAJ/Large communauté et donc large documentation | Problème lors d'un trafic trop élevé/La sur-configuration peut mener à des failles de sécurités
 NGINX | Le plus fiable en therme d'évolutivité et de vitesse/Traite de nombreuses requêtes simultanément(architecture asynchrone et événementielle)/Bonne gestion de l'évolution du trafic | Peu d’hébergeurs offrent la prise en charge de Nginx/Communauté moins développée et donc faible documentation/Une moins bonne option pour servir du contenu dynamique
 Lighttpd Web Server | Faible consommation de la RAM donc plus efficace/Possède de nombreuses fonctionnalitées | Faible communauté et donc faible documentation/Manque de modules personnalisables et de fonctionnalités avancés/Faible performances pour des sites à plus large trafic
+
+# Qu'est ce que le Green Web Hosting ?
+L'hébergement web est très énergievore, entre l'hébergement en lui même, le système de refroidissement, les sécurités 24/7... et tout cela à un impact négatif sur l'environnement. Le Green Web Hosting à pour but de trouver des sources d'énergies renouvelable pour alimenter les data center.
+
+# les deux meilleurs hébergeurs verts actuel
+
+* PlanetHoster
+Actuellement le meilleur sur le marché français en therme de performance et de et d'écologie.
+
+Points positif : 
+Le DataCenter Canadien et le système de refroidissement est alimenté à 100% grâce à un barrage hydraulique et le DataCenter Français ne tourne qu'avec des énergie renouvelables.
+Dans les bureaux, l'entreprise tente également de réduire son impact environnemental.
+
+Points négatif : 
+Ne répond pas à tous les besoins car ne propose que deux variétés d'offres
+N'a pas un prix d'entrée aussi attractif que ses concurrents.
 
 # Choix de la technologies
 
