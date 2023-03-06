@@ -100,6 +100,10 @@ Nous avons fait ces choix principalement parce que l'association de ces deux ser
 
 ### Traduction du choix d'architecture en schéma réseau  
 
+![Schéma mail](https://user-images.githubusercontent.com/115146900/223083399-333d5042-5dd1-4ed1-9883-32529e4c5154.png)  
+
+Le service mail doit être accessible depuis l'intérieur de l'entreprise, en déplacement et depuis le domicile des employés(depuis n'importe ou). Il faut donc placer le serveur mail dans la DMZ du réseau.
+
 # 4. Solutions logicielles  
 
 ### Détermination des critères de choix en regard de la demande du client  
