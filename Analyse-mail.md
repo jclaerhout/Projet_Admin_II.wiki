@@ -92,11 +92,11 @@ Sa plus grosse qualité est son orientation sur la sécurité et la fiabilité.
 
 * **Choix POP/IMAP:**  
 
-Nous avons choisis d'utiliser Dovecot car il est également très répandu et possède une documentation correcte. Il possède de nombreuses qualités décreti ci-dessus.
+Nous avons choisi d'utiliser Dovecot car il est également très répandu et possède une documentation correcte. Il possède de nombreuses qualités décrites ci-dessus.
 
 * **Pour conclure ce point:**
 
-Nous avons fait ces choix surtout car la combinaison des ces deux serveurs permettent un service mail complet remplissant les attentes et besoins du client WoodyToys. En effet, SMTP pour la transmission des mails avec Postfix et POP pour le téléchargement en local avec IMAP pour la consultation en utilisant Dovecot.
+Nous avons fait ces choix principalement parce que l'association de ces deux serveurs permet un service de mail complet répondant aux attentes et aux besoins du client WoodyToys. En effet, SMTP pour la transmission des mails avec Postfix et POP pour le téléchargement en local avec IMAP pour la consultation en utilisant Dovecot.
 
 ### Traduction du choix d'architecture en schéma réseau  
 
