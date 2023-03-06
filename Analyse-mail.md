@@ -27,7 +27,7 @@ Pour l'aspect sécurité, le protocol S/MIME est idéal. Il permet de chiffrer l
 
 ### Alternatives possibles  
 
-**Serveur SMTP possible:** Sendmail, Postfix ou Exim.   
+**Solutions SMTP possible:** Sendmail, Postfix ou Exim.   
 
 1. **Sendmail**  
 
@@ -68,6 +68,20 @@ Exim dispose de fonctionnalités d'intégration exceptionnelles et peut fournir 
 |Configuration flexible|
 
 Développé pour fonctionner uniquement sur un système d'exploitation Unix.  
+
+**Solution POP/IMAP possible:** Dovecot, Cyrus ou Courrier Mail Server.  
+
+1. **Dovecot**  
+
+Serveur de messagerie IMAP et POP3 open source pour les systèmes UNIX, orienté sécurité. Très bon choix pour les petites et les grandes installations. Il est rapide, simple à installer, ne nécessite aucune administration spéciale et utilise très peu de mémoire.
+
+2. **Cyrus**
+
+Cyrus est un serveur de courriel (MDA) créé dans le but d'optimiser la fiabilité et l'évolutivité, principalement utilisé pour la gestion de très grandes quantités de comptes de courriel.
+
+3. **Courrier mail server**  
+
+Serveur d’agent de transfert de courrier qui fournit des services telles que : ESMTP, IMAP, POP3, SMAP, webmail et liste de diffusion avec des composants individuels. Il est surtout connu pour son composant serveur IMAP.
  
 ### Justification du choix 
 ### Traduction du choix d'architecture en schéma réseau  
@@ -85,3 +99,6 @@ Développé pour fonctionner uniquement sur un système d'exploitation Unix.
 [SMTP wikipédia](https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol)  
 [POP/IMAP](https://support.microsoft.com/fr-fr/office/que-sont-les-protocoles-pop-et-imap-ca2c5799-49f9-4079-aefe-ddca85d5b1c9)  
 [S/MIME](https://learn.microsoft.com/fr-fr/exchange/policy-and-compliance/smime/smime?view=exchserver-2019)  
+[Dovecot](https://stackshare.io/dovecot)
+[Courrier Mail server](https://stackshare.io/courier-mail-server)
+[Cyrus](https://doc.ubuntu-fr.org/cyrus)  
