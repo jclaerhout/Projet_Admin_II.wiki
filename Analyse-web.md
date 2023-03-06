@@ -93,16 +93,16 @@ Les deux sites doivent se trouver dans la DMZ pour pouvoir être accessible depu
 
 # Sources :   
 
-NGINX : https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/
-Apache Web Server : https://www.sumologic.com/blog/apache-web-server-introduction/
-Lighttpd Web Server : https://www.elegantthemes.com/blog/wordpress/lighttpd-web-server
-NGINX VS Apache Web Server : https://www.hostinger.com/tutorials/nginx-vs-apache-what-to-use/
-Comparatif global : https://detechter.com/the-battle-of-the-web-servers-apache-vs-nginx-vs-lighttpd-2/
-Statistiques des 3 Web servers : https://w3techs.com/technologies/comparison/ws-apache,ws-lighttpd,ws-nginx
-PlanetHoster(1) : https://www.leptidigital.fr/hebergement-web/alternative-planethoster-29355/
-PlanetHoster(2) : https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/
-Infomaniak(1) : https://lesmakers.fr/infomaniak/
-Infomaniak(2) : https://www.infomaniak.com/fr/support/faq/2103/quel-est-le-role-dun-hebergeur-comme-infomaniak
+NGINX : https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/   
+Apache Web Server : https://www.sumologic.com/blog/apache-web-server-introduction/   
+Lighttpd Web Server : https://www.elegantthemes.com/blog/wordpress/lighttpd-web-server   
+NGINX VS Apache Web Server : https://www.hostinger.com/tutorials/nginx-vs-apache-what-to-use/   
+Comparatif global : https://detechter.com/the-battle-of-the-web-servers-apache-vs-nginx-vs-lighttpd-2/   
+Statistiques des 3 Web servers : https://w3techs.com/technologies/comparison/ws-apache,ws-lighttpd,ws-nginx   
+PlanetHoster(1) : https://www.leptidigital.fr/hebergement-web/alternative-planethoster-29355/   
+PlanetHoster(2) : https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/   
+Infomaniak(1) : https://lesmakers.fr/infomaniak/   
+Infomaniak(2) : https://www.infomaniak.com/fr/support/faq/2103/quel-est-le-role-dun-hebergeur-comme-infomaniak   
 
 
 
