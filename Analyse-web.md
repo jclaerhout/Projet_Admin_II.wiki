@@ -30,6 +30,8 @@ Serveur web open source populaire qui inclut également un serveur proxy IMAP/PO
 
 Lighttpd Web Server est gratuit et opensource qui est spécifiquement utile pour les applications qui nécessitent une grande rapidité. C'est un serveur très économique en ressources. Utilisé nativement sous Linux/Unix mais peut aussi être installé sous Windows.
 
+***
+
 # Comparation des différents choix
 
 Choix | Avantages | Inconvénients 
@@ -38,8 +40,12 @@ APACHE Web Server | Stable/Fiable/Déploie régulièrement des MAJ/Large communa
 NGINX | Le plus fiable en therme d'évolutivité et de vitesse/Traite de nombreuses requêtes simultanément(architecture asynchrone et événementielle)/Bonne gestion de l'évolution du trafic | Peu d’hébergeurs offrent la prise en charge de Nginx/Communauté moins développée et donc faible documentation/Une moins bonne option pour servir du contenu dynamique
 Lighttpd Web Server | Faible consommation de la RAM donc plus efficace/Possède de nombreuses fonctionnalitées | Faible communauté et donc faible documentation/Manque de modules personnalisables et de fonctionnalités avancés/Faible performances pour des sites à plus large trafic
 
+***
+
 # Qu'est ce que le Green Web Hosting ?
 L'hébergement web est très énergievore, entre l'hébergement en lui même, le système de refroidissement, les sécurités 24/7... et tout cela à un impact négatif sur l'environnement. Le Green Web Hosting à pour but de trouver des sources d'énergies renouvelable pour alimenter les data center.
+
+***
 
 # les deux meilleurs hébergeurs verts actuel
 
@@ -67,6 +73,7 @@ Points négatif :
 - Optimisé World Press et Thème Word Press offert (Ce n'est pas le cas de notre client qui va payer pour des fonctionnalités qu'il n'utilisera pas.
 - Nombre de visiteur mensuels limité
 
+***
 
 # Choix de la technologies
 
@@ -75,6 +82,8 @@ Points négatif :
 Nous avons décider d'utiliser Apache Web Server pour notre serveur web car en plus d'être le serveur web le plus utilisé dans le monde c'est un open source ce qui réduira grandement le coût du développement. Apache est aussi connu pour sa stabilité et sa fiabilité. En raison de sa grande utilisation, il déploie régulièrement des mises à jours et des correctifs de sécurité mais possède également une grande communauté ce qui facilite l'accès à la documentation. Il fonctionne tout aussi bien sur Windows que sur Unix (nous sommes sous Unix dans notre cas).
 
 Malgré tous ces points positifs Apache a deux désavantages qui auront peu d'impacts sur le projet. Il rencontre quelques soucis lors d'un trafic très élevé sur le site web, mais dans notre cas, le trafic ne sera pas aussi important que pour générer un tel problème. Et enfin, Apache possède tellement d'options de configuration, qu'une sur-configuration pourrait mener à des failles dans la sécurité. Nous tâcherons de limiter nos configuration au nécessaire pour éviter ce problème. Enfin, Apache Web Server dispose d'une configuration pour gérer un serveur reverse-proxy qui devra être placé en frontal du serveur web afin d'optimiser la sécurité sur celui-ci étant donné que des accès depuis l'extérieur seront fréquents sur les sites web de l'entreprise.
+
+***
 
 # Intégration du service
 
