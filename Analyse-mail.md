@@ -105,10 +105,28 @@ Nous avons fait ces choix principalement parce que l'association de ces deux ser
 
 Le service mail doit être accessible depuis l'intérieur de l'entreprise, en déplacement et depuis le domicile des employés(depuis n'importe ou). Il faut donc placer le serveur mail dans la DMZ du réseau.
 
-# 4. Solutions logicielles  
+# 4. Solutions logicielles mail  
 
 ### Détermination des critères de choix en regard de la demande du client  
+
+Suite à la demande du client, il nous faut un logiciel de gestion complète des protocoles SMTP et POP/IMAP.
+
 ### Identification des solutions possibles  
+
+1. **AlternC**
+
+Ensemble de logiciels libres permettant la gestion d'hébergements mutualisés sous licence GPL v2+. Son avantage est qu'il possède une interface utilisateur très simple à prendre en main tout en possédant des fonctionnalités avancées.
+
+2. **BlueMind**
+
+Suite de logicielle libre de messagerie d’entreprise, d’agendas, carnet de contact, drive, téléphone IP, de travail collaboratif et autres. L’utilisation, l’installation et la gestion dans le temps sont très simples quel que soit votre nombre d’utilisateurs. Possède une documentation accessible et bien rédigée.
+
+3. **OBM**
+
+4. **Posteo**
+
+5. **Zimbra**
+
 ### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés  
 ### Présentation du choix et justification de la solution sélectionnée  
 
@@ -123,3 +141,8 @@ Documentation Exim : https://fr.wikipedia.org/wiki/Exim
 Qu'est ce que Dovecot ? https://stackshare.io/dovecot  
 Qu'est ce que Courrier Mail server ? https://stackshare.io/courier-mail-server  
 Qu'est ce que Cyrus ? https://doc.ubuntu-fr.org/cyrus  
+Explication fonctionnement serveurs mail + solutions architecture et logiciel : https://fr.wikipedia.org/wiki/Serveur_de_messagerie_%C3%A9lectronique  
+Pourquoi choisir BlueMind ? https://www.bluemind.net/produit/  
+Documentation BlueMind : https://forge.bluemind.net/confluence/display/BM4/Documentation+BlueMind  
+
+
