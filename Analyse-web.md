@@ -17,7 +17,7 @@ Site de vente en ligne qui doit être uniquement accessible aux revendeurs poten
 
 ***
 
-# Solutions Possibles
+# Choix architecturaux
  
 * APACHE Web Server
 
