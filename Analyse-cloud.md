@@ -10,8 +10,8 @@ Le Containers as a Service (CaaS) est un service basé dans le cloud qui permet 
 ## Justification du choix posé
 Alternatives | Avantages | Inconvénients 
 --- | ------------- | ----------
-VPS | Haute sécurité/Évolutif[3]  | Couteux/Mise à l'échelle difficile
-CAAS | Portabilité/Évolutivité/Maintenance simplifiée/Rapide & facile à déployer[4] | Intégration avec des ressources externes complexe/Sécurité difficile à intégrer[5]
+VPS | Haute sécurité/Évolutif [3]  | Couteux/Mise à l'échelle difficile
+CAAS | Portabilité/Évolutivité/Maintenance simplifiée/Rapide & facile à déployer [4] | Intégration avec des ressources externes complexe/Sécurité difficile à intégrer [5]
 
 ## Traduction du choix d'architecture en schéma réseau
 
