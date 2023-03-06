@@ -42,12 +42,9 @@ Nous avons choisit de nous diriger vers une solution d'hébergement VPS car la s
 ### 5. Google Compute Engine (GCE): 
 "Google Compute Engine est un produit d'infrastructure en tant que service (IaaS) de Google Cloud. Il fournit aux machines virtuelles une infrastructure neutre en carbone qui s'exécute sur les mêmes centres de données que Google lui-même utilise." [10]
 
-
-## Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
-
-
 ## Présentation du choix et justification de la solution sélectionnée
 
+Pour la réalisation du projet nous avons choisit de prendre About Microsoft Azure
 
 # Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 # Bibliographie
@@ -73,11 +70,3 @@ Traduit de l'anglais:
 [9] https://www.trustradius.com/products/microsoft-azure/reviews#features-scorecard
 
 [10] https://www.trustradius.com/products/google-compute-engine/reviews#features-scorecard
-
-
-
-
-
-
-
-
