@@ -6,13 +6,13 @@ Maxence Demaiffe 2TL2-3
 Le client souhaite 3 sites web différents :
 * Outil ERP web
 
-Un logiciel professionnel permettant de gérer un ensemble de processus au sein de l'entreprise afin de gérer plusieurs fonctions de gestion. Ce progiciel doit uniquement être accessible sur le réseau interne de l'entreprise. (Concerne les services internes)
+Un logiciel professionnel permettant de gérer un ensemble de processus au sein de l'entreprise afin de gérer plusieurs fonctions de gestion. Ce logiciel doit uniquement être accessible sur le réseau interne de l'entreprise.
 * Site web vitrine de leurs produits ([www.woodytoys.be](http://www.woodytoys.be/))
 
-Site web qui servira pour toutes les personnes qui tentent d'accéder au site de l'entreprise afin de voir les produits qu'ils proposent. Ce site est uniquement statique et dispose d'un code préexistant en HTML/CSS.
+Site web qui servira pour toutes les personnes qui tentent d'accéder au site de l'entreprise afin de voir les produits qu'ils proposent.
 
 * Site de vente en ligne B2B (b2b.woodytoys.be)
-Site de vente en ligne qui doit être uniquement accessible aux revendeurs potentiels. Ce site est dynamique et possède également un code préexistant en PHP/MySQL
+Site de vente en ligne qui doit être uniquement accessible aux revendeurs potentiels.
 
 ***
 
@@ -55,7 +55,7 @@ Points négatif :
 - Ne répond pas à tous les besoins car ne propose que deux variétés d'offres
 - N'a pas un prix d'entrée aussi attractif que ses concurrents.
 
-1. **Infomaniak**         
+2. **Infomaniak**         
 C'est l'un des meilleurs hébergements web suisse qui prend énormément d'engagement vert.
 
 Points positif :   
@@ -95,7 +95,8 @@ Comparatif global : https://detechter.com/the-battle-of-the-web-servers-apache-v
 PlanetHoster(1) : https://www.leptidigital.fr/hebergement-web/alternative-planethoster-29355/   
 PlanetHoster(2) : https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/   
 Infomaniak(1) : https://lesmakers.fr/infomaniak/   
-Infomaniak(2) : https://www.infomaniak.com/fr/support/faq/2103/quel-est-le-role-dun-hebergeur-comme-infomaniak   
+Infomaniak(2) : https://www.infomaniak.com/fr/support/faq/2103/quel-est-le-role-dun-hebergeur-comme-infomaniak
+Comparaison Green Web Hosting : https://www.journaldugeek.com/hebergeur/ecologique/      
 
 
 
