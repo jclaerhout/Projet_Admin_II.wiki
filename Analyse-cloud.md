@@ -44,9 +44,8 @@ Nous avons choisit de nous diriger vers une solution d'hébergement VPS car la s
 
 ## Présentation du choix et justification de la solution sélectionnée
 
-Pour la réalisation du projet nous avons choisit de prendre About Microsoft Azure
+Pour la réalisation du projet nous avons choisit de prendre Microsoft Azure
 
-# Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 # Bibliographie
 
 [1] https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel
@@ -65,8 +64,8 @@ Traduit de l'anglais:
 
 [7] https://www.trustradius.com/products/ovhcloud-public-cloud/reviews
 
-[8] https://www.trustradius.com/products/amazon-elastic-compute-cloud-ec2/reviews#overview
+[8] https://www.trustradius.com/products/amazon-elastic-compute-cloud-ec2/reviews
 
-[9] https://www.trustradius.com/products/microsoft-azure/reviews#features-scorecard
+[9] https://www.trustradius.com/products/microsoft-azure/reviews
 
-[10] https://www.trustradius.com/products/google-compute-engine/reviews#features-scorecard
+[10] https://www.trustradius.com/products/google-compute-engine/reviews
