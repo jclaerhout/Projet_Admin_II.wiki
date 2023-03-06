@@ -26,10 +26,6 @@ Le plus populaire et open source serveur web dans le monde. Développé par Apac
 
 Serveur web open source populaire qui inclut également un serveur proxy IMAP/POP3. Il est utilisé par 7.5% des domaines dans le monde. Connu pour ses grandes performances, stabilité et configuration simple, NGINX n'utilise presque pas de ressource.
 
-* Lighttpd Web Server
-
-Lighttpd Web Server est gratuit et opensource qui est spécifiquement utile pour les applications qui nécessitent une grande rapidité. C'est un serveur très économique en ressources. Utilisé nativement sous Linux/Unix mais peut aussi être installé sous Windows.
-
 ***
 
 # Comparaison des différents choix
@@ -94,8 +90,7 @@ Les deux sites doivent se trouver dans la DMZ pour pouvoir être accessible depu
 # Sources :   
 
 NGINX : https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/   
-Apache Web Server : https://www.sumologic.com/blog/apache-web-server-introduction/   
-Lighttpd Web Server : https://www.elegantthemes.com/blog/wordpress/lighttpd-web-server   
+Apache Web Server : https://www.sumologic.com/blog/apache-web-server-introduction/      
 NGINX VS Apache Web Server : https://www.hostinger.com/tutorials/nginx-vs-apache-what-to-use/   
 Comparatif global : https://detechter.com/the-battle-of-the-web-servers-apache-vs-nginx-vs-lighttpd-2/   
 Statistiques des 3 Web servers : https://w3techs.com/technologies/comparison/ws-apache,ws-lighttpd,ws-nginx   
