@@ -97,7 +97,7 @@ SpamAssassin n'est pas inclut dans la configuration de base mais il est facileme
 
 * **Pour conclure ce point:**
 
-Nous avons fait ces choix principalement parce que l'association de ces deux serveurs permet un service de mail complet répondant aux attentes et aux besoins du client WoodyToys. En effet, SMTP pour la transmission des mails avec Postfix et POP pour le téléchargement en local avec IMAP pour la consultation en utilisant Dovecot.
+Nous avons fait ces choix principalement parce que l'association de ces deux serveurs permet un service de mail complet répondant aux attentes et aux besoins du client WoodyToys. En effet, pour SMTP, la transmission des mails avec Postfix. Pour POP/IMAP le téléchargement et la consultation en local avec Dovecot.
 
 ### Traduction du choix d'architecture en schéma réseau  
 
