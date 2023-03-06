@@ -34,7 +34,6 @@ Choix | Avantages | Inconvénients
 --- | ------------- | ----------
 APACHE Web Server | Configuration rapide/Alimente environ 46% des sites web/Un des services web les plus fiables et ancien/Configuration de sécurité assez simple et protection contre DDOS et attaque de force brute intégré au lancement du serveur | Problème lors d'un trafic trop élevé/La sur-configuration peut mener à des failles de sécurités
 NGINX | Le plus fiable en therme d'évolutivité et de vitesse/Traite de nombreuses requêtes simultanément(architecture asynchrone et événementielle)/Bonne gestion de l'évolution du trafic | Peu d’hébergeurs offrent la prise en charge de Nginx/Communauté moins développée et donc faible documentation/Une moins bonne option pour servir du contenu dynamique
-Lighttpd Web Server | Faible consommation de la RAM donc plus efficace/Possède de nombreuses fonctionnalitées | Faible communauté et donc faible documentation/Manque de modules personnalisables et de fonctionnalités avancés/Faible performances pour des sites à plus large trafic
 
 ***
 
@@ -92,8 +91,7 @@ Les deux sites doivent se trouver dans la DMZ pour pouvoir être accessible depu
 NGINX : https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/   
 Apache Web Server : https://www.sumologic.com/blog/apache-web-server-introduction/      
 NGINX VS Apache Web Server : https://www.hostinger.com/tutorials/nginx-vs-apache-what-to-use/   
-Comparatif global : https://detechter.com/the-battle-of-the-web-servers-apache-vs-nginx-vs-lighttpd-2/   
-Statistiques des 3 Web servers : https://w3techs.com/technologies/comparison/ws-apache,ws-lighttpd,ws-nginx   
+Comparatif global : https://detechter.com/the-battle-of-the-web-servers-apache-vs-nginx-vs-lighttpd-2/    
 PlanetHoster(1) : https://www.leptidigital.fr/hebergement-web/alternative-planethoster-29355/   
 PlanetHoster(2) : https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/   
 Infomaniak(1) : https://lesmakers.fr/infomaniak/   
