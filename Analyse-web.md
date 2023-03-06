@@ -33,7 +33,7 @@ Lighttpd Web Server est gratuit et opensource qui est spécifiquement utile pour
 # Comparation des différents choix
 Choix | Avantages | Inconvénients 
 --- | ------------- | ----------
-APACHE Web Server | *Stable *Fiable * Déploie régulièrement des MAJ * Large communauté et donc large documentation
+APACHE Web Server | Stable/Fiable/Déploie régulièrement des MAJ/Large communauté et donc large documentation | Problème lors d'un trafic trop élevé/La sur-configuration peut mener à des failles de sécurités
 CAAS | Portabilité/Évolutivité/Maintenance simplifiée/Rapide & facile à déployer | Intégration avec des ressources externes complexe/Sécurité difficile à intégrer
 
 
