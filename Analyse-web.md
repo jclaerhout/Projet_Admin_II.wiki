@@ -47,12 +47,22 @@ L'hébergement web est très énergievore, entre l'hébergement en lui même, le
 Actuellement le meilleur sur le marché français en therme de performance et de et d'écologie.
 
 Points positif :    
-Le DataCenter Canadien et le système de refroidissement est alimenté à 100% grâce à un barrage hydraulique et le DataCenter Français ne tourne qu'avec des énergie renouvelables.
-Dans les bureaux, l'entreprise tente également de réduire son impact environnemental.
+- Le DataCenter Canadien et le système de refroidissement est alimenté à 100% grâce à un barrage hydraulique et le DataCenter Français ne tourne qu'avec des énergie renouvelables.
+- Dans les bureaux, l'entreprise tente également de réduire son impact environnemental.
 
-Points négatif : 
-Ne répond pas à tous les besoins car ne propose que deux variétés d'offres
-N'a pas un prix d'entrée aussi attractif que ses concurrents.
+Points négatif :    
+- Ne répond pas à tous les besoins car ne propose que deux variétés d'offres
+- N'a pas un prix d'entrée aussi attractif que ses concurrents.
+
+* Infomaniak
+C'est l'un des meilleurs hébergements web suisse qui prend énormément d'engagement vert.
+
+Points positif :   
+- Ils utilisent 100% d'énergies renouvelables ( 40% d'énergie verte et 60% d'énergie hydraulique)
+- Les dataCenter utilisent l'air extérieur pour le refroidissement
+- Compensation à 200% des émissions de CO2
+- Certification ISO 50001 sur le Management de l’énergie
+
 
 # Choix de la technologies
 
