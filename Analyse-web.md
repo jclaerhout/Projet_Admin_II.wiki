@@ -37,5 +37,17 @@ APACHE Web Server | Stable/Fiable/Déploie régulièrement des MAJ/Large communa
 NGINX | Le plus fiable en therme d'évolutivité et de vitesse/Traite de nombreuses requêtes simultanément(architecture asynchrone et événementielle)/Bonne gestion de l'évolution du trafic | Peu d’hébergeurs offrent la prise en charge de Nginx/Communauté moins développée et donc faible documentation/Une moins bonne option pour servir du contenu dynamique
 Lighttpd Web Server | Faible consommation de la RAM donc plus efficace/Possède de nombreuses fonctionnalitées | Faible communauté et donc faible documentation/Manque de modules personnalisables et de fonctionnalités avancés/Faible performances pour des sites à plus large trafic
 
+# Choix de la technologies
+
+* Pourquoi Apache Web Server ?
+
+Nous avons décider d'utiliser Apache Web Server pour notre serveur web car en plus d'être le serveur web le plus utilisé dans le monde c'est un open source ce qui réduira grandement le coût du développement. Apache est aussi connu pour sa stabilité et sa fiabilité. En raison de sa grande utilisation, il déploie régulièrement des mises à jours et des correctifs de sécurité mais possède également une grande communauté ce qui facilite l'accès à la documentation. Il fonctionne tout aussi bien sur Windows que sur Unix (nous sommes sous Unix dans notre cas).
+
+Malgré tous ces points positifs Apache a deux désavantages qui auront peu d'impacts sur le projet. Il rencontre quelques soucis lors d'un trafic très élevé sur le site web, mais dans notre cas, le trafic ne sera pas aussi important que pour générer un tel problème. Et enfin, Apache possède tellement d'options de configuration, qu'une sur-configuration pourrait mener à des failles dans la sécurité. Nous tâcherons de limiter nos configuration au nécessaire pour éviter ce problème. Enfin, Apache Web Server dispose d'une configuration pour gérer un serveur reverse-proxy qui devra être placé en frontal du serveur web afin d'optimiser la sécurité sur celui-ci étant donné que des accès depuis l'extérieur seront fréquents sur les sites web de l'entreprise.
+
+# Intégration du service
+
+Les deux sites doivent se trouver dans la DMZ pour pouvoir être accessible depuis l'extérieur afin d'être consulté par des clients, et le site ERP doit être placé à l'intérieur de Secured Zone pour qu'elle ne soit accessible que depuis l'intranet.
+
 
 
