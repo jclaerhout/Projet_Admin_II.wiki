@@ -1,4 +1,5 @@
 # Identification des besoins fonctionnels pour l'hébergement des containers
+Dans le cadre du projet, le client souhaite une délocalisation de ses services dans le Cloud
 # Identification des besoins techniques découlant de l'étape précédente
 # Identification des choix architecturaux à poser :
 ## Discussion des alternatives possibles
@@ -44,7 +45,7 @@ Nous avons choisit de nous diriger vers une solution d'hébergement VPS car la s
 
 ## Présentation du choix et justification de la solution sélectionnée
 
-Pour la réalisation du projet nous avons choisit de prendre Microsoft Azure
+Pour la réalisation du projet nous pensions nous diriger vers Microsoft Azure mais attendons l'aval du client avant de prendre une décision définitive.
 
 # Bibliographie
 
