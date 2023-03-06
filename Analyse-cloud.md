@@ -1,6 +1,9 @@
-# Identification des besoins fonctionnels pour l'hébergement des containers
-Dans le cadre du projet, le client souhaite une délocalisation de ses services dans le Cloud
-# Identification des besoins techniques découlant de l'étape précédente
+Justin Hespel Louis 2TL2-3
+
+***
+
+# Analyse des besoins
+Dans le cadre du projet, le client souhaite une délocalisation de ses services dans le Cloud. Notre but est de trouver l'hébergeur correspondant le plus à ses besoins
 # Identification des choix architecturaux à poser :
 ## Discussion des alternatives possibles
 ### 1. VPS
@@ -25,7 +28,7 @@ Nous avons choisit de nous diriger vers une solution d'hébergement VPS car la s
 
 -Accessibilité
 
--Le plus Respectueux de l'environnement possible
+-Le un respect de l'environnement
 
 ## Identification des solutions possibles
 ### 1. Digital Ocean: 
