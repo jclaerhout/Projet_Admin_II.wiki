@@ -11,7 +11,7 @@ Un logiciel professionnel permettant de gérer un ensemble de processus au sein 
 
 Site web qui servira pour toutes les personnes qui tentent d'accéder au site de l'entreprise afin de voir les produits qu'ils proposent.
 
-* Site de vente en ligne B2B (b2b.woodytoys.be)
+* Site de vente en ligne B2B (b2b.woodytoys.be)   
 Site de vente en ligne qui doit être uniquement accessible aux revendeurs potentiels. Ce site sera fait en HTML/CSS
 
 ***
