@@ -4,6 +4,11 @@ Justin Hespel Louis 2TL2-3
 
 # Analyse des besoins
 Dans le cadre du projet, le client souhaite une délocalisation de ses services dans le Cloud. Notre but est de trouver l'hébergeur correspondant le plus à ses besoins
+
+## Besoins techniques
+Service d'hébergement cloud VPS ou CAAS
+
+
 # Identification des choix architecturaux à poser :
 ## Discussion des alternatives possibles
 ### 1. VPS
@@ -28,7 +33,7 @@ Nous avons choisit de nous diriger vers une solution d'hébergement VPS car la s
 
 -Accessibilité
 
--Le un respect de l'environnement
+-Le respect de l'environnement
 
 ## Identification des solutions possibles
 ### 1. Digital Ocean: 
@@ -48,7 +53,7 @@ Nous avons choisit de nous diriger vers une solution d'hébergement VPS car la s
 
 ## Présentation du choix et justification de la solution sélectionnée
 
-Pour la réalisation du projet nous pensions nous diriger vers Microsoft Azure mais attendons l'aval du client avant de prendre une décision définitive.
+Pour la réalisation du projet nous pensions nous diriger vers Google Compute Engine (GCE) car il semble être l'hébergeur mettant en place le plus de solutions pour le développement durable [11]. Pour les autres critères, tout les hébergeurs proposent plus ou moins la même chose à peux de chose près. Des performances et une aisance de prise en main comparables dans ces leaders du marché. Google offre aussi 300 $ de crédits [12] lors de son essai gratuit ce qui dans le cardre de notre projet nous est grandement utile.
 
 # Bibliographie
 
@@ -73,3 +78,7 @@ Traduit de l'anglais:
 [9] https://www.trustradius.com/products/microsoft-azure/reviews
 
 [10] https://www.trustradius.com/products/google-compute-engine/reviews
+
+[11] https://www.lebigdata.fr/cloud-computing-ecologique-google-developpement-durable
+
+[12] https://cloud.google.com/compute?hl=fr
