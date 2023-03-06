@@ -8,7 +8,10 @@ Un VPS ou Virtual Private server est une méthode de partitionnement d'un serveu
 Le Containers as a Service (CaaS) est un service basé dans le cloud qui permet aux développeurs de logiciels ainsi qu'aux services informatiques d'importer, d'organiser, d'exécuter, de faire évoluer et de gérer des conteneurs à l'aide de la virtualisation basée sur conteneur.
 
 ## Justification du choix posé
-
+ALternatives | Protocoles | Avantages | Inconvénients
+--- | ------------- | ---------- | -------------- 
+VPS | TCP, DNS, SSH, HTTP/HTTPS | Flexibilité/Compatibilité/Personnalisable/Sécurité renforcée(Isolation) | 
+CAAS | TCP, SSH, HTTP/HTTPS | Gestion contrôlée/Portable/Léger/Rapide | 
 
 
 ## Traduction du choix d'architecture en schéma réseau
