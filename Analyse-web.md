@@ -31,8 +31,13 @@ Serveur web open source populaire qui inclut également un serveur proxy IMAP/PO
 Lighttpd Web Server est gratuit et opensource qui est spécifiquement utile pour les applications qui nécessitent une grande rapidité. C'est un serveur très économique en ressources. Utilisé nativement sous Linux/Unix mais peut aussi être installé sous Windows.
 
 # Comparation des différents choix
-Alternatives | Avantages | Inconvénients 
+Choix | Avantages | Inconvénients 
 --- | ------------- | ----------
-VPS | Haute sécurité/Évolutif/Accès racine  | Couteux/Mise à l'échelle difficile
+APACHE Web Server | * Stable
+* Fiable
+* Déploie régulièrement des MAJ
+* Large communauté et donc large documentation  | * Problème lors d'un trafic trop élevé
+* La sur-configuration peut mener à des failles de sécurités
 CAAS | Portabilité/Évolutivité/Maintenance simplifiée/Rapide & facile à déployer | Intégration avec des ressources externes complexe/Sécurité difficile à intégrer
+
 
