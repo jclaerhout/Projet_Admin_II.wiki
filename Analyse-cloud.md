@@ -8,10 +8,10 @@ Un VPS ou Virtual Private server est une méthode de partitionnement d'un serveu
 Le Containers as a Service (CaaS) est un service basé dans le cloud qui permet aux développeurs de logiciels ainsi qu'aux services informatiques d'importer, d'organiser, d'exécuter, de faire évoluer et de gérer des conteneurs à l'aide de la virtualisation basée sur conteneur.
 
 ## Justification du choix posé
-ALternatives | Protocoles | Avantages | Inconvénients
+Alternatives | Protocoles | Avantages | Inconvénients
 --- | ------------- | ---------- | -------------- 
-VPS | TCP, DNS, SSH, HTTP/HTTPS | Flexibilité/Compatibilité/Personnalisable/Sécurité renforcée(Isolation) | 
-CAAS | TCP, SSH, HTTP/HTTPS | Gestion contrôlée/Portable/Léger/Rapide | 
+VPS | TCP, DNS, SSH, HTTP/HTTPS | Haute sécurité/Évolutif/Accès racine  | Couteux/Mise à l'échelle difficile
+CAAS | TCP, SSH, HTTP/HTTPS | Facilité de déploiement/Léger/Gestion aisée | Intégration avec des ressources externes complexe/Sécurité difficile à intégrer
 
 
 ## Traduction du choix d'architecture en schéma réseau
@@ -29,3 +29,7 @@ CAAS | TCP, SSH, HTTP/HTTPS | Gestion contrôlée/Portable/Léger/Rapide |
 https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel
 
 https://www.atlassian.com/fr/microservices/cloud-computing/containers-as-a-service
+
+http://geoconfluences.ens-lyon.fr/glossaire/conteneur-conteneurisation#:~:text=En%20effet%2C%20la%20conteneurisation%20offre,m%C3%AAme%20conteneur%20sans%20rupture%20de
+
+https://www.tophebergeur.com/blog/avantages-vps/
