@@ -27,7 +27,7 @@ Pour l'aspect sécurité, le protocol S/MIME est idéal. Il permet de chiffrer l
 
 ### Alternatives possibles  
 
-**Solutions SMTP possible:** Sendmail, Postfix ou Exim.   
+**Solutions SMTP possible:** Sendmail, Postfix ou Exim(MTA).   
 
 1. **Sendmail**  
 
@@ -83,7 +83,21 @@ Cyrus est un serveur de courriel (MDA) créé dans le but d'optimiser la fiabili
 
 Serveur d’agent de transfert de courrier qui fournit des services telles que : ESMTP, IMAP, POP3, SMAP, webmail et liste de diffusion avec des composants individuels. Il est surtout connu pour son composant serveur IMAP.
  
-### Justification du choix 
+### Justification du choix  
+
+* **Choix SMTP:**  
+
+Nous avons choisis d'utiliser Postfix car il est très répandu et il possède une large documentation. De plus, il a plus d'avantages que d'inconvénients et il est bon dans beaucoup de domaines.  
+Sa plus grosse qualité est son orientation sur la sécurité et la fiabilité.  
+
+* **Choix POP/IMAP:**  
+
+Nous avons choisis d'utiliser Dovecot car il est également très répandu et possède une documentation correcte. Il possède de nombreuses qualités décreti ci-dessus.
+
+* **Pour conclure ce point:**
+
+Nous avons fait ces choix surtout car la combinaison des ces deux serveurs permettent un service mail complet remplissant les attentes et besoins du client WoodyToys. En effet, SMTP pour la transmission des mails avec Postfix et POP pour le téléchargement en local avec IMAP pour la consultation en utilisant Dovecot.
+
 ### Traduction du choix d'architecture en schéma réseau  
 
 # 4. Solutions logicielles  
