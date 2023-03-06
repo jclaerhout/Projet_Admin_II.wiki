@@ -32,7 +32,7 @@ Lighttpd Web Server est gratuit et opensource qui est spécifiquement utile pour
 
 ***
 
-# Comparation des différents choix
+# Comparaison des différents choix
 
 Choix | Avantages | Inconvénients 
 --- | ------------- | ----------
