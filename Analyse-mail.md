@@ -19,8 +19,7 @@ Mise en place d'un service mail :
 
 * Un serveur SMTP -> pour les échanges de mails.
 * Un serveur POP/IMAP -> pour le téléchargement et la consultation de mails.
-
-Pour l'aspect sécurité, le protocol S/MIME est idéal. Il permet de chiffrer les courriers électroniques et les signer numériquement.  
+  
 Pour finir, il sera nécessaire d'utiliser un logiciel de filtrage pour vérifier la comformité des mails.(SpamAssassin)
 
 
@@ -116,9 +115,11 @@ Le service mail doit être accessible depuis l'intérieur de l'entreprise, en d�
 # 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.  
 
 # Sources
-[SMTP wikipédia](https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol)  
-[POP/IMAP](https://support.microsoft.com/fr-fr/office/que-sont-les-protocoles-pop-et-imap-ca2c5799-49f9-4079-aefe-ddca85d5b1c9)  
-[S/MIME](https://learn.microsoft.com/fr-fr/exchange/policy-and-compliance/smime/smime?view=exchserver-2019)  
-[Dovecot](https://stackshare.io/dovecot)
-[Courrier Mail server](https://stackshare.io/courier-mail-server)
-[Cyrus](https://doc.ubuntu-fr.org/cyrus)  
+Documentation SMTP : https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol  
+Documentation POP/IMAP : https://support.microsoft.com/fr-fr/office/que-sont-les-protocoles-pop-et-imap-ca2c5799-49f9-4079-aefe-ddca85d5b1c9  
+Quel MTA est le meilleur ? https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/  
+Documentation Postfix : https://fr.wikipedia.org/wiki/Postfix  
+Documentation Exim : https://fr.wikipedia.org/wiki/Exim  
+Qu'est ce que Dovecot ? https://stackshare.io/dovecot  
+Qu'est ce que Courrier Mail server ? https://stackshare.io/courier-mail-server  
+Qu'est ce que Cyrus ? https://doc.ubuntu-fr.org/cyrus  
