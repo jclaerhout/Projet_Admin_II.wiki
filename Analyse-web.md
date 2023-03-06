@@ -79,12 +79,6 @@ Apache a tout de même quelque points négatifs mais ils ne nous impacterons pas
 
 ***
 
-# Intégration du service
-
-Les deux sites doivent se trouver dans la DMZ pour pouvoir être accessible depuis l'extérieur afin d'être consulté par des clients, et le site ERP doit être placé à l'intérieur de Secured Zone pour qu'elle ne soit accessible que depuis l'intranet.
-
-***
-
 # Sources :   
 
 NGINX : https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/   
