@@ -26,7 +26,7 @@ CAAS | Portabilité/Évolutivité/Maintenance simplifiée/Rapide & facile à dé
 
 
 # Choix des solutions d'hébergement
-Nous avons choisit de nous diriger vers une solution d'hébergement VPS car la sécurité était un point important dans la demande du client
+Nous avons choisi d'adopter une solution d'hébergement VPS parce que la sécurité était un aspect important de la demande du client.
 
 ## Détermination des critères de choix en regard des besoins
 -Sécurité
@@ -53,7 +53,7 @@ Nous avons choisit de nous diriger vers une solution d'hébergement VPS car la s
 
 ## Présentation du choix et justification de la solution sélectionnée
 
-Pour la réalisation du projet nous pensions nous diriger vers Google Compute Engine (GCE) car il semble être l'hébergeur mettant en place le plus de solutions pour le développement durable [11]. Pour les autres critères, tout les hébergeurs proposent plus ou moins la même chose à peux de chose près. Des performances et une aisance de prise en main comparables chez ces leaders du marché. 
+Pour la réalisation du projet nous pensons nous diriger vers Google Compute Engine (GCE) car il semble être l'hébergeur mettant en place le plus de solutions pour le développement durable [11] comparé à ses concurrents. Pour les autres critères, tout les hébergeurs proposent plus ou moins la même chose à peux de chose près. Des performances et une aisance de prise en main comparables chez ces leaders du marché. 
 
 Google offre 300 $ de crédits [12] lors de son essai gratuit ce qui nous est d'une grande valeur dans le cardre de notre projet.
 
