@@ -123,11 +123,21 @@ Suite de logicielle libre de messagerie d’entreprise, d’agendas, carnet de c
 
 3. **OBM**
 
+Solution collaborative sous AGPL v3 qui permet à ses utilisateurs de stocker, organiser et partager des rendez-vous, contacts, courriels, liens, documents et possède des modules complémentaires de type gestion de projet/planning.  
+À première vue ce service a l'air vieillissant. Effectivement, sa dernière version date de 2016.  
+
 4. **Posteo**
+
+Fournisseur de messagerie allemand indépendant, pour qui la durabilité, la sécurité, la protection des données et la facilité d'utilisation sont essentiels. Posteo fonctionne entièrement sans publicité et à 100 % avec l'énergie verte fournie par Green Planet Energy. Posteo protège ses utilisateurs grâce à son concept de chiffrement et de sécurité.
 
 5. **Zimbra**
 
-### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés  
+Zimbra est la première plateforme de messagerie libre au monde, alimentant des centaines de millions de boîtes aux lettres dans 140 pays.
+
+### Comparaison de logiciels serveur mail
+
+
+
 ### Présentation du choix et justification de la solution sélectionnée  
 
 # 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.  
@@ -144,5 +154,7 @@ Qu'est ce que Cyrus ? https://doc.ubuntu-fr.org/cyrus
 Explication fonctionnement serveurs mail + solutions architecture et logiciel : https://fr.wikipedia.org/wiki/Serveur_de_messagerie_%C3%A9lectronique  
 Pourquoi choisir BlueMind ? https://www.bluemind.net/produit/  
 Documentation BlueMind : https://forge.bluemind.net/confluence/display/BM4/Documentation+BlueMind  
+Site web OBM : https://obm.org/  
+Site web Posteo : https://posteo.de/fr  
 
 
