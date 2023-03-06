@@ -62,7 +62,6 @@ Points positif :
 - Ils utilisent 100% d'énergies renouvelables ( 40% d'énergie verte et 60% d'énergie hydraulique)
 - Les dataCenter utilisent l'air extérieur pour le refroidissement
 - Compensation à 200% des émissions de CO2
-- Certification ISO 50001 sur le Management de l’énergie
 
 Points négatif :   
 - Optimisé World Press et Thème Word Press offert (Ce n'est pas le cas de notre client qui va payer pour des fonctionnalités qu'il n'utilisera pas.
