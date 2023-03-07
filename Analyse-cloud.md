@@ -6,9 +6,9 @@ Justin Hespel Louis 2TL2-3
 Dans le cadre du projet, le client souhaite une délocalisation de ses services dans le Cloud. Notre but est de trouver l'hébergeur correspondant le plus à ses besoins
 
 ## Besoins techniques
-Service d'hébergement cloud VPS ou CAAS
+Service d'hébergement cloud
 
-Connection à distance avec ssh
+Connection à distance avec ssh. Un VPN peut etre utilisé.
 
 
 # Identification des choix architecturaux à poser :
