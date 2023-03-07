@@ -22,11 +22,10 @@ Elle contient 3 serveurs différents:
 * **Mail**  
 * **SOA externe**  
 
-
 **Zone de la base de donnée**  
 
 Zone contenant la base de données. C'est la partie la plus sensible du réseau car elle contient les informations de l'entreprise et des clients. Il est donc impératif qu'elle soit sécurisée.  
-Comme elle doit être accessible depuis l'extérieur, on aurait pu la placer dans le DMZ mais cela aurait représenté une grosse faille de sécurité! On a donc préféré la placer dans la DMZ mais cela aurait représenté une grosse faille de sécurité! On a donc préféré la placer dans une zone à part protégé par un pare-feu supplémentaire.  
+Comme elle doit être accessible depuis l'extérieur, on aurait pu la placer dans le DMZ mais cela aurait représenté une grosse faille de sécurité! On a donc préféré la placer dans une zone à part protégé par un pare-feu supplémentaire.  
 
 **Zone Woodytoys**  
 
