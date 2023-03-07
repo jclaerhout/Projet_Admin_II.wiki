@@ -41,6 +41,7 @@ Cette zone reprend tout les sous-réseaux de l'entreprise woodytoys
 ## Explication  
 
 *  Explication du schéma de l'infrastructure de conteneurisation   
+
 Les différents réseaux / sous-réseaux sont dans des Docker Network afin d'isoler les conteneurs. Le Firewall est connecté à tout les réseaux et permet de gérer leurs utilisation globale.
 
 
