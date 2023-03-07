@@ -9,24 +9,28 @@ Julien Claerhout - Maxence Demaiffe - Justin Hespel Louis
 
 **Zone sécurisé (Trusted zone)**  
 
-
+Cette zone contient les serveurs qui sont accéssible exclusivement dans le réseau interne.  
+Elle en contient deux différents:  
+* **Resolveur DNS**  
+* **SOA interne**  
 
 **Zone démilitarisée (DMZ)**  
 
 Un sous-réseau séparé du réseau local et isolé de celui-ci ainsi que d'Internet (ou d'un autre réseau) par un pare-feu. Ce sous-réseau contient les machines étant susceptibles d'être accédées depuis Internet, et qui n'ont pas besoin d'accéder au réseau local.
 Elle contient 3 serveurs différents:  
 * **Web**  
-* **Mail**
-* **SOA externe**
+* **Mail**  
+* **SOA externe**  
 
 
 **Zone de la base de donnée**  
 
-
+Zone contenant la base de données. C'est la partie la plus sensible du réseau car elle contient les informations de l'entreprise et des clients. Il est donc impératif qu'elle soit sécurisée.  
+Comme elle doit être accessible depuis l'extérieur, on aurait pu la placer dans le DMZ mais cela aurait représenté une grosse faille de sécurité! On a donc préféré la placer dans la DMZ mais cela aurait représenté une grosse faille de sécurité! On a donc préféré la placer dans une zone à part protégé par un pare-feu supplémentaire.  
 
 **Zone Woodytoys**  
 
-
+Cette zone reprend tout les sous-réseaux de l'entreprise woodytoys
 
 ***
 
