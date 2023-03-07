@@ -18,9 +18,9 @@ Les employés vont pouvoir consulter et envoyer des mails depuis les postes de l
 Mise en place d'un service mail :  
 
 * Un serveur SMTP -> pour les échanges de mails.
-* Un serveur POP/IMAP -> pour le téléchargement et la consultation de mails.
+* Un serveur POP/IMAP -> pour le téléchargement et la consultation de mail.
   
-Pour finir, il sera nécessaire d'utiliser un logiciel de filtrage pour vérifier la comformité des mails.(SpamAssassin)
+Pour finir, il sera nécessaire d'utiliser un logiciel de filtrage pour vérifier la conformité des mails.(SpamAssassin)
 
 
 # 3. Choix architecturaux 
@@ -45,7 +45,7 @@ Malheureusement, Sendmail ne peut rivaliser avec Postfix ou Exim dans aucun doma
 2. **Postfix**  
 
 Postfix a été créé comme alternative à Sendmail. Il vise à être plus performant en terme de rapidité, de sécurité et facilité d’administration.
-Il propose une multitude d'options, de fonctions et de paramètres, avec un design centré sur la sécurité. Il dispose d'un gestionnaire de files d'attente central (contrairement à Exim) et est capable de gérer les files d'attente à un niveau plus élevé et à une vitesse plus impressionnante.
+Il propose une multitude d'options, de fonctions et de paramètres, avec un design centré sur la sécurité. Il dispose d'un gestionnaire de files d'attente centrales (contrairement à Exim) et est capable de gérer les files d'attente à un niveau plus élevé et à une vitesse plus impressionnante.
 
 |Avantages|Inconvénients|
 |-------------------------|-------------------------|
@@ -57,7 +57,7 @@ Il propose une multitude d'options, de fonctions et de paramètres, avec un desi
 
 3. **Exim**  
 
-Exim dispose de fonctionnalités d'intégration exceptionnelles et peut fournir aux administrateurs système ce dont ils ont besoin. Il est capable de prendre en charge la plupart des fonctionnalités MTA et va également avec cPanel, qui est l'un des panneaux de contrôle les plus connus et les plus utilisés disponibles pour les propriétaires de domaine.
+Exim dispose de fonctionnalités d'intégration exceptionnelle et peut fournir aux administrateurs systèmes ce dont ils ont besoin. Il est capable de prendre en charge la plupart des fonctionnalités MTA et va également avec cPanel, qui est l'un des panneaux de contrôle les plus connus et les plus utilisés disponibles pour les propriétaires de domaine.
 
 |Avantages|Inconvénients|
 |-------------------------|-------------------------|
@@ -81,19 +81,19 @@ Cyrus est un serveur de courriel (MDA) créé dans le but d'optimiser la fiabili
 
 3. **Courrier mail server**  
 
-Serveur d’agent de transfert de courrier qui fournit des services telles que : ESMTP, IMAP, POP3, SMAP, webmail et liste de diffusion avec des composants individuels. Il est surtout connu pour son composant serveur IMAP.
+Serveur d’agent de transfert de courrier qui fournit des services tels que : ESMTP, IMAP, POP3, SMAP, webmail et liste de diffusion avec des composants individuels. Il est surtout connu pour son composant serveur IMAP.
  
 ### Justification du choix  
 
 * **Choix SMTP:**  
 
-Nous avons choisis d'utiliser Postfix car il est très répandu et il possède une large documentation. De plus, il a plus d'avantages que d'inconvénients et il est bon dans beaucoup de domaines.  
+Nous avons choisi d'utiliser Postfix car il est très répandu et il possède une large documentation. De plus, il a plus d'avantages que d'inconvénients et il est bon dans beaucoup de domaines.  
 Sa plus grosse qualité est son orientation sur la sécurité et la fiabilité.  De plus, nous le connaissons déjà partiellement grâce au cours d'Admin I.
 
 * **Choix POP/IMAP:**  
 
 Nous avons choisi d'utiliser Dovecot car il est également très répandu et possède une documentation correcte. Il possède de nombreuses qualités décrites ci-dessus.  
-SpamAssassin n'est pas inclut dans la configuration de base mais il est facilement installable.
+SpamAssassin n'est pas inclus dans la configuration de base mais il est facilement installable.
 
 * **Pour conclure ce point:**
 
@@ -137,11 +137,11 @@ Evolution est un logiciel de groupe de travail libre. C'est un client de message
 
 ### Comparaison de logiciels serveur mail
 
-De nos jours, les clients mails offrent un peu tous les même fonctionnalités. Tel que l'envoie et la réception de mail, un calendrier, un gestionnaire de taches, un gestionnaire d'évènements...
+De nos jours, les clients mails offrent un peu tous les mêmes fonctionnalités. Tel que l'envoie et la réception de mail, un calendrier, un gestionnaire de tâches, un gestionnaire d'évènements...
 
 ### Présentation du choix et justification de la solution sélectionnée  
 
-Après quelques réflexion, nous avons choisis d'utiliser Outlook car il est très répandu et donc connu de la plupart des gens. Cela facilitera la prise en main des employés de chez Woodytoys. Il est également très complet en terme de fonctionnalité.  
+Après quelques réflexions, nous avons choisi d'utiliser Outlook car il est très répandu et donc connu de la plupart des gens. Cela facilitera la prise en main des employés de chez Woodytoys. Il est également très complet en terme de fonctionnalité.  
 Outlook organise les courriers électroniques, calendriers, contacts, tâches et listes de tâches. Tout cela, à partir d’un emplacement unique. Cette organisation commence par un compte de courrier. À partir de là, on peut commencer à utiliser des courriers électroniques, à les convertir en tâches ou en rendez-vous et enregistrer des informations sur les personnes avec lesquelles on interagit dans nos contacts, de sorte que l'on n'ait jamais à se souvenir d’une adresse de courrier ou d’un numéro de téléphone.
 
 # 5. Synthèse de la solution finale et de son architecture.  
