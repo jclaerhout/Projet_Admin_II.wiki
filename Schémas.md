@@ -4,3 +4,4 @@
 
 # Schéma de l'infrastructure de conteneurisation  
 
+![Schéma Infrastrucure](https://user-images.githubusercontent.com/115147258/223396389-af83d531-afed-47af-9840-ab256bede420.jpg)
