@@ -39,7 +39,7 @@ NGINX | Le plus fiable en therme d'évolutivité et de vitesse/Traite de nombreu
 ***
 
 # Les alternatives d'hébergeurs écologiques ?
-L'hébergement web est très énergievore, entre l'hébergement en lui même, le système de refroidissement, les sécurités 24/7... et tout cela à un impact négatif sur l'environnement. Les deux hébergeurs ci dessous sont une bonne alternative pour faire un pas positif pour notre belle planète.
+L'hébergement web est coute très cher en énergie, entre l'hébergement, le système de refroidissement, les sécurités 24/7... et tout cela à un impact négatif sur l'environnement. Les deux hébergeurs ci dessous sont une bonne alternative pour faire un pas positif pour notre belle planète.
 
 ***
 
