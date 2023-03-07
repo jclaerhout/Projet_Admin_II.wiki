@@ -8,6 +8,8 @@ Dans le cadre du projet, le client souhaite une délocalisation de ses services 
 ## Besoins techniques
 Service d'hébergement cloud VPS ou CAAS
 
+Connection à distance avec ssh
+
 
 # Identification des choix architecturaux à poser :
 ## Discussion des alternatives possibles
