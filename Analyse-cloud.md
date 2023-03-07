@@ -55,7 +55,7 @@ Nous avons choisi d'adopter une solution d'hébergement VPS parce que la sécuri
 
 ## Présentation du choix et justification de la solution sélectionnée
 
-Pour la réalisation du projet nous pensons nous diriger vers Google Compute Engine (GCE) car il semble être l'hébergeur mettant en place le plus de solutions pour le développement durable [11] comparé à ses concurrents. Pour les autres critères, tout les hébergeurs proposent plus ou moins la même chose à peux de chose près. Des performances et une aisance de prise en main comparables chez ces leaders du marché. Il nous est par conséquent difficile de distinguer un hébergeur correspondant mieux aux besoins du client qu'un autre.
+Pour la réalisation du projet nous pensons nous diriger vers Google Compute Engine (GCE) car il semble être l'hébergeur mettant en place le plus de solutions pour le développement durable [11] comparé à ses concurrents. Dans le carde des besoins de notre client, les différences entre les différents services vps est négligeable, ils proposent les mêmes services à quelques différence près. Il nous est par conséquent difficile de distinguer un hébergeur correspondant mieux aux besoins du client qu'un autre.
 
 Google offre 300 $ de crédits [12] lors de son essai gratuit ce qui nous est d'une grande valeur dans le cardre de notre projet.
 
