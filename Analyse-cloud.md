@@ -123,8 +123,6 @@ En conclusion, Google Compute Engine nous semble être le choix le plus adapté 
 
 [5] http://geoconfluences.ens-lyon.fr/glossaire/conteneur-conteneurisation#:~:text=En%20effet%2C%20la%20conteneurisation%20offre,m%C3%AAme%20conteneur%20sans%20rupture%20de
 
-Traduit de l'anglais:
-
 [6] TrustRadius, [DigitalOcean Reviews & Ratings](https://www.trustradius.com/products/digitalocean/reviews), consulté le 05/03/2023
 
 [7] TrustRadius, [OVHcloud Reviews & Ratings](https://www.trustradius.com/products/ovhcloud-public-cloud/reviews), consulté le 05/03/2023
@@ -138,8 +136,6 @@ Traduit de l'anglais:
 [11] Joarson, LeBigData, [Cloud computing écologique : Google s’engage sur le développement durable de ses data centers](https://www.lebigdata.fr/cloud-computing-ecologique-google-developpement-durable), consulté le 05/03/2023
 
 [12] Compute Engine, [Page d'inscription à l'essai gratuit de GCE](https://cloud.google.com/compute?hl=fr), consulté le 05/03/2023
-
-Comparaisons caractéristique
 
 [13] VPSBenchmarks, [DigitalOcean VPS Review](https://www.vpsbenchmarks.com/hosters/digitalocean), consulté le 15/03/2023
 
