@@ -3,12 +3,19 @@ Justin Hespel Louis 2TL2-3
 ***
 
 # Analyse des besoins
-Dans le cadre du projet, le client souhaite une délocalisation de ses services dans le Cloud. Notre but est de trouver l'hébergeur correspondant le plus à ses besoins
+Dans le cadre du projet, le client souhaite une délocalisation de ses services dans le Cloud. Notre but est de trouver l'hébergeur correspondant le plus à ses besoins.
 
 ## Besoins techniques
-Service d'hébergement cloud
 
-Connection à distance avec ssh. Un VPN peut etre utilisé.
+* Service d'hébergement cloud.
+* Connection à distance avec SSH. Un VPN peut être utilisé.
+* Besoin de pouvoir migrer facilement d'un hébergeur à l'autre.
+* Besoin de pouvoir configurer deux Pare-feux.
+* Certains containers doivent pouvoir communiquer entre eux.
+* Pouvoir stocker les données en cas de crash de container.
+* Pouvoir mettre en place des solutions de sécurité.
+
+
 
 
 # Identification des choix architecturaux à poser :
@@ -24,18 +31,20 @@ Alternatives | Avantages | Inconvénients
 VPS | Haute sécurité/Évolutif [3]  | Couteux/Mise à l'échelle difficile
 CAAS | Portabilité/Évolutivité/Maintenance simplifiée/Rapide & facile à déployer [4] | Intégration avec des ressources externes complexe/Sécurité difficile à intégrer [5]
 
-## Traduction du choix d'architecture en schéma réseau
 
 
 # Choix des solutions d'hébergement
 Nous avons choisi d'adopter une solution d'hébergement VPS parce que la sécurité était un aspect important de la demande du client.
 
 ## Détermination des critères de choix en regard des besoins
--Sécurité
+* Sécurité:
+Le client souhaite avoir une structure d'hébergement sécurisée
 
--Accessibilité
+* Accessibilité:
+Le client souhaite avoir prise en main facile et une vue globale sur le performances de la solution d'hébergement choisie
 
--Le respect de l'environnement
+* Le respect de l'environnement:
+Le client souhaite si l'option se présente d'avoir une solution plus respectueuse de l'environnement.
 
 ## Identification des solutions possibles
 ### 1. Digital Ocean: 
@@ -67,7 +76,7 @@ Shelving|Non|Non|Oui|Oui|Oui
 
 ## Comparaison des tarifs
 
-Hébergeur | Liens des offres
+Hébergeurs | Liens des offres
 ---------------- | -------------
 Digital Ocean|https://www.digitalocean.com/pricing/droplets#general-purpose-droplets
 OVHcloud|https://www.ovhcloud.com/en/public-cloud/prices/
@@ -76,7 +85,7 @@ Azure VPS|https://azure.microsoft.com/en-us/pricing/details/virtual-machines/lin
 Google CE|https://cloud.google.com/compute/all-pricing?hl=fr
 
 Au vus de la quantité monumentale d'offres proposées par ces différents hébergeurs il nous est difficile de comparer leurs tarifs.
-Par exemple, entre les différents hébergeurs, les performances d'un vCPU ne veut pas forcément celle d'un autre car ils n'utilisent pas forcément le même hardware
+Par exemple, entre les différents hébergeurs, les performances d'un vCPU ne vaut pas forcément celle d'un autre car ils n'utilisent pas toujours le même hardware.
 
 
 ## Présentation du choix et justification de la solution sélectionnée
@@ -84,6 +93,8 @@ Par exemple, entre les différents hébergeurs, les performances d'un vCPU ne ve
 Pour la réalisation du projet nous pensons nous diriger vers Google Compute Engine (GCE) car il semble être l'hébergeur mettant en place le plus de solutions pour le développement durable [11] comparé à ses concurrents. Dans le carde des besoins de notre client, les différences entre les différents services vps est négligeable, ils proposent les mêmes services à quelques différence près. Il nous est par conséquent difficile de distinguer un hébergeur correspondant mieux aux besoins du client qu'un autre.
 
 Google offre 300 $ de crédits [12] lors de son essai gratuit ce qui nous est d'une grande valeur dans le cardre de notre projet.
+![image](https://user-images.githubusercontent.com/93406828/225331324-1c1a8e12-94d4-4c94-8410-57f2f44473fb.png)
+
 
 # Bibliographie
 
@@ -113,8 +124,14 @@ Traduit de l'anglais:
 
 [12] https://cloud.google.com/compute?hl=fr
 
-[13]
-[14]
-[15]
-[16]
-[17]
+Comparaisons caractéristique
+
+[13]https://www.vpsbenchmarks.com/hosters/digitalocean
+
+[14]https://www.vpsbenchmarks.com/hosters/ovhcloud
+
+[15]https://www.vpsbenchmarks.com/hosters/amazon_ec2
+
+[16]https://www.vpsbenchmarks.com/hosters/microsoft_azure
+
+[17]https://www.vpsbenchmarks.com/hosters/google_compute_engine
