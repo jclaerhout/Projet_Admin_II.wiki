@@ -116,7 +116,7 @@ En conclusion, Google Compute Engine nous semble être le choix le plus adapté 
 
 [4] HPE, [Conteneurs as-a-service (CaaS)](https://www.hpe.com/fr/fr/what-is/caas.html), consulté le 05/03/2023
 
-[5] https://www.lemagit.fr/conseil/Comprendre-les-enjeux-des-containers-as-a-service#:~:text=Caas%20%3A%20quels%20sont%20les%20inconv%C3%A9nients,sur%20d'autres%20plateformes%20Cloud
+[5] David Linthicum, LeMagIT, [Comprendre les enjeux des containers-as-a-service](https://www.lemagit.fr/conseil/Comprendre-les-enjeux-des-containers-as-a-service#:~:text=Caas%20%3A%20quels%20sont%20les%20inconv%C3%A9nients,sur%20d'autres%20plateformes%20Cloud), consulté le 15/03/2023
 
 [6] TrustRadius, [DigitalOcean Reviews & Ratings](https://www.trustradius.com/products/digitalocean/reviews), consulté le 05/03/2023
 
