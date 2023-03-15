@@ -18,7 +18,7 @@ Dans le cadre du projet, le client souhaite une délocalisation de ses services 
 
 
 
-# Identification des choix architecturaux à poser :
+# Identification des choix architecturaux:
 ## Discussion des alternatives possibles
 ### 1. VPS
 Un VPS ou Virtual Private server est une méthode de partitionnement d'un serveur en plusieurs serveurs virtuels indépendants qui ont chacun les caractéristiques d'un serveur dédié, en utilisant des techniques de virtualisation. [1]
