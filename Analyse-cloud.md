@@ -105,27 +105,13 @@ Tarifs des différents hébergeurs:
 Pour la réalisation du projet nous avons décidés de nous diriger vers Google Compute Engine (GCE). En effet celui-ci propose la solution qui nous parait réunir le plus de qualités en matière de sécurité, d'accessibilité et de développement durable.
 
 Au niveau sécurité Google CE offre une protection DDOS et permet de configurer un firewall au VPS.   
-Au point de vue accessibilité google offre une interface de suivi très poussée et comparable à ses compétiteurs. Google offre une connexion SSH a directement à l'utilisateur depuis son interface d'instance de VM. En plus de tout cela il offre une grande documentation (avec tutoriels vidéos en ligne) ce qui permet une plus grande facilité d'utilisation.  
-En ce qui concerne le développement durable, semble être l'hébergeur mettant en place le plus de solutions pour le développement durable [11] comparé à ses concurrents.  
-Au vus de la myriade d'offres proposées par ces différents hébergeurs il nous est difficile de comparer pleinement leurs tarifs et performances. Par exemple, entre les différents hébergeurs, les performances d'un CPU/vCPU ne vaut pas forcément celle d'un autre car ils n'utilisent pas toujours le même hardware. Bien que le cahier des charges ne fait pas mention du tarif, pour notre projet, il est important de tenir compte du fait que Google offre 400 $ de crédits [12] lors de son essai gratuit pour les étudiants ce qui est d'une grande valeur dans le cadre de notre projet.
+Au point de vue accessibilité google offre une interface de suivi très poussée et comparable à ses compétiteurs. Google offre une connexion SSH directement pour l'utilisateur depuis son interface d'instance de VM. En plus de tout cela, il offre une grande documentation (avec tutoriels vidéos en ligne) ce qui permet une plus grande facilité d'utilisation.  
+En ce qui concerne le développement durable, GCE semble être l'hébergeur mettant en place le plus de solution [11] comparé à ses concurrents et possèdes des .---  
 
-Dans la carde de ce projet, Google Compute Engine nous semble être le chois le plus adapté aux besoins de notre client. 
+Au vus de la myriade d'offres proposées par les différents hébergeurs il nous est difficile de comparer pleinement leurs tarifs et performances. Par exemple, entre eux, les performances d'un CPU/vCPU ne vaut pas forcément celle d'un autre car ils n'utilisent pas toujours le même hardware. Bien que le cahier des charges ne fait pas mention du tarif, il est important de tenir compte du fait que Google offre 400 $ de crédits [12] lors de son essai gratuit pour les étudiants, ce qui est d'une grande valeur dans le cadre de notre projet.
 
+En conclusion, Google Compute Engine nous semble être le choix le plus adapté aux besoins de notre client. 
 
-
-
-
-
-
-
-
-
-
-
-
-* Shelving et Tarifs
-
-Pour la réalisation du projet nous pensons nous diriger vers Google Compute Engine (GCE) car il semble être l'hébergeur mettant en place le plus de solutions pour le développement durable [11] comparé à ses concurrents. Dans le carde des besoins de notre client, les différences entre les différents services VPS est négligeable, ils proposent les mêmes services à quelques différence près. Il nous est par conséquent difficile de distinguer un hébergeur correspondant mieux aux besoins du client qu'un autre.
 
 
 ![image](https://user-images.githubusercontent.com/93406828/225331324-1c1a8e12-94d4-4c94-8410-57f2f44473fb.png)
