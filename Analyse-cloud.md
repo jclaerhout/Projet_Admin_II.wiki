@@ -111,10 +111,6 @@ Au vus de la myriade d'offres proposées par les différents hébergeurs, il nou
 En conclusion, Google Compute Engine nous semble être le choix le plus adapté aux besoins de notre client. 
 
 
-
-![image](https://user-images.githubusercontent.com/93406828/225331324-1c1a8e12-94d4-4c94-8410-57f2f44473fb.png)
-
-
 # Bibliographie
 
 [1] https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel
