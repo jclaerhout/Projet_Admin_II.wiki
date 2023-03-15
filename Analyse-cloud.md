@@ -53,19 +53,26 @@ Nous avons choisi d'adopter une solution d'hébergement VPS parce que la sécuri
 ### 5. Google Compute Engine (GCE): 
 "Google Compute Engine est un produit d'infrastructure en tant que service (IaaS) de Google Cloud. Il fournit aux machines virtuelles une infrastructure neutre en carbone qui s'exécute sur les mêmes centres de données que Google lui-même utilise." [10]
 
-## Comparaison des offres
+## Comparaison des caractéristiques
 
 Caractéristiques | Digital Ocean [13] | OVHcloud [14] | Amazon EC2 [15] | Azure VPS [16] | Google CE [17]
 ---------------- | ------------- | -------- | ---------- | --------- | -------------
-Payments à l'heure | Oui | Oui | Oui | Oui | Oui
-Protection DDOS | Non | Oui | Oui avec frais | Non | Oui
-Backups | Oui avec frais | Oui avec frais | Oui avec frais | Non | Oui avec frais
-SSH Keys Setup | Oui | Oui | Oui | Oui | Oui
-Tableau de bord/suvi | Oui | Non | Oui | Oui | Oui
-Firewall | Non | Oui | Oui | Oui | Oui
-Shelving | Non | Non | Oui | Oui | Oui
+Payments à l'heure|Oui|Oui|Oui|Oui|Oui
+Protection DDOS|Non|Oui|Oui avec frais|Non|Oui
+Backups|Oui avec frais|Oui avec frais|Oui avec frais|Non|Oui avec frais
+SSH Keys Setup|Oui|Oui|Oui|Oui|Oui
+Tableau de bord/suvi|Oui|Non|Oui|Oui|Oui
+Firewall|Non|Oui|Oui|Oui|Oui
+Shelving|Non|Non|Oui|Oui|Oui
 
+## Comparaison des tarifs
 
+Hébergeur | Liens des offres
+Digital Ocean | https://cloud.google.com/compute/all-pricing?hl=fr
+OVHcloud | https://aws.amazon.com/fr/ec2/pricing/on-demand/
+Amazon EC2 | https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/#purchase-options
+Azure VPS | https://www.ovhcloud.com/en/public-cloud/prices/
+Google CE | https://www.digitalocean.com/pricing/droplets#general-purpose-droplets
 
 
 ## Présentation du choix et justification de la solution sélectionnée
