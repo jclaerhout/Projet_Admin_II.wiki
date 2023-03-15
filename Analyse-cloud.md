@@ -27,11 +27,6 @@ Le Containers as a Service (CaaS) est un service basé dans le cloud qui permet 
 
 
 
-
-
-
-
-
 Alternatives | Avantages | Inconvénients 
 --- | ------------- | ----------
 VPS | Évolutif [3] / Niveau de contrôle le plus élevé sur l'infrastructure[19]  | Nécessite une configuration et une maintenance pratiques / Seul responsable de la sécurité nos données[19]
@@ -39,7 +34,7 @@ CAAS | Portabilité/Évolutivité/Maintenance simplifiée / Rapide & facile à d
 
 ## Justification du choix posé
 
-Nous avons choisi d'adopter une solution d'hébergement VPS parce que la sécurité était un aspect important de la demande du client.
+Pour le projet nous avons choisit une solution d'hébergement VPS parce que la sécurité était un aspect important de la demande du client.
 
 # Choix des solutions d'hébergement
 
