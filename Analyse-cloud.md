@@ -34,7 +34,7 @@ CAAS | Portabilité/Évolutivité/Maintenance simplifiée / Rapide & facile à d
 
 ## Justification du choix posé
 
-Pour le projet nous avons choisit une solution d'hébergement VPS parce que la sécurité était un aspect important de la demande du client.
+Nous avons choisit une solution d'hébergement VPS parce que la sécurité était un aspect important de la demande du client.
 
 # Choix des solutions d'hébergement
 
