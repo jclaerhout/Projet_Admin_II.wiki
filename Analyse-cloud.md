@@ -68,11 +68,15 @@ Shelving|Non|Non|Oui|Oui|Oui
 ## Comparaison des tarifs
 
 Hébergeur | Liens des offres
-Digital Ocean | https://cloud.google.com/compute/all-pricing?hl=fr
-OVHcloud | https://aws.amazon.com/fr/ec2/pricing/on-demand/
-Amazon EC2 | https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/#purchase-options
-Azure VPS | https://www.ovhcloud.com/en/public-cloud/prices/
-Google CE | https://www.digitalocean.com/pricing/droplets#general-purpose-droplets
+---------------- | -------------
+Digital Ocean|https://www.digitalocean.com/pricing/droplets#general-purpose-droplets
+OVHcloud|https://www.ovhcloud.com/en/public-cloud/prices/
+Amazon EC2|https://aws.amazon.com/fr/ec2/pricing/on-demand/
+Azure VPS|https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/#purchase-options
+Google CE|https://cloud.google.com/compute/all-pricing?hl=fr
+
+Au vus de la quantité monumentale d'offres proposées par ces différents hébergeurs il nous est difficile de comparer leurs tarifs.
+Par exemple, entre les différents hébergeurs, les performances d'un vCPU ne veut pas forcément celle d'un autre car ils n'utilisent pas forcément le même hardware
 
 
 ## Présentation du choix et justification de la solution sélectionnée
