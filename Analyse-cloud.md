@@ -25,26 +25,37 @@ Un VPS ou Virtual Private server est une méthode de partitionnement d'un serveu
 ### 2. CAAS
 Le Containers as a Service (CaaS) est un service basé dans le cloud qui permet aux développeurs de logiciels ainsi qu'aux services informatiques d'importer, d'organiser, d'exécuter, de faire évoluer et de gérer des conteneurs à l'aide de la virtualisation basée sur conteneur. [2]
 
-## Justification du choix posé
+
+
+
+
+
+
+
 Alternatives | Avantages | Inconvénients 
 --- | ------------- | ----------
 VPS | Haute sécurité/Évolutif [3]  | Couteux/Mise à l'échelle difficile
 CAAS | Portabilité/Évolutivité/Maintenance simplifiée/Rapide & facile à déployer [4] | Intégration avec des ressources externes complexe/Sécurité difficile à intégrer [5]
 
+## Justification du choix posé
 
+Nous avons choisi d'adopter une solution d'hébergement VPS parce que la sécurité était un aspect important de la demande du client.
 
 # Choix des solutions d'hébergement
-Nous avons choisi d'adopter une solution d'hébergement VPS parce que la sécurité était un aspect important de la demande du client.
 
 ## Détermination des critères de choix en regard des besoins
 * Sécurité:
-Le client souhaite avoir une structure d'hébergement sécurisée
+
+Le client souhaite avoir une structure d'hébergement la plus sécurisée possible pour le bien de ses clients et de sa structure interne.
 
 * Accessibilité:
-Le client souhaite avoir prise en main facile et une vue globale sur le performances de la solution d'hébergement choisie
 
-* Le respect de l'environnement:
-Le client souhaite si l'option se présente d'avoir une solution plus respectueuse de l'environnement.
+Le client souhaite avoir prise en main facile et une vue globale sur les performances de la solution d'hébergement choisie.
+
+* Développement Durable:
+
+La société WoodyToys possède comme valeur forte le développement durable et pour cela préfèrerait une solution d'hébergement respectueuse de l'environnement.
+
 
 ## Identification des solutions possibles
 ### 1. Digital Ocean: 
@@ -76,16 +87,15 @@ Shelving|Non|Non|Oui|Oui|Oui
 
 ## Comparaison des tarifs
 
-Hébergeurs | Liens des offres
----------------- | -------------
-Digital Ocean|https://www.digitalocean.com/pricing/droplets#general-purpose-droplets
-OVHcloud|https://www.ovhcloud.com/en/public-cloud/prices/
-Amazon EC2|https://aws.amazon.com/fr/ec2/pricing/on-demand/
-Azure VPS|https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/#purchase-options
-Google CE|https://cloud.google.com/compute/all-pricing?hl=fr
+Tarifs des différents hébergeurs:
+* [Digital Ocean](https://www.digitalocean.com/pricing/droplets#general-purpose-droplets)
+* [OVHcloud](https://www.ovhcloud.com/en/public-cloud/prices/)
+* [Amazon EC2](https://aws.amazon.com/fr/ec2/pricing/on-demand/)
+* [Azure VPS](https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/#purchase-options)
+* [Google Compute Engine](https://cloud.google.com/compute/all-pricing?hl=fr)
 
-Au vus de la quantité monumentale d'offres proposées par ces différents hébergeurs il nous est difficile de comparer leurs tarifs.
-Par exemple, entre les différents hébergeurs, les performances d'un vCPU ne vaut pas forcément celle d'un autre car ils n'utilisent pas toujours le même hardware.
+Au vus de la myriade d'offres proposées par ces différents hébergeurs il nous est difficile de comparer plainement leurs tarifs et performances.
+Par exemple, entre les différents hébergeurs, les performances d'un CPU/vCPU ne vaut pas forcément celle d'un autre car ils n'utilisent pas toujours le même hardware.
 
 
 ## Présentation du choix et justification de la solution sélectionnée
