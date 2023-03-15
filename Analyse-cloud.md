@@ -53,6 +53,21 @@ Nous avons choisi d'adopter une solution d'hébergement VPS parce que la sécuri
 ### 5. Google Compute Engine (GCE): 
 "Google Compute Engine est un produit d'infrastructure en tant que service (IaaS) de Google Cloud. Il fournit aux machines virtuelles une infrastructure neutre en carbone qui s'exécute sur les mêmes centres de données que Google lui-même utilise." [10]
 
+## Comparaison des offres
+
+Caractéristiques | Digital Ocean [13] | OVHcloud [14] | Amazon EC2 [15] | Azure VPS [16] | Google CE [17]
+---------------- | ------------- | -------- | ---------- | --------- | -------------
+Payments à l'heure | Oui | Oui | Oui | Oui | Oui
+Protection DDOS | Non | Oui | Oui avec frais | Non | Oui
+Backups | Oui avec frais | Oui avec frais | Oui avec frais | Non | Oui avec frais
+SSH Keys Setup | Oui | Oui | Oui | Oui | Oui
+Tableau de bord/suvi | Oui | Non | Oui | Oui | Oui
+Firewall | Non | Oui | Oui | Oui | Oui
+Shelving | Non | Non | Oui | Oui | Oui
+
+
+
+
 ## Présentation du choix et justification de la solution sélectionnée
 
 Pour la réalisation du projet nous pensons nous diriger vers Google Compute Engine (GCE) car il semble être l'hébergeur mettant en place le plus de solutions pour le développement durable [11] comparé à ses concurrents. Dans le carde des besoins de notre client, les différences entre les différents services vps est négligeable, ils proposent les mêmes services à quelques différence près. Il nous est par conséquent difficile de distinguer un hébergeur correspondant mieux aux besoins du client qu'un autre.
@@ -86,3 +101,9 @@ Traduit de l'anglais:
 [11] https://www.lebigdata.fr/cloud-computing-ecologique-google-developpement-durable
 
 [12] https://cloud.google.com/compute?hl=fr
+
+[13]
+[14]
+[15]
+[16]
+[17]
