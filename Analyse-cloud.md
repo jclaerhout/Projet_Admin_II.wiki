@@ -34,8 +34,8 @@ Le Containers as a Service (CaaS) est un service basé dans le cloud qui permet 
 
 Alternatives | Avantages | Inconvénients 
 --- | ------------- | ----------
-VPS | Haute sécurité/Évolutif [3]  | Couteux/Mise à l'échelle difficile
-CAAS | Portabilité/Évolutivité/Maintenance simplifiée/Rapide & facile à déployer [4] | Intégration avec des ressources externes complexe/Sécurité difficile à intégrer [5]
+VPS | Haute sécurité/Évolutif [3]  | Mise à l'échelle difficile
+CAAS | Portabilité/Évolutivité/Maintenance simplifiée/Rapide & facile à déployer [4] | Sécurité difficile à intégrer/Dépendance au fournisseur
 
 ## Justification du choix posé
 
@@ -121,7 +121,7 @@ En conclusion, Google Compute Engine nous semble être le choix le plus adapté 
 
 [4] HPE, [Conteneurs as-a-service (CaaS)](https://www.hpe.com/fr/fr/what-is/caas.html), consulté le 05/03/2023
 
-[5] http://geoconfluences.ens-lyon.fr/glossaire/conteneur-conteneurisation#:~:text=En%20effet%2C%20la%20conteneurisation%20offre,m%C3%AAme%20conteneur%20sans%20rupture%20de
+[5] https://www.lemagit.fr/conseil/Comprendre-les-enjeux-des-containers-as-a-service#:~:text=Caas%20%3A%20quels%20sont%20les%20inconv%C3%A9nients,sur%20d'autres%20plateformes%20Cloud
 
 [6] TrustRadius, [DigitalOcean Reviews & Ratings](https://www.trustradius.com/products/digitalocean/reviews), consulté le 05/03/2023
 
@@ -149,3 +149,4 @@ En conclusion, Google Compute Engine nous semble être le choix le plus adapté 
 
 [18] Google Cloud, [Google Cloud Region Picker](https://cloud.withgoogle.com/region-picker/), consulté le 15/03/2023
 
+[19]https://www.lemagit.fr/conseil/Comprendre-les-enjeux-des-containers-as-a-service#:~:text=Caas%20%3A%20quels%20sont%20les%20inconv%C3%A9nients,sur%20d'autres%20plateformes%20Cloud.
