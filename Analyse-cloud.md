@@ -34,8 +34,8 @@ Le Containers as a Service (CaaS) est un service basé dans le cloud qui permet 
 
 Alternatives | Avantages | Inconvénients 
 --- | ------------- | ----------
-VPS | Haute sécurité/Évolutif [3]  | Mise à l'échelle difficile
-CAAS | Portabilité/Évolutivité/Maintenance simplifiée/Rapide & facile à déployer [4] | Sécurité difficile à intégrer/Dépendance au fournisseur
+VPS | Évolutif [3] / Niveau de contrôle le plus élevé sur l'infrastructure[19]  | Nécessite une configuration et une maintenance pratiques / Seul responsable de la sécurité nos données[19]
+CAAS | Portabilité/Évolutivité/Maintenance simplifiée / Rapide & facile à déployer [4] | Sécurité difficile à intégrer[5] / Les risques de sécurité des conteneurs peuvent augmenter lorsqu'ils utilisent le CaaS, car ils partagent le même noyau avec l'OS [19] 
 
 ## Justification du choix posé
 
@@ -149,4 +149,4 @@ En conclusion, Google Compute Engine nous semble être le choix le plus adapté 
 
 [18] Google Cloud, [Google Cloud Region Picker](https://cloud.withgoogle.com/region-picker/), consulté le 15/03/2023
 
-[19] BlueBearsit, [IaaS, PaaS, SaaS : Définitions et Différences !](https://bluebearsit.com/iaas-paas-saas/), consulté le 15/03/2023
+[19] Google Cloud, [PaaS vs IaaS vs SaaS: What's the difference?](https://cloud.google.com/learn/paas-vs-iaas-vs-saas), consulté le 15/03/2023
