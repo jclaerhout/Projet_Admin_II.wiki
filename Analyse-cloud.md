@@ -113,44 +113,43 @@ En conclusion, Google Compute Engine nous semble être le choix le plus adapté 
 
 # Bibliographie
 
-[1] https://fr.wikipedia.org/wiki/Serveur_d%C3%A9di%C3%A9_virtuel
+[1] Wikipedia,  [Serveur Dédié Virtuel](https://fr.wikipedia.org/w/index.php?title=Serveur_d%C3%A9di%C3%A9_virtuel&oldid=198196458), version du 29 octobre 2022, consulté le 05/03/2023
 
-[2] https://www.atlassian.com/fr/microservices/cloud-computing/containers-as-a-service
+[2] Ian Buchanan, Atlassian, [Qu'est-ce le Containers as a Service ?](https://www.atlassian.com/fr/microservices/cloud-computing/containers-as-a-service), consulté le 05/03/2023
 
-[3] https://www.tophebergeur.com/blog/avantages-vps/
+[3] Jacques Tremblay, Top Hébergeur Web, [Les avantages des VPS](https://www.tophebergeur.com/blog/avantages-vps/), consulté le 05/03/2023
 
-[4] https://www.hpe.com/fr/fr/what-is/caas.html
+[4] HPE, [Conteneurs as-a-service (CaaS)](https://www.hpe.com/fr/fr/what-is/caas.html), consulté le 05/03/2023
 
 [5] http://geoconfluences.ens-lyon.fr/glossaire/conteneur-conteneurisation#:~:text=En%20effet%2C%20la%20conteneurisation%20offre,m%C3%AAme%20conteneur%20sans%20rupture%20de
 
 Traduit de l'anglais:
 
-[6] https://www.trustradius.com/products/digitalocean/reviews
+[6] TrustRadius, [DigitalOcean Reviews & Ratings](https://www.trustradius.com/products/digitalocean/reviews), consulté le 05/03/2023
 
-[7] https://www.trustradius.com/products/ovhcloud-public-cloud/reviews
+[7] TrustRadius, [OVHcloud Reviews & Ratings](https://www.trustradius.com/products/ovhcloud-public-cloud/reviews), consulté le 05/03/2023
 
-[8] https://www.trustradius.com/products/amazon-elastic-compute-cloud-ec2/reviews
+[8] TrustRadius, [Amazon Elastic Compute Cloud Reviews & Ratings](https://www.trustradius.com/products/amazon-elastic-compute-cloud-ec2/reviews), consulté le 05/03/2023
 
-[9] https://www.trustradius.com/products/microsoft-azure/reviews
+[9] TrustRadius, [Microsoft Azure Reviews & Ratings](https://www.trustradius.com/products/microsoft-azure/reviews), consulté le 05/03/2023
 
-[10] https://www.trustradius.com/products/google-compute-engine/reviews
+[10] TrustRadius, [Google Compute Engine & Ratings](https://www.trustradius.com/products/google-compute-engine/reviews), consulté le 05/03/2023
 
-[11] https://www.lebigdata.fr/cloud-computing-ecologique-google-developpement-durable
+[11] Joarson, LeBigData, [Cloud computing écologique : Google s’engage sur le développement durable de ses data centers](https://www.lebigdata.fr/cloud-computing-ecologique-google-developpement-durable), consulté le 05/03/2023
 
-[12] https://cloud.google.com/compute?hl=fr
+[12] Compute Engine, [Page d'inscription à l'essai gratuit de GCE](https://cloud.google.com/compute?hl=fr), consulté le 05/03/2023
 
 Comparaisons caractéristique
 
-[13]https://www.vpsbenchmarks.com/hosters/digitalocean
+[13] VPSBenchmarks, [DigitalOcean VPS Review](https://www.vpsbenchmarks.com/hosters/digitalocean), consulté le 15/03/2023
 
-[14]https://www.vpsbenchmarks.com/hosters/ovhcloud
+[14] VPSBenchmarks, [OVHcloud VPS Review](https://www.vpsbenchmarks.com/hosters/ovhcloud), consulté le 15/03/2023
 
-[15]https://www.vpsbenchmarks.com/hosters/amazon_ec2
+[15] VPSBenchmarks, [Amazon EC2 VPS Review](https://www.vpsbenchmarks.com/hosters/amazon_ec2), consulté le 15/03/2023
 
-[16]https://www.vpsbenchmarks.com/hosters/microsoft_azure
+[16] VPSBenchmarks, [Microsoft Azure VPS Review](https://www.vpsbenchmarks.com/hosters/microsoft_azure), consulté le 15/03/2023
 
-[17]https://www.vpsbenchmarks.com/hosters/google_compute_engine
+[17] VPSBenchmarks, [Google Compute Engine VPS Review](https://www.vpsbenchmarks.com/hosters/google_compute_engine), consulté le 15/03/2023
 
-
-[18]https://cloud.withgoogle.com/region-picker/
+[18] Google Cloud, [Google Cloud Region Picker](https://cloud.withgoogle.com/region-picker/), consulté le 15/03/2023
 
