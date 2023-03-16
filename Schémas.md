@@ -35,7 +35,7 @@ Cette zone reprend tout les sous-réseaux de l'entreprise woodytoys
 
 # Schéma de l'infrastructure de conteneurisation  
 
-![Schéma Infrastrucure](https://user-images.githubusercontent.com/115147258/223396389-af83d531-afed-47af-9840-ab256bede420.jpg)  
+![Schéma-infra](https://user-images.githubusercontent.com/115146900/225709932-25c00bc9-8158-4bd1-9478-facde109f06f.png)  
 
 ## Explication  
 
