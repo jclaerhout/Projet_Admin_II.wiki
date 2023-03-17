@@ -48,17 +48,18 @@ NGINX | Le plus fiable en therme d'évolutivité et de vitesse/Traite de nombreu
 
 ***
 
-# Les alternatives d'hébergeurs écologiques ?
-L'hébergement web est coute très cher en énergie, entre l'hébergement, le système de refroidissement, les sécurités 24/7... et tout cela à un impact négatif sur l'environnement. Les deux hébergeurs ci dessous sont une bonne alternative pour faire un pas positif pour notre belle planète.
-
-***
-
 # Choix Architecturaux   
 
 * Le serveur WEB se trouvera dans la DMZ  
 * La DB se trouvera elle aussi dans la DMZ 
-* La DMZ sera la première zone de notre réseaux depuis internet   
+* La DMZ sera la première zone de notre réseaux depuis internet
 
+***
+
+# Les alternatives d'hébergeurs écologiques ?
+L'hébergement web est coute très cher en énergie, entre l'hébergement, le système de refroidissement, les sécurités 24/7... et tout cela à un impact négatif sur l'environnement. Les deux hébergeurs ci dessous sont une bonne alternative pour faire un pas positif pour notre belle planète.
+
+***
 
 # les deux meilleurs hébergeurs verts actuel
 
