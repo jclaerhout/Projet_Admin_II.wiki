@@ -29,9 +29,9 @@ Site de vente en ligne qui doit être uniquement accessible aux revendeurs poten
 
 # Choix de logiciel
  
-* [APACHE Web Server](https://httpd.apache.org/)[1][2]
+* [APACHE Web Server] [[1]](https://httpd.apache.org/)[[2]](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
 
-Le plus populaire et open source serveur web dans le monde. Développé par Apache Software Foundation. Le serveur web Apache peut être installé sur presque tous les systèmes d'opération comme Linux, Unix, Windows, Mac OS X et plus. Presque 60% des serveurs web tournent sous APACHE web serveur.
+Le plus populaire et open source serveur web dans le monde. Développé par Apache Software Foundation. Le serveur web Apache peut être installé sur presque tous les systèmes d'opération comme Linux, Unix, Windows, Mac OS X et plus. Près de 60% des serveurs web français tournent sous APACHE web serveur.   
 
 * [NGINX](https://www.nginx.com/)[3][4]
 
