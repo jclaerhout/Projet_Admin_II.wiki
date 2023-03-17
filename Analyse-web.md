@@ -65,7 +65,7 @@ L'hébergement web est coute très cher en énergie, entre l'hébergement, le sy
 
 # les deux meilleurs hébergeurs verts actuel
 
-1. **[PlanetHoster](https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/)** [6]         
+1. **[PlanetHoster]** [[6]](https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/)         
 Actuellement le meilleur sur le marché français en termes de performance et d'écologie. [[8]](https://www.journaldugeek.com/hebergeur/ecologique/)   
 
 Points positif :    
@@ -76,7 +76,7 @@ Points négatif :
 - Ne répond pas à tous les besoins car ne propose que deux variétés d'offres
 - N'a pas un prix d'entrée aussi attractif que ses concurrents.
 
-2. **[Infomaniak](https://lesmakers.fr/infomaniak/)** [7]            
+2. **[Infomaniak]** [[7]](https://lesmakers.fr/infomaniak/)            
 C'est l'un des meilleurs hébergements web suisse qui prend énormément d'engagement vert.
 
 Points positif :   
