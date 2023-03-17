@@ -43,8 +43,8 @@ Serveur web open source populaire qui inclut également un serveur proxy IMAP/PO
 
 Choix | Prix | Documentation | Performance  
 --- | ------------- | ----------|-----------
-APACHE Web Server | Gratuit | Très complète | 400 connexions en simultané[5]
-NGINX | Gratuit | Complète | 1000 connexions en simultané[5]
+APACHE Web Server | Gratuit | Très complète | 400 connexions en simultané [5]
+NGINX | Gratuit | Complète | 1000 connexions en simultané [5]
 
 ***
 
@@ -54,7 +54,7 @@ NGINX | Gratuit | Complète | 1000 connexions en simultané[5]
 * La DB se trouvera elle aussi dans la DMZ 
 * La DMZ sera la première zone de notre réseaux depuis internet   
 * La zone DMZ contiendra tous les services qui peuvent être accessible par l'extérieur    
-* La trusted zone contiendra tous les services qui ne peuvent être accessibles que par    l'intérieur   
+* La trusted zone contiendra tous les services qui ne peuvent être accessibles que par l'intérieur      
 
 ***
 
@@ -65,7 +65,7 @@ L'hébergement web est coute très cher en énergie, entre l'hébergement, le sy
 
 # les deux meilleurs hébergeurs verts actuel
 
-1. **PlanetHoster**      
+1. **[PlanetHoster](https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/)**      
 Actuellement le meilleur sur le marché français en termes de performance et d'écologie.
 
 Points positif :    
@@ -106,10 +106,7 @@ APACHE [1] : https://httpd.apache.org/
 APACHE [2] : https://fr.wikipedia.org/wiki/Apache_HTTP_Server    
 NGINX [3] : https://www.nginx.com/   
 NGINX [4] : https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/   
-Comparaisons de performances [5] : https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/   
-Apache Web Server : https://www.sumologic.com/blog/apache-web-server-introduction/      
-NGINX VS Apache Web Server : https://www.hostinger.com/tutorials/nginx-vs-apache-what-to-use/   
-Comparatif global : https://detechter.com/the-battle-of-the-web-servers-apache-vs-nginx-vs-lighttpd-2/    
+Comparaisons de performances [5] : https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/     
 PlanetHoster(1) : https://www.leptidigital.fr/hebergement-web/alternative-planethoster-29355/   
 PlanetHoster(2) : https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/   
 Infomaniak(1) : https://lesmakers.fr/infomaniak/   
