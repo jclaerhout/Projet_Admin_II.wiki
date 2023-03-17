@@ -24,7 +24,7 @@ Site de vente en ligne qui doit être uniquement accessible aux revendeurs poten
 * Serveur HTTP/HTTPS Apache2
 * Connexion avec la DB (MySQL)
 * Connexion possible avec d'autres conteneurs
-* Récupération de données depuis un site
+* Récupération de données depuis la DB
 * Changement de port d'écoute en fonction du service (HTTP / HTTPS)
 * Support de plusieurs utilisateurs en simultané   
 
@@ -50,12 +50,20 @@ NGINX | Gratuit(opensource) | Complète avec des mises à jour suffisantes | 100
 ***
 
 # Choix Architecturaux   
-
+***Structure***
 * Le serveur WEB se trouvera dans la DMZ  
-* La DB se trouvera elle aussi dans la DMZ 
+* La DB se trouvera elle dans la trusted zone 
 * La DMZ sera la première zone de notre réseaux depuis internet   
 * La zone DMZ contiendra tous les services qui peuvent être accessible par l'extérieur    
-* La trusted zone contiendra tous les services qui ne peuvent être accessibles que par l'intérieur      
+* La trusted zone contiendra tous les services qui ne peuvent être accessibles que par l'intérieur   
+***A mettre en place***
+* Positionnement des serveurs web et de la base de données   
+Le serveur web(woodytoys.be) est placé dans la DMZ car elle interagira avec l'extérieur.   
+La DB quant à elle a été placée dans la trusted zone afin de mieux protéger les données et de mieux limiter l'accès à celle-ci.   
+* Séparation des deux sites web
+Le client souhaite avoir un site web accessible en interne(b2b.woodytoys.be) et un autre en externe(woodytoys.be), on va donc les séparer en deux.  Le site statique sera donc placé dans la DMZ car ce n'est qu'une vitrine et il ne fera pas appel à la base de donnée. La base de donnée et le serveur web interne quant à eux seront placés dans la trusted zone et ne sera accessible seulement en interne pour des raisons évidentes de sécuritées.
+
+
 
 ***
 
