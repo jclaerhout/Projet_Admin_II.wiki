@@ -43,7 +43,19 @@ Nous avons choisi de mettre 2 firewalls dans pour protéger les services interne
 
 ## Explication  
 
-*  Explication du schéma de l'infrastructure de conteneurisation   
+* Réseaus et zones  
+
+> 3 Réseaux:  
+1. Entre le switch layer 3 et le firewall externe. Son rôle est d'isoler notre installation de l'exterieur pour des raisons de sécurité. 
+2. Le réseau interne qui est composé de la zone woodytoys et de la zone sécurisée.  
+3. Le réseau qui contient la DMZ qui à un accés externe à notre système grâce à sa connection au switch layer 3.  
+
+> 3 zones (Docker network):  
+1. La zone démilitarisé (DMZ)
+2. La zone de confiance (trusted zone)
+3. La zone woodytoys
+
+*  Explication  
 
 Le schéma montre comment les conteneurs Docker sont configurés sur le VPS (Virtual Private Server). Les Docker networks sont utilisés pour isoler les conteneurs dans différents réseaux. Chaque conteneur peut interagir avec les autres conteneurs connectés au même réseau (DMZ/Trusted Zone/Zone Woodytoys), et peu potentiellement atteindre un autre réseaux avec un routage correspondant. On isoles donc les différent services/applications afin d'avoir une meilleure sécurité globale et permet de facilement ajouter au projet étant donné qu'une nouvelle application est rajoutée tout en étant isolés. Chaque partie étant indépendante dans son propre conteneur, les tests et avancement sur le projet seront plus sur et simple d'implémentation.
 
