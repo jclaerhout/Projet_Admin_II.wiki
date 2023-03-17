@@ -65,8 +65,8 @@ L'hébergement web est coute très cher en énergie, entre l'hébergement, le sy
 
 # les deux meilleurs hébergeurs verts actuel
 
-1. **[PlanetHoster](https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/)**      
-Actuellement le meilleur sur le marché français en termes de performance et d'écologie.
+1. **[PlanetHoster](https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/)** [6]         
+Actuellement le meilleur sur le marché français en termes de performance et d'écologie.[8](https://www.journaldugeek.com/hebergeur/ecologique/)   
 
 Points positif :    
 - Le DataCenter Canadien et le système de refroidissement est alimenté à 100% grâce à un barrage hydraulique et le DataCenter Français ne tourne qu'avec des énergie renouvelables.
@@ -76,7 +76,7 @@ Points négatif :
 - Ne répond pas à tous les besoins car ne propose que deux variétés d'offres
 - N'a pas un prix d'entrée aussi attractif que ses concurrents.
 
-2. **Infomaniak**         
+2. **[Infomaniak](https://lesmakers.fr/infomaniak/)** [7]            
 C'est l'un des meilleurs hébergements web suisse qui prend énormément d'engagement vert.
 
 Points positif :   
@@ -102,16 +102,14 @@ Apache a tout de même quelque points négatifs mais ils ne nous impacterons pas
 
 # Sources :   
 
-APACHE [1] : https://httpd.apache.org/   
-APACHE [2] : https://fr.wikipedia.org/wiki/Apache_HTTP_Server    
-NGINX [3] : https://www.nginx.com/   
-NGINX [4] : https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/   
-Comparaisons de performances [5] : https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/     
-PlanetHoster(1) : https://www.leptidigital.fr/hebergement-web/alternative-planethoster-29355/   
-PlanetHoster(2) : https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/   
-Infomaniak(1) : https://lesmakers.fr/infomaniak/   
-Infomaniak(2) : https://www.infomaniak.com/fr/support/faq/2103/quel-est-le-role-dun-hebergeur-comme-infomaniak
-Comparaison Green Web Hosting : https://www.journaldugeek.com/hebergeur/ecologique/      
+[1] APACHE : https://httpd.apache.org/   
+[2]APACHE : https://fr.wikipedia.org/wiki/Apache_HTTP_Server    
+[3]NGINX : https://www.nginx.com/   
+[4]NGINX : https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/   
+[5]Comparaisons de performances : https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/        
+[6]PlanetHoster : https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/   
+[7]Infomaniak : https://lesmakers.fr/infomaniak/
+[8]Comparaison Green Web Hosting : https://www.journaldugeek.com/hebergeur/ecologique/      
 
 
 
