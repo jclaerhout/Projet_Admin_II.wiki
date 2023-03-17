@@ -19,11 +19,15 @@ Site de vente en ligne qui doit être uniquement accessible aux revendeurs poten
 
 # Besoin Techniques   
 
-* Serveur HTTPS Apache2
-* Connexion avec la DB
+* Un site de vente en ligne B2B (b2b.woodytoys.be)
+* Un site vitrine des différents produits (www.woodytoys.be)
+* Serveur HTTP/HTTPS Apache2
+* Connexion avec la DB (MySQL)
 * Connexion possible avec d'autres conteneurs
+* Récupération de données depuis un site
+* Changement de port d'écoute en fonction du service (HTTP / HTTPS)   
 
-# Choix architecturaux
+# Choix de logiciel
  
 * APACHE Web Server
 
@@ -49,10 +53,17 @@ L'hébergement web est coute très cher en énergie, entre l'hébergement, le sy
 
 ***
 
+# Choix Architecturaux   
+
+* Le serveur WEB se trouvera dans la DMZ  
+* La DB se trouvera elle aussi dans la DMZ 
+* La DMZ sera la première zone de notre réseaux depuis internet   
+
+
 # les deux meilleurs hébergeurs verts actuel
 
 1. **PlanetHoster**      
-Actuellement le meilleur sur le marché français en therme de performance et d'écologie.
+Actuellement le meilleur sur le marché français en termes de performance et d'écologie.
 
 Points positif :    
 - Le DataCenter Canadien et le système de refroidissement est alimenté à 100% grâce à un barrage hydraulique et le DataCenter Français ne tourne qu'avec des énergie renouvelables.
@@ -88,6 +99,7 @@ Apache a tout de même quelque points négatifs mais ils ne nous impacterons pas
 
 # Sources :   
 
+APACHE : https://fr.wikipedia.org/wiki/Apache_HTTP_Server   
 NGINX : https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/   
 Apache Web Server : https://www.sumologic.com/blog/apache-web-server-introduction/      
 NGINX VS Apache Web Server : https://www.hostinger.com/tutorials/nginx-vs-apache-what-to-use/   
