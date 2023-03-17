@@ -45,6 +45,6 @@ Nous avons choisi de mettre 2 firewalls dans pour protéger les services interne
 
 *  Explication du schéma de l'infrastructure de conteneurisation   
 
-Les différents réseaux / sous-réseaux sont dans des Docker Network afin d'isoler les conteneurs. Le Firewall est connecté à tout les réseaux et permet de gérer leurs utilisation globale.
+Le schéma montre comment les conteneurs Docker sont configurés sur le VPS (Virtual Private Server). Les Docker networks sont utilisés pour isoler les conteneurs dans différents réseaux. Chaque conteneur peut interagir avec les autres conteneurs connectés au même réseau (DMZ/Trusted Zone/Zone Woodytoys), et peu potentiellement atteindre un autre réseaux avec un routage correspondant. On isoles donc les différent services/applications afin d'avoir une meilleure sécurité globale et permet de facilement ajouter au projet étant donné qu'une nouvelle application est rajoutée tout en étant isolés. Chaque partie étant indépendante dans son propre conteneur, les tests et avancement sur le projet seront plus sur et simple d'implémentation.
 
 
