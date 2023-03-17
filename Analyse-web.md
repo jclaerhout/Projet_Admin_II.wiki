@@ -2,7 +2,7 @@ Maxence Demaiffe 2TL2-3
 
 ***
 
-# Besoins Fonctionnels   
+# Besoins exprimé dans le cahier des charges   
 Le client souhaite 3 sites web différents :
 * Outil ERP web
 
@@ -19,7 +19,9 @@ Site de vente en ligne qui doit être uniquement accessible aux revendeurs poten
 
 # Besoin Techniques   
 
-* 
+* Serveur HTTPS Apache2
+* Connexion avec la DB
+* Connexion possible avec d'autres conteneurs
 
 # Choix architecturaux
  
