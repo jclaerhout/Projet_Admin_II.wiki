@@ -9,7 +9,8 @@ Julien Claerhout - Maxence Demaiffe - Justin Hespel Louis
 
 **Zone sécurisé (Trusted zone)**  
 
-Cette zone contient les serveurs de confiances protégé par un firewall. Celle-ci troix différents:  
+Cette zone contient les serveurs de confiances protégé par un firewall.  
+Elle contient ces trois services:   
 
 * **Resolveur DNS**  
 * **SOA interne**  
