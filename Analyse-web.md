@@ -50,13 +50,17 @@ NGINX | Gratuit(opensource) | Complète avec des mises à jour suffisantes | 100
 ***
 
 # Choix Architecturaux   
+
 ***Structure***
+
 * Le serveur WEB se trouvera dans la DMZ  
 * La DB se trouvera elle dans la trusted zone 
 * La DMZ sera la première zone de notre réseaux depuis internet   
 * La zone DMZ contiendra tous les services qui peuvent être accessible par l'extérieur    
-* La trusted zone contiendra tous les services qui ne peuvent être accessibles que par l'intérieur   
+* La trusted zone contiendra tous les services qui ne peuvent être accessibles que par l'intérieur
+
 ***A mettre en place***
+
 * Positionnement des serveurs web et de la base de données   
 Le serveur web(woodytoys.be) est placé dans la DMZ car elle interagira avec l'extérieur.   
 La DB quant à elle a été placée dans la trusted zone afin de mieux protéger les données et de mieux limiter l'accès à celle-ci.   
