@@ -29,45 +29,24 @@ Pour finir, il sera nécessaire d'utiliser un logiciel de filtrage pour vérifie
 
 **Solutions SMTP possible:** Sendmail, Postfix ou Exim(MTA).   
 
-1. **Sendmail**  
+1. **Sendmail**  [3]  
 
 Ce MTA est installé par défaut sur la plupart des systèmes Unix mais c'est une solution vieillissante.  
-En effet, Sendmail pourrait disparaître dans les prochaines années. Sa part de marché a considérablement chuté depuis 1996, 80% des serveurs de messageries publics l'utilisent à cette époque pour plus que quelque 4% de nos jours.  
-
-|Avantages|Inconvénients|
-|-------------------------|-------------------------|
-|Configuration impressionnante|Mécanismes de sécurité faibles|
-|Très portable|La personnalisation peut être difficile|
-|Flexibilité considérable|  
+En effet, Sendmail pourrait disparaître dans les prochaines années. Sa part de marché a considérablement chuté depuis 1996, 80% des serveurs de messageries publics l'utilisent à cette époque pour plus que quelque 4% de nos jours.   
 
 Malheureusement, Sendmail ne peut rivaliser avec Postfix ou Exim dans aucun domaine. Aucune raison évidente ne justifie l'installation de ce MTA.
 
-2. **Postfix**  
+2. **Postfix**  [3]  
 
 Postfix a été créé comme alternative à Sendmail. Il vise à être plus performant en terme de rapidité, de sécurité et facilité d’administration.
 Il propose une multitude d'options, de fonctions et de paramètres, avec un design centré sur la sécurité. Il dispose d'un gestionnaire de files d'attente centrales (contrairement à Exim) et est capable de gérer les files d'attente à un niveau plus élevé et à une vitesse plus impressionnante.
 
-|Avantages|Inconvénients|
-|-------------------------|-------------------------|
-|Orienté sécurité|Difficile à personnaliser|
-|Bonne documentation accessible facilement|
-|Compatible avec Sendmail|
-|Vitesse de mis en file d'attente élevée|
-|Configuration simple|
-
-3. **Exim**  
+3. **Exim**  [3]  
 
 Exim dispose de fonctionnalités d'intégration exceptionnelle et peut fournir aux administrateurs systèmes ce dont ils ont besoin. Il est capable de prendre en charge la plupart des fonctionnalités MTA et va également avec cPanel, qui est l'un des panneaux de contrôle les plus connus et les plus utilisés disponibles pour les propriétaires de domaine.
-
-|Avantages|Inconvénients|
-|-------------------------|-------------------------|
-|Compatible avec Sendmail|Peut être compliqué à prendre en main|
-|Grande communauté|La vitesse de mise en file d'attente peut être lente|
-|Prise en charge de cPanel|L'architecture est monolithique|
-|Belle évolutivité|
-|Configuration flexible|
-
 Développé pour fonctionner uniquement sur un système d'exploitation Unix.  
+
+**INSERER AVANTAGES ET INCONVENIENTS**
 
 **Solution POP/IMAP possible:** Dovecot, Cyrus ou Courrier Mail Server.  
 
@@ -82,7 +61,9 @@ Cyrus est un serveur de courriel (MDA) créé dans le but d'optimiser la fiabili
 3. **Courrier mail server**  
 
 Serveur d’agent de transfert de courrier qui fournit des services tels que : ESMTP, IMAP, POP3, SMAP, webmail et liste de diffusion avec des composants individuels. Il est surtout connu pour son composant serveur IMAP.
- 
+
+**INSERER AVANTAGES ET INCONVENIENTS**
+
 ### Justification du choix  
 
 * **Choix SMTP:**  
@@ -163,7 +144,7 @@ Outlook organise les courriers électroniques, calendriers, contacts, tâches et
 # Bibliographie
 Documentation SMTP : https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol  
 Documentation POP/IMAP : https://support.microsoft.com/fr-fr/office/que-sont-les-protocoles-pop-et-imap-ca2c5799-49f9-4079-aefe-ddca85d5b1c9  
-Quel MTA est le meilleur ? https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/  
+[3] Quel MTA est le meilleur ? https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/  
 Documentation Postfix : https://fr.wikipedia.org/wiki/Postfix  
 Documentation Exim : https://fr.wikipedia.org/wiki/Exim  
 Qu'est ce que Dovecot ? https://stackshare.io/dovecot  
