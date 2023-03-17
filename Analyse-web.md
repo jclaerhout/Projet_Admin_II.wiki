@@ -52,7 +52,11 @@ NGINX | Le plus fiable en therme d'évolutivité et de vitesse/Traite de nombreu
 
 * Le serveur WEB se trouvera dans la DMZ  
 * La DB se trouvera elle aussi dans la DMZ 
-* La DMZ sera la première zone de notre réseaux depuis internet
+* La DMZ sera la première zone de notre réseaux depuis internet   
+* La zone DMZ contiendra tous les services qui peuvent être accessible par l'extérieur    
+* La trusted zone contiendra tous les services qui ne peuvent être accessibles que par    l'intérieur
+
+Nous avons un serveur web se trouvant dans la DMZ et un autre dans l'intranet. Celui dans la DMZ qui est le site vitrine ([www.woodytoys.be](http://www.woodytoys.be/)) sera accessible à tous mais celui dans l'intranet (b2b.woodytoys.be) est seulement destiné au revendeur donc seulement accessible en interne.
 
 ***
 
