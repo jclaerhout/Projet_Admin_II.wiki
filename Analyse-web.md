@@ -2,7 +2,7 @@ Maxence Demaiffe 2TL2-3
 
 ***
 
-# Besoins Techniques
+# Besoins Fonctionnels   
 Le client souhaite 3 sites web différents :
 * Outil ERP web
 
@@ -16,6 +16,10 @@ Site web qui servira pour toutes les personnes qui tentent d'accéder au site de
 Site de vente en ligne qui doit être uniquement accessible aux revendeurs potentiels. Ce site est dynamique et sera fait en PHP/MySQL
 
 ***
+
+# Besoin Techniques   
+
+* 
 
 # Choix architecturaux
  
