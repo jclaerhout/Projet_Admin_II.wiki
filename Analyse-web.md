@@ -103,14 +103,14 @@ Apache a tout de même quelque points négatifs mais ils ne nous impacterons pas
 
 # Sources :   
 
-[1] APACHE : https://httpd.apache.org/   
-[2] APACHE : https://fr.wikipedia.org/wiki/Apache_HTTP_Server    
-[3] NGINX : https://www.nginx.com/   
-[4] NGINX : https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/   
-[5] Comparaisons de performances : https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/        
-[6] PlanetHoster : https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/   
-[7] Infomaniak : https://lesmakers.fr/infomaniak/   
-[8] Comparaison Green Web Hosting : https://www.journaldugeek.com/hebergeur/ecologique/      
+[1] APACHE : https://httpd.apache.org/ consulté le 05/03/2023      
+[2] APACHE : https://fr.wikipedia.org/wiki/Apache_HTTP_Server consulté le 17/03/2023      
+[3] NGINX : https://www.nginx.com/ consulté le 05/03/2023         
+[4] NGINX : https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/ consulté le 05/03/2023         
+[5] Comparaisons de performances : https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/ consulté le 17/03/2023           
+[6] PlanetHoster : https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/ consulté le 05/03/2023      
+[7] Infomaniak : https://lesmakers.fr/infomaniak/ consulté le 05/03/2023      
+[8] Comparaison Green Web Hosting : https://www.journaldugeek.com/hebergeur/ecologique/ consulté le 05/03/2023         
 
 
 
