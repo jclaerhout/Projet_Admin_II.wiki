@@ -44,7 +44,7 @@ Serveur web open source populaire qui inclut également un serveur proxy IMAP/PO
 
 Choix | Prix | Documentation | Performance  
 --- | ------------- | ----------|-----------
-APACHE Web Server | Gratuit | Très complète avec de nouvelle mise à jour régulièrement | Stable, 400 connexions possible en simultané,  [[5]](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/)
+APACHE Web Server | Gratuit | Très complète avec de nouvelle mise à jour régulièrement | Stable, 400 connexions possible en simultané, Fiable [[5]](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/)
 NGINX | Gratuit | Complète avec des mises à jour suffisantes | 1000 connexions en simultané et très fiable en terme d'évolution du trafic  [[5]](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/)
 
 ***
