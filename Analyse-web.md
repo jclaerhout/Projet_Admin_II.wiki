@@ -29,11 +29,11 @@ Site de vente en ligne qui doit être uniquement accessible aux revendeurs poten
 
 # Choix de logiciel
  
-* [APACHE Web Server](https://httpd.apache.org/)[1]
+* [APACHE Web Server](https://httpd.apache.org/)[1][2]
 
 Le plus populaire et open source serveur web dans le monde. Développé par Apache Software Foundation. Le serveur web Apache peut être installé sur presque tous les systèmes d'opération comme Linux, Unix, Windows, Mac OS X et plus. Presque 60% des serveurs web tournent sous APACHE web serveur.
 
-* [NGINX](https://www.nginx.com/)[2]
+* [NGINX](https://www.nginx.com/)[2][3]
 
 Serveur web open source populaire qui inclut également un serveur proxy IMAP/POP3. Il est utilisé par 7.5% des domaines dans le monde. Connu pour ses grandes performances, stabilité et configuration simple, NGINX n'utilise presque pas de ressource.
 
@@ -103,9 +103,9 @@ Apache a tout de même quelque points négatifs mais ils ne nous impacterons pas
 # Sources :   
 
 APACHE [1] : https://httpd.apache.org/
-APACHE 2 : https://fr.wikipedia.org/wiki/Apache_HTTP_Server   
-NGINX [2] : https://www.nginx.com/   
-NGINX 2 : https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/   
+APACHE [2] : https://fr.wikipedia.org/wiki/Apache_HTTP_Server   
+NGINX [3] : https://www.nginx.com/   
+NGINX [4] : https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/   
 Apache Web Server : https://www.sumologic.com/blog/apache-web-server-introduction/      
 NGINX VS Apache Web Server : https://www.hostinger.com/tutorials/nginx-vs-apache-what-to-use/   
 Comparatif global : https://detechter.com/the-battle-of-the-web-servers-apache-vs-nginx-vs-lighttpd-2/    
