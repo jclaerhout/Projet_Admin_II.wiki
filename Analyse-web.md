@@ -43,8 +43,8 @@ Serveur web open source populaire qui inclut également un serveur proxy IMAP/PO
 
 Choix | Prix | Documentation | Performance  
 --- | ------------- | ----------|-----------
-APACHE Web Server | Gratuit | Très complète | 400 connexions en simultané [5]
-NGINX | Gratuit | Complète | 1000 connexions en simultané [5]
+APACHE Web Server | Gratuit | Très complète | 400 connexions en simultané [[5]](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/)
+NGINX | Gratuit | Complète | 1000 connexions en simultané [[5]](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/)
 
 ***
 
@@ -108,7 +108,7 @@ Apache a tout de même quelque points négatifs mais ils ne nous impacterons pas
 [4] NGINX : https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/   
 [5] Comparaisons de performances : https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/        
 [6] PlanetHoster : https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/   
-[7] Infomaniak : https://lesmakers.fr/infomaniak/
+[7] Infomaniak : https://lesmakers.fr/infomaniak/   
 [8] Comparaison Green Web Hosting : https://www.journaldugeek.com/hebergeur/ecologique/      
 
 
