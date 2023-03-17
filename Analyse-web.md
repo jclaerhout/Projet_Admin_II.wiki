@@ -25,13 +25,14 @@ Site de vente en ligne qui doit être uniquement accessible aux revendeurs poten
 * Connexion avec la DB (MySQL)
 * Connexion possible avec d'autres conteneurs
 * Récupération de données depuis un site
-* Changement de port d'écoute en fonction du service (HTTP / HTTPS)   
+* Changement de port d'écoute en fonction du service (HTTP / HTTPS)
+* Support de plusieurs utilisateurs en simultané   
 
 # Choix de logiciel
  
 * [APACHE Web Server] [[1]](https://httpd.apache.org/)[[2]](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
 
-Le plus populaire et open source serveur web dans le monde. Développé par Apache Software Foundation. Le serveur web Apache peut être installé sur presque tous les systèmes d'opération comme Linux, Unix, Windows, Mac OS X et plus. Près de 60% des serveurs web français tournent sous APACHE web serveur.   
+Le plus populaire et open source serveur web dans le monde. Développé par Apache Software Foundation. Le serveur web Apache peut être installé sur presque tous les systèmes d'opération comme Linux, Unix, Windows, Mac OS X et plus. Près de 60% des serveurs web français tournent sous APACHE web serveur.
 
 * [NGINX] [[3]](https://www.nginx.com/)[[4]](https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/)
 
@@ -43,8 +44,8 @@ Serveur web open source populaire qui inclut également un serveur proxy IMAP/PO
 
 Choix | Prix | Documentation | Performance  
 --- | ------------- | ----------|-----------
-APACHE Web Server | Gratuit | Très complète | 400 connexions en simultané [[5]](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/)
-NGINX | Gratuit | Complète | 1000 connexions en simultané [[5]](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/)
+APACHE Web Server | Gratuit | Très complète avec de nouvelle mise à jour régulièrement | Stable, 400 connexions possible en simultané,  [[5]](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/)
+NGINX | Gratuit | Complète avec des mises à jour suffisantes | 1000 connexions en simultané et très fiable en terme d'évolution du trafic  [[5]](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/)
 
 ***
 
