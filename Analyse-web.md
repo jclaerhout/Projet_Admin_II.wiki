@@ -62,10 +62,10 @@ NGINX | Gratuit(opensource) | Complète avec des mises à jour suffisantes | 100
 ***A mettre en place***
 
 * Positionnement des serveurs web et de la base de données :   
-Le serveur web(woodytoys.be) est placé dans la DMZ car elle interagira avec l'extérieur. La DB quant à elle a été placée dans la trusted zone afin de mieux protéger les données et de mieux limiter l'accès à celle-ci.   
+Le serveur web est placé dans la DMZ car elle interagira avec l'extérieur. La DB et le site interne (ERP) quant à eux ont été placée dans la trusted zone afin de mieux protéger les données et de mieux limiter leurs accès.
 
-* Séparation des deux sites web :   
-Le client souhaite avoir un site web accessible en interne(b2b.woodytoys.be) et un autre en externe(woodytoys.be), on va donc les séparer en deux.  Le site statique sera donc placé dans la DMZ car ce n'est qu'une vitrine(statique) et il ne fera pas appel à la base de donnée. La base de donnée et le serveur web interne quant à eux seront placés dans la trusted zone et ne sera accessible seulement en interne pour des raisons évidentes de sécuritées.
+* Séparation des sites web :   
+Le client souhaite avoir un site web accessible en interne (ERP) et deux autres en externe(woodytoys.be et b2b.woodytoys.be), on va donc les séparer en deux.  Le site (woodytoys.be) sera donc placé dans la DMZ car ce n'est qu'une vitrine(statique) et il ne fera pas appel à la base de donnée. Le site dynamique (b2b.woodytoys.be) sera lui aussi dans la DMZ et fera appel à la DB.
 
 
 
