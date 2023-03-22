@@ -3,7 +3,7 @@ Julien Claerhout - Maxence Demaiffe - Justin Hespel Louis
 
 # Schéma du réseau WoodyToys  
 
-![Schema_Woodytoys](https://user-images.githubusercontent.com/115146900/226839687-a7c82223-4edb-4c05-bad2-57db89d02c50.png)
+![Schéma_Woodytoys drawio](https://user-images.githubusercontent.com/115146900/226847200-8cce29c8-d320-43ea-8a48-100918f1f21f.png)
 
 ## Explication  
 
