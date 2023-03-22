@@ -3,7 +3,7 @@ Julien Claerhout - Maxence Demaiffe - Justin Hespel Louis
 
 # Schéma du réseau WoodyToys  
 
-![Schéma_Woodytoys drawio (2)](https://user-images.githubusercontent.com/93406828/225556340-2cd451a6-3b50-4c6b-a893-d8225998579d.png)
+![Schema_Woodytoys](https://user-images.githubusercontent.com/115146900/226839687-a7c82223-4edb-4c05-bad2-57db89d02c50.png)
 
 ## Explication  
 
@@ -14,19 +14,22 @@ Elle contient ces trois services:
 
 * **Resolveur DNS**  
 * **SOA interne**  
-* **Base de données**  
-
-Précision pour la base de données : La partie la plus sensible du réseau car elle contient les informations de l'entreprise et des clients. Il est donc impératif qu'elle soit sécurisée.  
-Comme elle doit être accessible depuis l'extérieur, on aurait pu la placer dans le DMZ mais cela aurait représenté une grosse faille de sécurité! On a donc préféré la placer dans la zone sécurisé protégé par un pare-feu supplémentaire. 
+* **Web interne (ERP)**  
 
 **Zone démilitarisée (DMZ)**  
 
 Un sous-réseau séparé du réseau local et isolé de celui-ci ainsi que d'Internet (ou d'un autre réseau) par un pare-feu. Ce sous-réseau contient les machines étant susceptibles d'être accédées depuis Internet, et qui n'ont pas besoin d'accéder au réseau local.
 Elle contient 3 serveurs différents:  
 
-* **Web**  
+* **Web externe**  
 * **Mail**  
 * **SOA externe**  
+
+**Zone base de données**  
+
+La partie la plus sensible du réseau car elle contient les informations de l'entreprise et des clients. Il est donc impératif qu'elle soit sécurisée.  
+Comme plusieurs serveurs doivent accéder à la DB, venant de différentes zones (DMZ, Trusted Zone), il importe d'isoler la DB dans une zone séparée, avec des pare-feux adéquat, ce que nous avons décider de faire.
+On ne peut pas la placer dans le DMZ car cela aurait représenté une grosse faille de sécurité et ce n'est pas non plus une bonne idée de la mettre en Trusted Zone, car cette dernière recevrait alors du trafic en provenance de la DMZ, donc potentiellement dangereux.   
 
 **Zone Woodytoys**  
 
@@ -34,20 +37,20 @@ Cette zone reprend tout les sous-réseaux de l'entreprise woodytoys.
 
 **Firewall**  
 
-Nous avons choisi de mettre 2 firewalls dans pour protéger les services internes et la zone woodytoys de l'extérieur. Grâce à cela, l'on évite de faire passer les requêtes internes par le firewall exposé à internet.
+Nous avons choisi de mettre 2 firewalls pour protéger les services internes et la zone woodytoys de l'extérieur. Grâce à cela, l'on évite de faire passer les requêtes internes par le firewall exposé à internet.
 
 ***
 
 # Schéma de l'infrastructure de conteneurisation  
-
-![Schéma-infra](https://user-images.githubusercontent.com/115146900/225709932-25c00bc9-8158-4bd1-9478-facde109f06f.png)  
+ 
+![Schéma conteneurisation](https://user-images.githubusercontent.com/115146900/226839761-de9dde85-e66b-4a6f-85a2-c1f739572fcb.png)
 
 ## Explication  
 
 * Réseaus et zones  
 
 > 3 Réseaux:  
-1. Entre le switch layer 3 et le firewall externe. Son rôle est d'isoler notre installation de l'exterieur pour des raisons de sécurité. 
+1. Entre l'ISP et le firewall externe. Son rôle est d'isoler notre installation de l'exterieur pour des raisons de sécurité. 
 2. Le réseau interne qui est composé de la zone woodytoys et de la zone sécurisée.  
 3. Le réseau qui contient la DMZ qui à un accés externe à notre système grâce à sa connection au switch layer 3.  
 
