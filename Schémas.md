@@ -43,7 +43,7 @@ Nous avons choisi de mettre 2 firewalls pour protéger les services internes et 
 
 # Schéma de l'infrastructure de conteneurisation  
  
-![Schéma conteneurisation](https://user-images.githubusercontent.com/115146900/226839761-de9dde85-e66b-4a6f-85a2-c1f739572fcb.png)
+![image](https://user-images.githubusercontent.com/115146900/226843234-b27740dd-b889-4df7-913f-0e20b3e3ca65.png)
 
 ## Explication  
 
@@ -51,16 +51,16 @@ Nous avons choisi de mettre 2 firewalls pour protéger les services internes et 
 
 > 3 Réseaux:  
 1. Entre l'ISP et le firewall externe. Son rôle est d'isoler notre installation de l'exterieur pour des raisons de sécurité. 
-2. Le réseau interne qui est composé de la zone woodytoys et de la zone sécurisée.  
-3. Le réseau qui contient la DMZ qui à un accés externe à notre système grâce à sa connection au switch layer 3.  
+2. Le réseau interne qui est composé de la zone base de données et de la zone sécurisée.  
+3. Le réseau qui contient la DMZ qui à un accés externe à notre système grâce à sa connection au switch layer firewall externe.  
 
 > 3 zones (Docker network):  
-1. La zone démilitarisé (DMZ)
-2. La zone de confiance (trusted zone)
-3. La zone woodytoys
+1. La zone démilitarisé (DMZ network)
+2. La zone de confiance (trusted network)
+3. La zone base de données (database network)
 
 *  Explication  
 
-Le schéma montre comment les conteneurs Docker sont configurés sur le VPS (Virtual Private Server). Les Docker networks sont utilisés pour isoler les conteneurs dans différents réseaux. Chaque conteneur peut interagir avec les autres conteneurs connectés au même réseau (DMZ/Trusted Zone/Zone Woodytoys), et peut potentiellement atteindre un autre réseau avec un routage correspondant. On isoles donc les différent services/applications afin d'avoir une meilleure sécurité globale et permet de facilement ajouter au projet étant donné qu'une nouvelle application est rajoutée tout en étant isolés. Chaque partie étant indépendante dans son propre conteneur, les tests et avancement sur le projet seront plus sur et simple d'implémentation.
+Le schéma montre comment les conteneurs Docker sont configurés sur le VPS (Virtual Private Server). Les Docker networks sont utilisés pour isoler les conteneurs dans différents réseaux. Chaque conteneur peut interagir avec les autres conteneurs connectés au même réseau, et peut potentiellement atteindre un autre réseau avec un routage correspondant. On isoles donc les différent services/applications afin d'avoir une meilleure sécurité globale et permet de facilement ajouter au projet étant donné qu'une nouvelle application est rajoutée tout en étant isolés. Chaque partie étant indépendante dans son propre conteneur, les tests et avancement sur le projet seront plus sur et simple d'implémentation.
 
 
