@@ -9,7 +9,7 @@ Julien Claerhout - Maxence Demaiffe - Justin Hespel Louis
 
 **Zone sécurisé (Trusted zone)**  
 
-Cette zone contient les serveurs de confiances protégé par un firewall.  
+Cette zone contient les serveurs interne et de confiances protégé par un firewall.  
 Elle contient ces trois services:   
 
 * **Resolveur DNS**  
@@ -28,7 +28,7 @@ Elle contient 3 serveurs différents:
 **Zone base de données**  
 
 La partie la plus sensible du réseau car elle contient les informations de l'entreprise et des clients. Il est donc impératif qu'elle soit sécurisée.  
-Comme plusieurs serveurs doivent accéder à la DB, venant de différentes zones (DMZ, Trusted Zone), il importe d'isoler la DB dans une zone séparée, avec des pare-feux adéquat, ce que nous avons décider de faire.
+Comme plusieurs serveurs doivent accéder à la base de données, venant de différentes zones (DMZ, Trusted Zone), il importe de l'isoler dans une zone séparée, avec des pare-feux adéquat, ce que nous avons décider de faire.
 On ne peut pas la placer dans le DMZ car cela aurait représenté une grosse faille de sécurité et ce n'est pas non plus une bonne idée de la mettre en Trusted Zone, car cette dernière recevrait alors du trafic en provenance de la DMZ, donc potentiellement dangereux.   
 
 **Zone Woodytoys**  
@@ -52,7 +52,7 @@ Nous avons choisi de mettre 2 firewalls pour protéger les services internes et 
 > 3 Réseaux:  
 1. Entre l'ISP et le firewall externe. Son rôle est d'isoler notre installation de l'exterieur pour des raisons de sécurité. 
 2. Le réseau interne qui est composé de la zone base de données et de la zone sécurisée.  
-3. Le réseau qui contient la DMZ qui à un accés externe à notre système grâce à sa connection au switch layer firewall externe.  
+3. Le réseau qui contient la DMZ qui à un accés externe à notre système grâce à sa connection au firewall externe.  
 
 > 3 zones (Docker network):  
 1. La zone démilitarisé (DMZ network)
