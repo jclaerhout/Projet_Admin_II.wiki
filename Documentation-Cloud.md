@@ -33,7 +33,7 @@ Dans le menu  "IAM et administration" l'on peut ajouter ou supprimer les accès 
 ![image](https://user-images.githubusercontent.com/93406828/232537818-8ca6074c-a1bf-475c-972f-4517aacdeb7d.png)
 
 
-## Configure les règle Pare-feu 
+## Configurer les règle Pare-feu 
 Dans le menu Pare-feu l'on peux peux configurer les règles de Pare-feu
 ![image](https://user-images.githubusercontent.com/93406828/232559223-4e1b115d-427d-4515-a2ba-cc07db49f413.png)
 
