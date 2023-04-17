@@ -34,5 +34,5 @@ Dans le menu  "IAM et administration" l'on peut ajouter ou supprimer les accès 
 
 
 # Documentation officielle 
-* Google Cloud: https://cloud.google.com/docs?hl=fr
+* Google Cloud: https://cloud.google.com/docs
 * Google Compute Engine: https://cloud.google.com/compute/docs
