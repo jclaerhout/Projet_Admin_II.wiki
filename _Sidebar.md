@@ -7,6 +7,6 @@
    - [Mail](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-mail)
    - [Web](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-web)
 4. [Guides de maintenance]()
-   - [Cloud]()
+   - [Cloud](https://github.com/jclaerhout/Projet_Admin_II/wiki/Guide-de-maintenance-Cloud)
    - [Mail]()
    - [Web]()
