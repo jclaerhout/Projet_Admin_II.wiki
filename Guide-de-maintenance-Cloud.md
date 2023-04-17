@@ -9,6 +9,8 @@ Depuis le menu compute engine l'on peux voir les instances de VM que l'on possè
 ![image](https://user-images.githubusercontent.com/93406828/232541524-a6f82a06-187f-4889-abcf-6644da273c78.png)
 
 
+Dans le menu monitoring on a toutes les informations de l'utilisation hardware
+
 ![image](https://user-images.githubusercontent.com/93406828/232541957-5200be7b-6185-47ff-8197-77a706a44ad5.png)
 
 
@@ -16,4 +18,11 @@ Depuis le menu compute engine l'on peux voir les instances de VM que l'on possè
 Pour rajouter/supprimer quelqu'un sur le projet ou gérer les accès il faut aller dans le menu "IAM et administration"
 
 ![image](https://user-images.githubusercontent.com/93406828/232537818-8ca6074c-a1bf-475c-972f-4517aacdeb7d.png)
+
+
+# Documentation officielle Google Compute Engine
+https://cloud.google.com/compute/docs
+
+# Documentation officielle Google Cloud
+https://cloud.google.com/docs?hl=fr
 
