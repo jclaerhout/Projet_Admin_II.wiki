@@ -28,7 +28,7 @@ Dans le menu monitoring on a toutes les informations de l'utilisation hardware
 
 
 ## Ajout d'administrateurs
-Pour rajouter/supprimer quelqu'un sur le projet ou gérer les accès il faut aller dans le menu "IAM et administration"
+Dans le menu  "IAM et administration" l'on peut ajouter ou supprimer les accès d'une personne au projet
 
 ![image](https://user-images.githubusercontent.com/93406828/232537818-8ca6074c-a1bf-475c-972f-4517aacdeb7d.png)
 
