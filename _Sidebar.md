@@ -6,7 +6,7 @@
 
 ## Cloud
 * [Analyse Cloud](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-cloud)
-* [Documentation Cloud](https://github.com/jclaerhout/Projet_Admin_II/wiki/Guide-de-maintenance-Cloud)
+* [Documentation Cloud](https://github.com/jclaerhout/Projet_Admin_II/wiki/Documentation-Cloud)
 
 ## Web
 * [Analyse Web](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-web)
