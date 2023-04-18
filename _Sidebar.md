@@ -5,7 +5,7 @@
 * [Schémas](https://github.com/jclaerhout/Projet_Admin_II/wiki/Sch%C3%A9mas)
 
 ## DNS  
-* [Documentation DNS]()  
+* [Documentation DNS](https://github.com/jclaerhout/Projet_Admin_II/wiki/Documentation-DNS)  
 
 ## Cloud
 * [Analyse Cloud](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-cloud)
@@ -17,4 +17,4 @@
 
 ## Mail
 * [Analyse Mail](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-mail)
-* [Documentation Mail]()
+* [Documentation Mail](https://github.com/jclaerhout/Projet_Admin_II/wiki/Documentation-mail)
