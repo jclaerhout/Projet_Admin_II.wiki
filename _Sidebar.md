@@ -4,6 +4,9 @@
 * [Home](https://github.com/jclaerhout/Projet_Admin_II/wiki)
 * [Schémas](https://github.com/jclaerhout/Projet_Admin_II/wiki/Sch%C3%A9mas)
 
+## DNS  
+* [Documentation DNS]()  
+
 ## Cloud
 * [Analyse Cloud](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-cloud)
 * [Documentation Cloud](https://github.com/jclaerhout/Projet_Admin_II/wiki/Documentation-Cloud)
