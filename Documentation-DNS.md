@@ -1,9 +1,11 @@
-Pour ce service, il y a deux container à maintenir, le resolveur et le soa-interne.
+# Fichier de configuration
 
-# Resolveur  
+Pour ce service, il y a deux containers à maintenir et où se trouve des fichiers de configuration. Le resolveur et le soa-interne.
+
+## Resolveur  
 
 Le fichier important dans ce container se trouve ici :  
-**/etc/bind**  
+`/etc/bind`  
 Il se nomme **named.conf**.  
 
 ### Contenu du fichier named.conf  
@@ -13,10 +15,10 @@ Il se nomme **named.conf**.
 Ce fichier contient la configuration de base de bind et définie les noms de la zone interne et de la zone inverse.  
 Les zone sont de type 'forward', pour diriger toutes les requêtes qu'elle contient vers un autre serveur. Ici, vers le serveur qui se trouve dans le champ 'forwarders'.
 
-# Soa-interne  
+## Soa-interne  
 
 Les fichiers important dans ce container se trouve ici :  
-**/etc/bind**  
+`/etc/bind`  
 Ils se nomment **named.conf**, **woodytoys.zone**, **woodytoys.reverse.zone**  
 
 ### Contenu du fichier named.conf  
@@ -37,3 +39,31 @@ Ce fichier contient un ressource record de type NS qui réfère au nom de la mac
 ![image](https://user-images.githubusercontent.com/115146900/232737887-146b8817-3612-49fa-8178-0a5152c580dc.png)  
 
 Légèrement différent de woodytoys.zone mais cette fois ci, contient des pointer records qui sont le contraire des resources records A. Ils font correspondre les  adresse IP aux noms d'hôte de leur machine.
+
+# Commandes utiles pour le service DNS  
+
+**Ajouter**
+* Ajout d'un serveur : il faut ajouter une ligne dans le fichier de zone et redémarrer
+commande : "nom serveur" IN "type d'adresse" "ip"
+
+**Supprimer**
+* Suppression d'un serveur : il faut retirer la ligne qui concerne le serveur dans le fichier de zone et redémarrer
+
+**Modifier**
+* Modifier un serveur : modifier la ligne qui concerne le serveur dans le fichier de zone et redémarrer
+
+# Troubleshooting  
+
+## Collecte d'information pour localiser le problème  
+
+### Commandes :
+
+* vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]` [man page ping](https://linux.die.net/man/8/ping)
+* effectuer des requêtes DNS à l'aide de la commande : dig -> utilisation : `dig @[10.0.0.3] [nom-de-domaine]` [man page dig](https://linux.die.net/man/1/dig)
+* vérifier si les ports sont bien ouvert : `nmap` -> utilisation : `nmap localhost` [man page nmap](https://linux.die.net/man/1/nmap)
+* regarder si les service tourne `sudo service --status-all`  
+
+### Configs :
+
+* Vérifier les configs de bind: `named-checkconf /etc/bind/named.conf` [man page checkconf](https://linux.die.net/man/8/named-checkconf)
+* Vérifier les configs de zone: `named-checkzone [nom de zone] [nom du fichier de zone]` [man page checkzone](https://linux.die.net/man/8/named-checkzone)  
