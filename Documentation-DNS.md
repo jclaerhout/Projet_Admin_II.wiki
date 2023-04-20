@@ -73,4 +73,10 @@ commande : "nom serveur" IN "type d'adresse" "ip"
 
 ### Logs :  
 
-`docker logs [nom du container]`
+* `docker logs [nom du container]`  
+
+# Erreurs fréquentes  
+
+* Un port est déjà utilisé par un container  
+* Une erreur ou oublie dans la ligne de commande du run  
+* L'autorisation de query depuis un groupe d'utilisateur
