@@ -44,7 +44,10 @@ Légèrement différent de woodytoys.zone mais cette fois ci, contient des point
 
 **Ajouter**
 * Ajout d'un serveur : il faut ajouter une ligne dans le fichier de zone et redémarrer
-commande : "nom serveur" IN "type d'adresse" "ip"
+commande : "nom serveur" IN "type d'adresse" "ip"  
+* Ajout d'une zone : 
+    - Ajout des spécification de la zone dans les fichiers `named.conf` du resolver et du soa.  
+    - Création des fichiers zone dans le soa.
 
 **Supprimer**
 * Suppression d'un serveur : il faut retirer la ligne qui concerne le serveur dans le fichier de zone et redémarrer
@@ -58,12 +61,16 @@ commande : "nom serveur" IN "type d'adresse" "ip"
 
 ### Commandes :
 
-* vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]` [man page ping](https://linux.die.net/man/8/ping)
-* effectuer des requêtes DNS à l'aide de la commande : dig -> utilisation : `dig @[10.0.0.3] [nom-de-domaine]` [man page dig](https://linux.die.net/man/1/dig)
-* vérifier si les ports sont bien ouvert : `nmap` -> utilisation : `nmap localhost` [man page nmap](https://linux.die.net/man/1/nmap)
-* regarder si les service tourne `sudo service --status-all`  
+* Vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]` [man page ping](https://linux.die.net/man/8/ping)
+* Effectuer des requêtes DNS à l'aide de la commande : dig -> utilisation : `dig @[10.0.0.3] [nom-de-domaine]` [man page dig](https://linux.die.net/man/1/dig)
+* Vérifier si les ports sont bien ouvert : `nmap` -> utilisation : `nmap localhost` [man page nmap](https://linux.die.net/man/1/nmap)
+* Regarder si les service tourne `sudo service --status-all`  
 
 ### Configs :
 
 * Vérifier les configs de bind: `named-checkconf /etc/bind/named.conf` [man page checkconf](https://linux.die.net/man/8/named-checkconf)
 * Vérifier les configs de zone: `named-checkzone [nom de zone] [nom du fichier de zone]` [man page checkzone](https://linux.die.net/man/8/named-checkzone)  
+
+### Logs :  
+
+`docker logs [nom du container]`
