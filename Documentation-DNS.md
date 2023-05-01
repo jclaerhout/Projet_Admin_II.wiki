@@ -76,9 +76,24 @@ commande : "nom serveur" IN "type d'adresse" "ip"
 * `docker logs [nom du container]`  
 
 # Erreurs fréquentes  
+  
+* Oubli de mettre un point à la fin de chaque FQDN  
+  => cause une répétition du nom de domaine à la fin du FQDN erroné
 
-* Un port est déjà utilisé par un container  
-* Une erreur ou oublie dans la ligne de commande du run  
-* L'autorisation de query depuis un groupe d'utilisateur  
+* Oubli de l'ouverture des ports UDP et TCP du port 53 pour le container DNS du service bind9  
+  => le service n'est pas joignable car le port est fermé (ou déjà utilisé par un autre service) et donc inaccessible.
+  Pour ouvrir les ports il faut les définir dans le docker-compose à l'aide de la directive: ports: - "53:53/tcp" - "53:53/udp" ou bien dans le 
+  dockerfile avec : expose 53/udp et expose 53/tcp
+
+* Mauvaise utilisation de la variable $ORIGIN qui permet de définir un alias  
+  => Rend la configuration du fichier de zone hors zone et ne fournit pas le résultat attendu  
+  L'ORIGIN n'est pas une directive indispensable, elle sert à définir un ALIAS pour nommer le SOA du DNS et réutiliser ce nommage facilement dans le 
+  fichier de zone à l'aide d'un « @ ». Ici nous avons fait le choix de ne pas l'utiliser.  
+
+* La délégation du DNS n'est pas effectué sur la zone mère  
+  => Le service ne peut être opérationnel en ligne et est donc inutilisable. Il faut donc le rajouter à la zone mère sous la forme suivante :
+
+  [sous domaine] IN NS [ns.(nomdedomaine)].  
+  [ns.(nomdedomaine)]. IN A [adresse IP du SOA externe]  
 
 [Documentation Bind9](https://doc.ubuntu-fr.org/bind9)
