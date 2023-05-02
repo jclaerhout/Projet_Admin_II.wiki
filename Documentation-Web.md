@@ -50,8 +50,11 @@ Pour l'instant dans notre base de données afin de pouvoir effectuer nos tests i
 
 ![photo_2023-05-02_23-43-43](https://user-images.githubusercontent.com/93406828/235792681-1aeceb05-da8e-4cf3-9d4d-30f4ab365cd4.jpg)
 
+# Commandes utiles pour 
 
-# Commandes utiles pour la Base de données
+## Tester le fonctionnement du serveur web: 
+* `lynx [ip/url du serveur web]`
+* `telnet [ip/url du serveur web]`
 
 ## Se connecter à la base de données mysql:
 * Rentrer dans le container de la base de données:
@@ -60,20 +63,19 @@ Pour l'instant dans notre base de données afin de pouvoir effectuer nos tests i
 * Se connecter à la base de données mysql:
 `mysql -u [nom de l'utilisateur] -p[mot de passe]`
 
-
-## Ajouter un utilisateur:
+## Ajout d'un utilisateur à la Base de données
 * Exemple d'ajout d'utilisateur à la base de données VOIR [CREATE USER documentation](https://dev.mysql.com/doc/refman/8.0/en/create-user.html)  
 Exemple d'utilisation: `CREATE USER [nom de l'utilisateur] IDENTIFIED BY '[mot de passe]';`
 
-## Donner des droits à un utilisateur:
+## Donner des droits à un utilisateur de la Base de données
 * Pour donner des droits à un utilisateur voir [GRANT documentation](https://dev.mysql.com/doc/refman/8.0/en/grant.html)   
 Exemple d'utilisation: `GRANt [rôle] ON [base de données/table] TO [nom de l'utilisateur];`
 
-## Modifier les droits d'un utilisateur;
+## Modifier les droits d'un utilisateur de la Base de données
 * Pour modifier les droits d'un utilisateur mysql voir [ALTER USER documentation](https://dev.mysql.com/doc/refman/8.0/en/alter-user.html)  
 Exemple d'utilisation: 'ALTER USER [nom de l'utilisateur] SET [option] [nouvelle valeur];`
 
-## Supprimer un utilisateur 
+## Supprimer un utilisateur de la Base de données
 * Pour supprimer un utilisateur de la base de données voir [DROP USER documentation](https://dev.mysql.com/doc/refman/8.0/en/drop-user.html)  
 Exemple d'utilisation: `DROP USER [nom de l'utilisateur à supprimer];`
 
