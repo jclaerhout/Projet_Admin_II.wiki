@@ -25,7 +25,7 @@ Ce fichier est susceptible d'être modifier avec l'ajout de spamassassin
 
 * Configuration de Dovecot :   
 La configuration de Dovecot a lieux dans le fichier `dovecot.conf`      
-![image](https://user-images.githubusercontent.com/115147258/235800112-c83939f4-b3bd-4e7f-b60d-2c01815e7f44.png)     
+![image](https://user-images.githubusercontent.com/115147258/235800946-ebb3ebf2-16d2-40b9-a8e9-a9b01d1faad4.png)        
 Ce fichier contient les paramètres de configuration de IMAP et POP3 afin que Dovecot les traite correctement.   
 
 
