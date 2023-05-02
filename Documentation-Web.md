@@ -50,7 +50,7 @@ Pour l'instant dans notre base de données afin de pouvoir effectuer nos tests i
 
 ![photo_2023-05-02_23-43-43](https://user-images.githubusercontent.com/93406828/235792681-1aeceb05-da8e-4cf3-9d4d-30f4ab365cd4.jpg)
 
-# Commandes utiles pour 
+# Commandes utiles
 
 ## Tester le fonctionnement du serveur web: 
 * `lynx [ip/url du serveur web]`
