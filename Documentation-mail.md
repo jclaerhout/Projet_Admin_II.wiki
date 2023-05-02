@@ -1,4 +1,9 @@
-doc mail
-
--Comment faire des ajout/suppression de mail Unix entreprise   
--"Troubleshooting"
+# Organisation et contenu des fichiers
+## Mail
+```
+Projet_Admin_II/Woodytoys/dmz/mail/
+                                 ├── 📜Dockerfile
+                                 └── 📂php
+                                 └── 
+                                 └──
+```
