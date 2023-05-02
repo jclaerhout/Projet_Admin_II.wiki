@@ -38,7 +38,7 @@ Ce fichier contient les paramètres de configuration de IMAP et POP3 afin que Do
 Cette configuration n'est pas encore fonctionnelle et va changer dans un futur proche.   
 
 * Configuration Mutt :   
-Exemple de fichier de configuration `.muttrc_maxence` provenant de `Woodytoys/pc_users/mutt/.muttrc_maxence`   
+Exemple de fichier de configuration du fichier `.muttrc_maxence` provenant de `Woodytoys/pc_users/mutt/.muttrc_maxence`   
 ![image](https://user-images.githubusercontent.com/115147258/235805786-1b0d7e43-6769-48e8-8b8a-902931fb5534.png)   
 
 
