@@ -12,8 +12,8 @@ Il se nomme **named.conf**.
 
 ![image](https://user-images.githubusercontent.com/115146900/232732543-4930e23e-30fe-4d15-b209-0fac411b96f9.png)  
 
-Ce fichier contient la configuration de base de bind et définie les noms de la zone interne et de la zone inverse.  
-Les zone sont de type 'forward', pour diriger toutes les requêtes qu'elle contient vers un autre serveur. Ici, vers le serveur qui se trouve dans le champ 'forwarders'.
+Ce fichier contient la configuration de base de bind et définit les noms de la zone interne et de la zone inverse.  
+Les zones sont de type 'forward', pour diriger toutes les requêtes qu'elle contient vers un autre serveur. Ici, vers le serveur qui se trouve dans le champ 'forwarders'.
 
 ## Soa-interne  
 
@@ -25,20 +25,20 @@ Ils se nomment **named.conf**, **woodytoys.zone**, **woodytoys.reverse.zone**
 
 ![image](https://user-images.githubusercontent.com/115146900/232737596-dad9a220-9dc9-4f6a-b8cb-f677a1a9011f.png)  
 
-Assez similaire au fichier named.conf du resolveur mais, celui-ci empêche la récursion.  
-En ce qui concerne les zones, elles sont ici de type 'master'. Ce qui veut dire que le serveur possède une copie principale des données relatives à la zone et sera en mesure de fournir des réponses autoritaire pour cette zone.
+Assez similaire au fichier named.conf du résolveur mais, celui-ci empêche la récursion.  
+En ce qui concerne les zones, elles sont ici de type 'master'. Ce qui veut dire que le serveur possède une copie principale des données relatives à la zone et sera en mesure de fournir des réponses autoritaires pour cette zone.
 
 ### Contenu du fichier woodytoys.zone  
 
 ![image](https://user-images.githubusercontent.com/115146900/232737737-2d62e028-90b2-44cf-b3ed-753302895706.png)  
 
-Ce fichier contient un ressource record de type NS qui réfère au nom de la machine qui joue le rôle de name serveur dans le domaine, un glue record qui indique l'adresse du name server du sous-domaine et également plusieurs A record qui traduisent les noms d'hôtes de chaque machines du domaine en adresses ip.
+Ce fichier contient un ressource record de type NS qui réfère au nom de la machine qui joue le rôle de name serveur dans le domaine, un glue record qui indique l'adresse du name server du sous-domaine et également plusieurs A record qui traduisent les noms d'hôtes de chaque machine du domaine en adresses ip.
 
 ### Contenu du fichier woodytoys.reverse.zone  
 
 ![image](https://user-images.githubusercontent.com/115146900/232737887-146b8817-3612-49fa-8178-0a5152c580dc.png)  
 
-Légèrement différent de woodytoys.zone mais cette fois ci, contient des pointer records qui sont le contraire des resources records A. Ils font correspondre les  adresse IP aux noms d'hôte de leur machine.
+Légèrement différent de woodytoys.zone mais cette fois-ci, contient des pointer records qui sont le contraire des resources records A. Ils font correspondre les  adresses IP au nom d'hôte de leur machine.
 
 # Commandes utiles pour le service DNS  
 
@@ -46,7 +46,7 @@ Légèrement différent de woodytoys.zone mais cette fois ci, contient des point
 * Ajout d'un serveur : il faut ajouter une ligne dans le fichier de zone et redémarrer
 commande : "nom serveur" IN "type d'adresse" "ip"  
 * Ajout d'une zone : 
-    - Ajout des spécification de la zone dans les fichiers `named.conf` du resolver et du soa.  
+    - Ajout des spécifications de la zone dans les fichiers `named.conf` du resolver et du soa.  
     - Création des fichiers zone dans le soa.
 
 **Supprimer**
@@ -64,7 +64,7 @@ commande : "nom serveur" IN "type d'adresse" "ip"
 * Vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]` [man page ping](https://linux.die.net/man/8/ping)
 * Effectuer des requêtes DNS à l'aide de la commande : dig -> utilisation : `dig @[10.0.0.3] [nom-de-domaine]` [man page dig](https://linux.die.net/man/1/dig)
 * Vérifier si les ports sont bien ouvert : `nmap` -> utilisation : `nmap localhost` [man page nmap](https://linux.die.net/man/1/nmap)
-* Regarder si les service tourne `sudo service --status-all`  
+* Regarder si les services tournent `sudo service --status-all`  
 
 ### Configs :
 
@@ -86,11 +86,11 @@ commande : "nom serveur" IN "type d'adresse" "ip"
   dockerfile avec : expose 53/udp et expose 53/tcp
 
 * Mauvaise utilisation de la variable $ORIGIN qui permet de définir un alias  
-  => Rend la configuration du fichier de zone hors zone et ne fournit pas le résultat attendu  
+  => Rends la configuration du fichier de zone hors zone et ne fournit pas le résultat attendu  
   L'ORIGIN n'est pas une directive indispensable, elle sert à définir un ALIAS pour nommer le SOA du DNS et réutiliser ce nommage facilement dans le 
   fichier de zone à l'aide d'un « @ ». Ici nous avons fait le choix de ne pas l'utiliser.  
 
-* La délégation du DNS n'est pas effectué sur la zone mère  
+* La délégation du DNS n'est pas effectuée sur la zone mère  
   => Le service ne peut être opérationnel en ligne et est donc inutilisable. Il faut donc le rajouter à la zone mère sous la forme suivante :
 
   [sous domaine] IN NS [ns.(nomdedomaine)].  
