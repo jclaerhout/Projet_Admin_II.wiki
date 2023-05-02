@@ -82,7 +82,7 @@ Exemple d'utilisation: `DROP USER [nom de l'utilisateur à supprimer];`
 # Troubleshooting
 
 ## Commandes 
-* Vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]` [man page ping](https://linux.die.net/man/8/ping)
+* Vérifier la connexion entre le serveur web et la base de données à l'aide de la commande : `ping [service IP]` [man page ping](https://linux.die.net/man/8/ping)
 * Vérifier si les ports sont bien ouvert : `nmap` -> utilisation : `nmap localhost` [man page nmap](https://linux.die.net/man/1/nmap)
 * Regarder si les services tournent `sudo service --status-all`  
 
