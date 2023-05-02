@@ -88,3 +88,16 @@ Exemple d'utilisation: `DROP USER [nom de l'utilisateur à supprimer];`
 
 ## Logs
 * `docker logs [nom du container]`
+
+# Erreurs fréquentes
+
+* Oubli de l'ouverture des ports UDP et TCP du port 80 pour le container du serveurs Web.
+=> le service n'est pas joignable car le port est fermé (ou déjà utilisé par un autre service) et donc inaccessible. Pour ouvrir les ports il faut les définir dans le docker-compose à l'aide de la directive: ports: - "80:80/tcp" - "80:80/udp" ou bien dans le dockerfile avec : expose 80/udp et expose 80/tcp
+
+* Oubli de l'ouverture des ports TCP du port 3306 pour le container de la base de données.
+=> le service n'est pas joignable car le port est fermé (ou déjà utilisé par un autre service) et donc inaccessible. Pour ouvrir les ports il faut les définir dans le docker-compose à l'aide de la directive: ports: - "3306:3306/tcp" ou bien dans le dockerfile avec : expose 3306/tcp
+
+* Mauvaise configuration d'un utilisateur sql -> vérifier si vous avez des droits suffisant sur la base de données
+
+
+
