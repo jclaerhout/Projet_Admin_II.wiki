@@ -1,6 +1,6 @@
 # Fichier de configuration
 
-Pour ce service, il y a deux containers à maintenir et où se trouve des fichiers de configuration. Le resolveur et le soa-interne.
+Pour ce service, il y a deux containers à maintenir et les fichiers de configuration s'y trouvent. Le résolveur et le soa-interne.
 
 ## Resolveur  
 
