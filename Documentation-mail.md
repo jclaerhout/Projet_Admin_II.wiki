@@ -24,7 +24,10 @@ Le fichier `master.cf` permet quant à lui de limiter/traiter les connexions pas
 Ce fichier est susceptible d'être modifier avec l'ajout de spamassassin
 
 * Configuration de Dovecot :   
-     
+La configuration de Dovecot a lieux dans le fichier `dovecot.conf`   
+![image](https://user-images.githubusercontent.com/115147258/235799173-6c2cc64e-b068-4817-a67c-5b7c01893e8e.png)   
+Ce fichier contient les paramètres de configuration de IMAP et POP3 afin que Dovecot les traite correctement.   
+
 
     
 
