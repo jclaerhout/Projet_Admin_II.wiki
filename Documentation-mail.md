@@ -3,7 +3,9 @@
 ```
 Projet_Admin_II/Woodytoys/dmz/mail/
                                  ├── 📜Dockerfile
-                                 └── 📂php
-                                 └── 
-                                 └──
+                                 └── 📂dovecot
+                                 └── 📂postfix
+                                 └── 📂ssl
+                                 └── 📂user
 ```
+## Dockerfile   
