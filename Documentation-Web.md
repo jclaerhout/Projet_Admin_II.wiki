@@ -97,7 +97,7 @@ Exemple d'utilisation: `DROP USER [nom de l'utilisateur à supprimer];`
 * Oubli de l'ouverture des ports TCP du port 3306 pour le container de la base de données.
 => le service n'est pas joignable car le port est fermé (ou déjà utilisé par un autre service) et donc inaccessible. Pour ouvrir les ports il faut les définir dans le docker-compose à l'aide de la directive: ports: - "3306:3306/tcp" ou bien dans le dockerfile avec : expose 3306/tcp
 
-* Mauvaise configuration d'un utilisateur sql donc vérifier si vous avez des droits suffisant sur la base de données. Si besoin voir "Commandes utiles pour la Base de données"
+* Mauvaise configuration d'un utilisateur sql donc vérifier si vous avez des droits suffisant sur la base de données. Si besoin voir la partie "Commandes utiles pour la Base de données" dans la documentation
 
 
 
