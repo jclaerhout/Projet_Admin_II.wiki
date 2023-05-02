@@ -9,7 +9,7 @@ Projet_Admin_II/Woodytoys/dmz/web/
                                            └── 📜index.php
 ```
 ### Dockerfile
-Dans le dockerfile du serveur web on recupere l'image php:8.0-apache et installe mysqli
+Dans le Dockerfile du serveur web on récupère l'image php:8.0-apache et installe mysqli
 
 ![image](https://user-images.githubusercontent.com/93406828/232753659-fd34f5f9-8a27-4afa-913b-750d69b81483.png)
 
