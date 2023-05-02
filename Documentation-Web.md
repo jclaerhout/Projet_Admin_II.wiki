@@ -46,6 +46,9 @@ Le Dockerfile de la base de données ne fait que récupérer l'image mysql
 ![image](https://user-images.githubusercontent.com/93406828/232771767-77c9e543-865a-4cab-8a90-c354d5adc5c5.png)
 
 # Utilisateur de la base de données
+Pour l'instant dans notre base de données afin de pouvoir effectuer nos tests il n'y a qu'un utilisateur root.
+
+![photo_2023-05-02_23-43-43](https://user-images.githubusercontent.com/93406828/235792681-1aeceb05-da8e-4cf3-9d4d-30f4ab365cd4.jpg)
 
 
 # Commandes utiles pour la Base de données
