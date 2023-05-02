@@ -1,8 +1,8 @@
 
-## Organisation et contenu des fichiers
-### Web
+# Organisation et contenu des fichiers
+## Web
 ```
-Projet_Admin_II/Woodytoys/DMZ/web/
+Projet_Admin_II/Woodytoys/dmz/web/
                                  ├── 📜Dockerfile
                                  └── 📂php
                                       └── 📂src
@@ -19,9 +19,9 @@ Dans le doccker-compose:
 
 
 
-### Base de données
+## Base de données
 ```
-Projet_Admin_II/Woodytoys/trusted-zone/db/
+Projet_Admin_II/Woodytoys/database-zone/db/
                                          ├── 📜Dockerfile
                                          └── 📜data.sql
 ```
@@ -36,3 +36,40 @@ Dans le docker compose:
 ![image](https://user-images.githubusercontent.com/93406828/232771767-77c9e543-865a-4cab-8a90-c354d5adc5c5.png)
 
 
+# Commandes utiles pour la Base de données
+
+## Se connecter à la base de données mysql:
+* Rentrer dans le container de la base de données:
+`docker exec -ti database bin/bash`
+
+* Se connecter à la base de données mysql:
+`mysql -u [nom de l'utilisateur] -p[mot de passe]`
+
+
+## Ajouter un utilisateur:
+* Exemple d'ajout d'utilisateur à la base de données VOIR [CREATE USER documentation](https://dev.mysql.com/doc/refman/8.0/en/create-user.html)  
+Exemple d'utilisation: `CREATE USER [nom de l'utilisateur] IDENTIFIED BY '[mot de passe]';`
+
+## Donner des droits à un utilisateur:
+* Pour donner des droits à un utilisateur voir [GRANT documentation](https://dev.mysql.com/doc/refman/8.0/en/grant.html)   
+Exemple d'utilisation: `GRANt [rôle] ON [base de données/table] TO [nom de l'utilisateur];`
+
+## Modifier les droits d'un utilisateur;
+* Pour modifier les droits d'un utilisateur mysql voir [ALTER USER documentation](https://dev.mysql.com/doc/refman/8.0/en/alter-user.html)  
+Exemple d'utilisation: 'ALTER USER [nom de l'utilisateur] SET [option] [nouvelle valeur];`
+
+## Supprimer un utilisateur 
+* Pour supprimer un utilisateur de la base de données voir [DROP USER documentation](https://dev.mysql.com/doc/refman/8.0/en/drop-user.html)  
+Exemple d'utilisation: `DROP USER [nom de l'utilisateur à supprimer];`
+
+
+
+# Troubleshooting
+
+## Commandes 
+* Vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]` [man page ping](https://linux.die.net/man/8/ping)
+* Vérifier si les ports sont bien ouvert : `nmap` -> utilisation : `nmap localhost` [man page nmap](https://linux.die.net/man/1/nmap)
+* Regarder si les services tournent `sudo service --status-all`  
+
+## Logs
+* `docker logs [nom du container]`
