@@ -43,7 +43,7 @@ Exemple de fichier de configuration du fichier `.muttrc_maxence` provenant de `W
 
 ## Commandes   
 * Afficher le status/lancer/arrêter le service Postfix : `postfix status/start/stop`   
-* Lancer/arrêter le service Dovecot : `service dovecot start/stop   
+* Lancer/arrêter le service Dovecot : `service dovecot start/stop`   
 * Mettre à jour Postfix et Dovecot : `apt-get update && apt-get upgrade Dovecot && apt-get upgrade postfix`   
 
 ## Envoi de mail   
