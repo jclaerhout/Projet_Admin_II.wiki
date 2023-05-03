@@ -48,7 +48,7 @@ Exemple de fichier de configuration du fichier `.muttrc_maxence` provenant de `W
 
 ## Envoi de mail   
 * Lancer les conteneurs avec le `docker-compose up -d`   
-* Se connecter sur `pc_users`   
+* Se connecter sur à l'utilisateur pc de votre choix      
 * Effectuer la commande `mutt`
 * Pour envoyer un mail à un autre user provenant du réseaux Woodytoys écrivez la commande suivante : `mutt -s "Le Sujet de l'email à envoyer" *le destinataire*@woodytoys.be` suivi de `y` pour confirmer l'envoi de l'email.
 
