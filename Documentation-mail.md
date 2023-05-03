@@ -11,7 +11,7 @@ Projet_Admin_II/Woodytoys/dmz/mail/
                                  └── 📂ssl
                                       └─── init_ssl.sh
                                  └── 📂user
-                                      └─── users.tkt
+                                      └─── users.txt
                                       └─── newuser.sh
 ```
 ## Dockerfile   
