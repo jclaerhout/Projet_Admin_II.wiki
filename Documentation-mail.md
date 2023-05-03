@@ -42,7 +42,15 @@ Exemple de fichier de configuration du fichier `.muttrc_maxence` provenant de `W
 ![image](https://user-images.githubusercontent.com/115147258/235805786-1b0d7e43-6769-48e8-8b8a-902931fb5534.png)   
 
 ## Commandes   
-* Afficher le status du service Postfix : `postfix status`
+* Afficher le status/lancer/arrêter le service Postfix : `postfix status/start/stop`   
+* Lancer/arrêter le service Dovecot : `service dovecot start/stop   
+* Mettre à jour Postfix et Dovecot : `apt-get update && apt-get upgrade Dovecot && apt-get upgrade postfix`   
+
+## Envoi de mail   
+* Lancer les conteneurs avec le `docker-compose up -d`   
+* Se connecter sur `pc_users`   
+* Effectuer la commande `mutt`
+* Pour envoyer un mail à un autre user provenant du réseaux Woodytoys écrivez la commande suivante : mutt -s "Le Sujet de l'email à envoyer" *le destinataire*@woodytoys.be suivi de `y` pour confirmer l'envoi de l'email.
 
 
 
