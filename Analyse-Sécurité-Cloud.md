@@ -10,6 +10,12 @@ Justin Hespel Louis 2TL2-3
 
 # Vulnérabilités/Menaces
 
+
+
+
+
+# Risques
+
 | Menaces | Probabilité | Impact | Estimation du risque | Contre-mesures |
 | ------- | ---------- | ------------- | ------------------- | ------------- |
 | Panne de l'infrastructure du fournisseur | Moyen <br> 99,5% SLA [1] (43h et 48min down/an) | Fort | Moyen | - Utiliser plusieurs instances de VM <br> 99,99% SLA [1] (53min down/an) |
@@ -20,12 +26,6 @@ Perte de données | Moyen | Fort | Elevé | - Backups sur un autre datacenter
 | Vulnérabilités logicielles | Moyenne | Fort | Élevé | - Appliquer régulièrement les correctifs de sécurité |
 | Erreur humaine | Moyenne | Fort | Moyenne | - Mettre en place des processus de vérification et de validation <br> - Former le personnel |
 
-
-
-
-# Risques
-
-* 
 
 # Classement des menaces en fonction du risque
 
