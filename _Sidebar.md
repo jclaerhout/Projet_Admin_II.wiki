@@ -10,6 +10,7 @@
 ## Cloud
 * [Analyse Cloud](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-cloud)
 * [Documentation Cloud](https://github.com/jclaerhout/Projet_Admin_II/wiki/Documentation-Cloud)
+* [Analyse Sécurité Cloud](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-S%C3%A9curit%C3%A9-Cloud)
 
 ## Web
 * [Analyse Web](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-web)
