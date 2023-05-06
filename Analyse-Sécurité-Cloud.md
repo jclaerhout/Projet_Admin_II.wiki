@@ -12,13 +12,13 @@ Justin Hespel Louis 2TL2-3
 
 | Menaces | Probabilité | Impact | Estimation du risque | Contre-mesures |
 | ------- | ---------- | ------------- | ------------------- | ------------- |
-| Panne de l'infrastructure du fournisseur | Moyen <br> 99,5% SLA [1] (43h et 48min down/an) | Fort | Moyen | Utiliser plusieurs instances de VM <br> 99,99% SLA [1] (53min down/an) |
-Perte de données | Moyen | Fort | Elevé | Backups sur un autre datacenter
-| Attaques DDoS | Élevée | Fort | Élevé | Utiliser le service anti DDoS compris dans l'offre Google Compute Engine |
-|Accès non autorisé | Moyen | Fort | Elevé | Mots de passe forts <br> Authentification à deux facteurs <br> ((Ne pas donner des droits trop important aux employés))(éviter attaque interne) |
-| Malware | Moyenne | Fort | Élevé | Logiciels antivirus <br> Scan régulier du VPS |
-| Vulnérabilités logicielles | Moyenne | Fort | Élevé | Appliquer régulièrement les correctifs de sécurité |
-| Erreur humaine | Moyenne | Fort | Moyenne | Mettre en place des processus de vérification et de validation <br> Former le personnel |
+| Panne de l'infrastructure du fournisseur | Moyen <br> 99,5% SLA [1] (43h et 48min down/an) | Fort | Moyen | - Utiliser plusieurs instances de VM <br> 99,99% SLA [1] (53min down/an) |
+Perte de données | Moyen | Fort | Elevé | - Backups sur un autre datacenter
+| Attaques DDoS | Élevée | Fort | Élevé | - Utiliser le service anti DDoS compris dans l'offre Google Compute Engine |
+|Accès non autorisé | Moyen | Fort | Elevé | - Mots de passe forts <br> - Authentification à deux facteurs <br> ((Ne pas donner des droits trop important aux employés))(éviter attaque interne) |
+| Malware | Moyenne | Fort | Élevé | - Logiciels antivirus <br> - Scan régulier du VPS |
+| Vulnérabilités logicielles | Moyenne | Fort | Élevé | - Appliquer régulièrement les correctifs de sécurité |
+| Erreur humaine | Moyenne | Fort | Moyenne | - Mettre en place des processus de vérification et de validation <br> - Former le personnel |
 
 
 
