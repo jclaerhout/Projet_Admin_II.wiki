@@ -2,16 +2,16 @@ Justin Hespel Louis 2TL2-3
 
 ***
 
-* Biens à protéger
+# Biens à protéger
 
-* Vulnérabilités/Menaces
+# Vulnérabilités/Menaces
 
-* Risques
+# Risques
 
-* Classement des menaces en fonction du risque
+# Classement des menaces en fonction du risque
 
-* Contre-mesures
+# Contre-mesures
 
-* Risques résiduels
+# Risques résiduels
 
-* Plan de maintenance
+# Plan de maintenance
