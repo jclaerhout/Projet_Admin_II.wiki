@@ -33,6 +33,7 @@ Perte de données | Moyen | Fort | Elevé | - Backups sur un autre datacenter
 
 # Risques résiduels
 
+oskour
 Erreur humaine:
 Protection du mot de passe d'un utilisateur reste sa responsabilité donc s'il se prend un virus sur sa machine et qu'il se fait voler ses identifiants on ne peux pas faire grand chose contre ça
 Former le personnel
