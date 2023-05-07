@@ -145,8 +145,7 @@ Quelles que soient les formations suivies par le personnel un risque subsiste to
 # Bibliographie
 
 Source principale : Cours Administration système et réseaux II 2023 de Mme V. Van den Schrieck et M. J. Noel
-[1][https://www.crowdstrike.fr/cybersecurity-101/cloud-security/cloud-vulnerabilities/](https://www.crowdstrike.fr/cybersecurity-101/cloud-security/cloud-vulnerabilities/), consulté le 06/05/2023
-
+[1] Les six principales vulnérabilités du Cloud [https://www.crowdstrike.fr/cybersecurity-101/cloud-security/cloud-vulnerabilities/](https://www.crowdstrike.fr/cybersecurity-101/cloud-security/cloud-vulnerabilities/), consulté le 06/05/2023
 
 [2] Risques, menaces et défis liés à la sécurité du Cloud [https://www.crowdstrike.fr/cybersecurity-101/cloud-security/cloud-security-risks-threats-challenges/](https://www.crowdstrike.fr/cybersecurity-101/cloud-security/cloud-security-risks-threats-challenges/), consulté le 06/05/2023
 
