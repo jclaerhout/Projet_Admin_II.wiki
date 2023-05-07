@@ -6,6 +6,7 @@
 
 ## DNS  
 * [Documentation DNS](https://github.com/jclaerhout/Projet_Admin_II/wiki/Documentation-DNS)  
+* [Analyse sécurité DNS](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-de-s%C3%A9curit%C3%A9-DNS)  
 
 ## Cloud
 * [Analyse Cloud](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-cloud)
