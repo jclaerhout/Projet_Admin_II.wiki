@@ -8,15 +8,19 @@ Le protocole DNS a été conçu avec des préoccupations de sécurité minimes. 
 Il y a plusieurs classes distinctes de menaces contre le DNS, dont la plupart sont des instances en relation avec le DNS de
 problèmes plus généraux, mais dont quelques unes sont spécifiques des particularités du protocole du DNS.  
 
-### **Menaces connues :**  
+### **Menaces connues :[1]**  
 
 1. Interception de paquet  
 
+Quelques-unes des menaces les plus simples contre le DNS sont différentes formes d'interception de paquets: les attaques par interposition, de l'espionnage des demandes combiné avec des réponses falsifiées qui refoulent la réponse réelle au résolveur,
+et ainsi de suite.
+Dans la plupart des cas, l'attaquant peut simplement dire à une partie (souvent le résolveur) ce qu'il veut que cette partie croie.
 
 2. Deviner l'identité et prédire l'interrogation  
 
+Comme le DNS est beaucoup utilisé sur UDP/IP, il est simple pour un attaquant de générer des paquets qui vont correspondre aux paramètres du protocole de transport. Le champ ID dans l'en-tête DNS est seulement un champ de 16 bits et l'accès de serveur UDP associé au DNS est une valeur bien connue. Il y a donc un trop petit nombre de combinaison possible d'ID et d'accés client pour un client et serveur. Ce n'est pas suffisant pour protéger contre une attaque brute force.
 
-3. Chaînage de noms  
+3. Chaînage de noms (cache poisoning)  
 
 
 4. Trahison d'un serveur de confiance  
