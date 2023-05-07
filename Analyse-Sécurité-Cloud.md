@@ -10,6 +10,13 @@ Justin Hespel Louis 2TL2-3
 
 # Vulnérabilités/Menaces
 
+Panne de l'infrastructure du fournisseur
+Perte de données
+Attaques DDoS
+Accès non autorisé
+Malware
+Vulnérabilités logicielles
+Erreur humaine
 
 
 
