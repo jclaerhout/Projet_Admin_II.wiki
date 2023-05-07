@@ -62,3 +62,4 @@ Comme le DNS est beaucoup utilisé sur UDP/IP, il est simple pour un attaquant d
 # Sources  
 
 [1] Analyse des menaces pour le système des noms de domaine (DNS), https://datatracker.ietf.org/doc/rfc3833/, consulté le 07/05/2023
+[2] Wikipédia section 'sécurité du DNS', https://fr.wikipedia.org/wiki/Domain_Name_System#S%C3%A9curit%C3%A9_du_DNS, consulté le 07/05/2023
