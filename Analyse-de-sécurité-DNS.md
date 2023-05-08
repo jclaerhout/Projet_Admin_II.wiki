@@ -39,13 +39,10 @@ Il peut s'agir de : [6]
 * l'obstruction d'accès à un service pour une personne en particulier  
 * également le fait d'envoyer des milliards d'octets à une box internet  
 
-### **Tunnelling DNS**  
+### **Tunnelling DNS** [3][7]  
 
 Les attaques par tunnel DNS exploitent le protocole DNS pour tunneler les logiciels malveillants et d'autres données via un modèle client-serveur.
-
-L'attaquant enregistre un domaine, tel que badsite.com. Le serveur de noms de domaine pointe vers le serveur de l'attaquant, où un programme malveillant de tunnellisation est installé.
-L'attaquant infecte un ordinateur, qui se trouve souvent derrière le pare-feu d'une entreprise, avec un logiciel malveillant. Étant donné que les requêtes DNS sont toujours autorisées à entrer et à sortir du pare-feu, l'ordinateur infecté est autorisé à envoyer une requête au résolveur DNS. Le résolveur DNS est un serveur qui relaie les demandes d'adresses IP vers les serveurs de domaine racine et de niveau supérieur.
-Le résolveur DNS achemine la requête vers le serveur de commande et de contrôle de l'attaquant, où le programme de tunnellisation est installé. Une connexion est maintenant établie entre la victime et l'attaquant via le résolveur DNS. Ce tunnel peut être utilisé pour exfiltrer des données ou à d'autres fins malveillantes. Parce qu'il n'y a pas de connexion directe entre l'attaquant et la victime, il est plus difficile de retracer l'ordinateur de l'attaquant.
+Ici, le dns va servir au contournement de Firewall. Comme mentionné dans l'intro de cette analyse, le DNS est considéré comme du traffic sans transport de données, il n'est donc pas toujours surveillé et il est souvent autorisé à traverser les firewalls. Les cybercriminels peuvent du coup utiliser ces messages normalement inoffensifs pour établir des communications avec des machines infestées derrière des firewall.
 
 # Les risques associés pour chaque menace (Risque = probabilité d’occurrence de la menace x impact de la menace)  
 
