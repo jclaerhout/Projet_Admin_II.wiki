@@ -11,7 +11,7 @@ Le protocole DNS a été conçu avec des préoccupations de sécurité minimes. 
 Il y a plusieurs classes distinctes de menaces contre le DNS, dont la plupart sont des instances en relation avec le DNS de
 problèmes plus généraux, mais dont quelques unes sont spécifiques des particularités du protocole du DNS.  
 
-## **Menaces connues : [1][3]**  
+## **Menaces connues :**  
 
 ### **Injection d'informations falsifiées dans le DNS**  
 
@@ -34,23 +34,43 @@ Une attaque par déni de service (DoS attack pour Denial of Service en anglais) 
 --> Attaque par déni de service distribuée.  
 
 Il peut s'agir de : [6]
-* l’inondation d’un réseau afin d'empêcher son fonctionnement  
-* la perturbation des connexions entre deux machines, empêchant l'accès à un service particulier  
-* l'obstruction d'accès à un service pour une personne en particulier  
-* également le fait d'envoyer des milliards d'octets à une box internet  
+* L’inondation d’un réseau afin d'empêcher son fonctionnement.  
+* La perturbation des connexions entre deux machines, empêchant l'accès à un service particulier.  
+* L'obstruction d'accès à un service pour une personne en particulier.  
+* Egalement le fait d'envoyer des milliards d'octets à une box internet.  
 
 ### **Tunnelling DNS** [3][7]  
 
 Les attaques par tunnel DNS exploitent le protocole DNS pour tunneler les logiciels malveillants et d'autres données via un modèle client-serveur.
 Ici, le dns va servir au contournement de Firewall. Comme mentionné dans l'intro de cette analyse, le DNS est considéré comme du traffic sans transport de données, il n'est donc pas toujours surveillé et il est souvent autorisé à traverser les firewalls. Les cybercriminels peuvent du coup utiliser ces messages normalement inoffensifs pour établir des communications avec des machines infestées derrière des firewall.
 
-# Les risques associés pour chaque menace (Risque = probabilité d’occurrence de la menace x impact de la menace)  
+# Les risques associés pour chaque menace  
 
+* **DNS spoofing :**  
+_Usurpation d'identité_ (ID spoofing décrit ci-dessus)   
+-> Les attaquants peuvent utiliser cette technique pour contourner les mesures de sécurité et accéder à des ressources réservées aux utilisateurs autorisés.  
+_Pollution de cache_ (cache poisoning décrit ci-dessus)  
+-> Les utilisateurs peuvent être redirigés vers des sites malveillants ou des ressources non autorisées, ce qui peut entraîner des pertes financières ou des violations de données.
 
+* **Déni de service :**  
+_Interruption des services_  
+-> Les sites Web peuvent devenir inaccessibles, les transactions en ligne peuvent échouer, et les communications peuvent être interrompues.  
+_Perte financière_  
+-> Due au interruption des services.  
+_Utilisation frauduleuse_  
+-> Peut être utilisées comme une technique de diversion pour d'autres activités frauduleuses. Le vol de données ou l'installation de logiciels malveillants.  
+
+* **Tunneling DNS :**  
+_Exfiltration de données_  
+-> Exfiltration de donnée d'une organisation hors de sont réseau. Informations sur des clients, données financières, propriétés intellectuelles...  
+_Perturbation du réseau_  
+-> Les requêtes DNS liées au tunneling peuvent causer une surcharge du réseau et perturber des services.
 
 # Classement des menaces en fonction du risque  
 
-
+1. Déni de service
+2. DNS spoofing
+3. Tunneling DNS
 
 # Identification des contre-mesures  
 
@@ -76,5 +96,5 @@ Ici, le dns va servir au contournement de Firewall. Comme mentionné dans l'intr
     consulté le 08/05/2023  
 [4] Wikipédia définition d'une attaque 'man in the middle', https://fr.wikipedia.org/wiki/Attaque_de_l%27homme_du_milieu, consulté le 08/05/2023  
 [5] Le DNS Spoofing : Comment ça marche et comment se protéger?, https://www.securiteinfo.com/attaques/hacking/dnsspoofing.shtml, consulté le 08/05/2023  
-[6] Article Wikipédia sur les attaques par déni de service, https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service, consulté le 08/05/2023
+[6] Article Wikipédia sur les attaques par déni de service, https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service, consulté le 08/05/2023  
 [7] Qu'est-ce que le tunneling DNS ?, https://www.paloaltonetworks.com/cyberpedia/what-is-dns-tunneling, consulté le 08/05/2023
