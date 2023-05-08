@@ -1,3 +1,7 @@
+Julien Claerhout 2TL2-3  
+
+***
+
 L'omniprésence du DNS et le manque de contrôle mène à des méthodes pour communiquer et partager des données au-delà des intentions du protocole. Les cybercriminels savent que le DNS est largement utilisé, ce qui rend les solutions de sécurité DNS importantes.
 De plus, le DNS n'est pas destiné à l'exfiltration de données, de nombreuses organisations ne surveillent pas leur trafic DNS à la recherche d'activités malveillantes. [7]
 
@@ -30,8 +34,11 @@ De base, un serveur DNS n'a à disposition que les liens nom -> ip pour les mach
 
 ### **Déni de service** [6]  
 
-Une attaque par déni de service (DoS attack pour Denial of Service en anglais) est une attaque informatique ayant pour but de rendre indisponible un service, d'empêcher les utilisateurs légitimes d'un service de l'utiliser [6]. La plupart de ces attaques se font à partir de plusieurs sources.  
---> Attaque par déni de service distribuée.  
+Une attaque par déni de service (DoS attack pour Denial of Service en anglais) est une attaque informatique ayant pour but de rendre indisponible un service, d'empêcher les utilisateurs légitimes d'un service de l'utiliser [6].  
+Il y a deux types d'attaques par déni de service :  
+* Attaque à partir d'une seule source --> attaques par déni de service **non distribuées**.  
+* Attaque à partir de plusieurs sources --> attaque par déni de service **distribuée**.  
+La plupart des attaques se font par déni de service distribuée.    
 
 Il peut s'agir de : [6]
 * L’inondation d’un réseau afin d'empêcher son fonctionnement.  
@@ -72,9 +79,22 @@ _Perturbation du réseau_
 2. DNS spoofing
 3. Tunneling DNS
 
-# Identification des contre-mesures  
+# Identification des contre-mesures [6]  
 
+###  Contre-mesure globale  
+* Mettre à jour régulièrement les services DNS
+* Configuration de DNSSEC
+* Configurer le serveur DNS pour qu'il résolve que les noms des machines du domaine sur lequel il a autorité
 
+### Contre-mesure déni de service  
+* Filtrage anti-DDoS
+* Configuration de DNSSEC
+
+### Contre-mesure DNS spoofing  
+* Limiter le cache
+* Suppression régulière des caches DNS
+* Vérifier que le cache ne garde pas des enregistrements additionnels  
+* La diminution des TTL
 
 # Mise en place des contre-mesures  
 
