@@ -103,15 +103,29 @@ _Perturbation du réseau_
 # Mise en place des contre-mesures  
 
 Pour la mise en place des contre-mesures, ce qui sera important au départ sera d'avoir une bonne architecture DNS sécurisée. Elle permettra de minimiser l'exposition des ressources DNS.  Elle nécessite une séparation stricte entre les zones publiques et les zones internes.  
-Ensuite, il est impératif d'implémenter DNSSEC. 
 
-# Documentation des risques résiduels  
+Ensuite, il est impératif d'implémenter DNSSEC.  Protocole standardisé par l'IETF permettant de résoudre certains problèmes de sécurité liés au protocole DNS[8].  
+Tutoriel d'implémentation DNSSEC avec Bind9 : https://blog.apnic.net/2019/05/23/how-to-deploying-dnssec-with-bind-and-ubuntu-server/  
+Outil de vérification de configuration : https://mxtoolbox.com/SuperTool.aspx
 
+**Dans le fichier named.conf**
+* Empêcher le transfert de zone  
+`allow-transfer { none; };`
 
+* Empêcher la récursion  
+`allow-recursion { none; }; recursion no;`
 
-# Assurer la maintenance (plan de suivi, monitoring, stratégies de réaction/mitigation, …)  
+# Risques résiduels  
 
+* Erreurs de configuration :  
+Si des solutions de contre-mesures sont mal configurées, cela peut entraîner des vulnérabilités qui pourraient être exploitées par des attaquants.
 
+* Vulnérabilités logicielles :  
+Les vulnérabilités dans les logiciels utilisés pour se protéger peuvent également être exploitées par des attaquants pour compromettre la sécurité du système DNS.
+
+# Assurer la maintenance   
+* Mise à jour régulière des services DNS
+* Vérification régulier du cache du résolveur
 
 # Sources  
 
@@ -122,4 +136,5 @@ Ensuite, il est impératif d'implémenter DNSSEC.
 [4] Wikipédia définition d'une attaque 'man in the middle', https://fr.wikipedia.org/wiki/Attaque_de_l%27homme_du_milieu, consulté le 08/05/2023  
 [5] Le DNS Spoofing : Comment ça marche et comment se protéger?, https://www.securiteinfo.com/attaques/hacking/dnsspoofing.shtml, consulté le 08/05/2023  
 [6] Article Wikipédia sur les attaques par déni de service, https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service, consulté le 08/05/2023  
-[7] Qu'est-ce que le tunneling DNS ?, https://www.paloaltonetworks.com/cyberpedia/what-is-dns-tunneling, consulté le 08/05/2023
+[7] Qu'est-ce que le tunneling DNS ?, https://www.paloaltonetworks.com/cyberpedia/what-is-dns-tunneling, consulté le 08/05/2023  
+[8] Article Wikipédia sur le Domain Name System Security Extensions (DNSSEC), https://fr.wikipedia.org/wiki/Domain_Name_System_Security_Extensions, consulté le 08/05/2023  
