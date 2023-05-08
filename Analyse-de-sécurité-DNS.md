@@ -25,11 +25,18 @@ Le schéma ci-dessous illustre simplement le principe du DNS ID Spoofing :
 
 De base, un serveur DNS n'a à disposition que les liens nom -> ip pour les machines du domaine sur lequel il a autorité. Pour les autres machines, il demande ces liens à d'autre serveurs DNS. Pour économiser le trafic, les serveurs DNS possèdent un cache permettant de garder en mémoire pendant un certain temps le lien entre un nom de machine et son adresse IP. Le DNS Cache Poisoning consiste à corrompre ce cache avec de fausses informations.  
 
-### **Déni de service**  
+### **Déni de service** [6]  
 
+Une attaque par déni de service (DoS attack pour Denial of Service en anglais) est une attaque informatique ayant pour but de rendre indisponible un service, d'empêcher les utilisateurs légitimes d'un service de l'utiliser [6]. La plupart de ces attaques se font à partir de plusieurs sources.  
+--> Attaque par déni de service distribuée.  
 
+Il peut s'agir de : [6]
+* l’inondation d’un réseau afin d'empêcher son fonctionnement  
+* la perturbation des connexions entre deux machines, empêchant l'accès à un service particulier  
+* l'obstruction d'accès à un service pour une personne en particulier  
+* également le fait d'envoyer des milliards d'octets à une box internet  
 
-### **Tunnelling DNS **  
+### **Tunnelling DNS**  
 
 
 # Les risques associés pour chaque menace (Risque = probabilité d’occurrence de la menace x impact de la menace)  
@@ -64,3 +71,4 @@ De base, un serveur DNS n'a à disposition que les liens nom -> ip pour les mach
     consulté le 08/05/2023  
 [4] Wikipédia définition d'une attaque 'man in the middle', https://fr.wikipedia.org/wiki/Attaque_de_l%27homme_du_milieu, consulté le 08/05/2023  
 [5] Le DNS Spoofing : Comment ça marche et comment se protéger?, https://www.securiteinfo.com/attaques/hacking/dnsspoofing.shtml, consulté le 08/05/2023  
+[6] Article Wikipédia sur les attaques par déni de service, https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service, consulté le 08/05/2023
