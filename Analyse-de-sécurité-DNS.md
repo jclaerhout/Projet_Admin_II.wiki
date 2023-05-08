@@ -88,7 +88,7 @@ _Perturbation du réseau_
 * Configurer le serveur DNS pour qu'il résolve que les noms des machines du domaine sur lequel il a autorité  
 
 ### Contre-mesure déni de service [6]   
-* Filtrage anti-DDoS  
+* Filtrage anti-DDoS (firewall)  
 * Configuration de DNSSEC  
 
 ### Contre-mesure DNS spoofing [5]  
@@ -106,7 +106,9 @@ Pour la mise en place des contre-mesures, ce qui sera important au départ sera 
 
 Ensuite, il est impératif d'implémenter DNSSEC.  Protocole standardisé par l'IETF permettant de résoudre certains problèmes de sécurité liés au protocole DNS[8].  
 Tutoriel d'implémentation DNSSEC avec Bind9 : https://blog.apnic.net/2019/05/23/how-to-deploying-dnssec-with-bind-and-ubuntu-server/  
-Outil de vérification de configuration : https://mxtoolbox.com/SuperTool.aspx
+Outil de vérification de configuration : https://mxtoolbox.com/SuperTool.aspx  
+
+Pour se protéger des attaques par déni de service, il est impératifs de mettre en place des pare-feu anti-DDoS.
 
 **Dans le fichier named.conf**
 * Empêcher le transfert de zone  
