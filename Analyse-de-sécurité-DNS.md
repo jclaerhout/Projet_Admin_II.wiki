@@ -79,22 +79,26 @@ _Perturbation du réseau_
 2. DNS spoofing
 3. Tunneling DNS
 
-# Identification des contre-mesures [6]  
+# Identification des contre-mesures [3]  
 
 ###  Contre-mesure globale  
-* Mettre à jour régulièrement les services DNS
-* Configuration de DNSSEC
-* Configurer le serveur DNS pour qu'il résolve que les noms des machines du domaine sur lequel il a autorité
+* Une architecture DNS sécurisée (minimise l'exposition des ressources DNS)  
+* Mettre à jour régulièrement les services DNS  
+* Configuration de DNSSEC  
+* Configurer le serveur DNS pour qu'il résolve que les noms des machines du domaine sur lequel il a autorité  
 
-### Contre-mesure déni de service  
-* Filtrage anti-DDoS
-* Configuration de DNSSEC
+### Contre-mesure déni de service [6]   
+* Filtrage anti-DDoS  
+* Configuration de DNSSEC  
 
-### Contre-mesure DNS spoofing  
-* Limiter le cache
-* Suppression régulière des caches DNS
+### Contre-mesure DNS spoofing [5]  
+* Limiter le cache  
+* Suppression régulière des caches DNS  
 * Vérifier que le cache ne garde pas des enregistrements additionnels  
-* La diminution des TTL
+* La diminution des TTL  
+
+### Contre-mesure tunneling DNS [7]   
+* Blocage des noms de domaine en fonction de la réputation connue ou du danger perçu.  
 
 # Mise en place des contre-mesures  
 
