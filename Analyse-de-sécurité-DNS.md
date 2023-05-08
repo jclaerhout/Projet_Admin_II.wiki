@@ -1,3 +1,6 @@
+L'omniprésence du DNS et le manque de contrôle mène à des méthodes pour communiquer et partager des données au-delà des intentions du protocole. Les cybercriminels savent que le DNS est largement utilisé, ce qui rend les solutions de sécurité DNS importantes.
+De plus, le DNS n'est pas destiné à l'exfiltration de données, de nombreuses organisations ne surveillent pas leur trafic DNS à la recherche d'activités malveillantes. [7]
+
 # Les biens à protéger  
 
 Le serveur de `SOA externe` : il est situé dans la DMZ et est donc on contact avec l'extérieur. 
@@ -38,6 +41,11 @@ Il peut s'agir de : [6]
 
 ### **Tunnelling DNS**  
 
+Les attaques par tunnel DNS exploitent le protocole DNS pour tunneler les logiciels malveillants et d'autres données via un modèle client-serveur.
+
+L'attaquant enregistre un domaine, tel que badsite.com. Le serveur de noms de domaine pointe vers le serveur de l'attaquant, où un programme malveillant de tunnellisation est installé.
+L'attaquant infecte un ordinateur, qui se trouve souvent derrière le pare-feu d'une entreprise, avec un logiciel malveillant. Étant donné que les requêtes DNS sont toujours autorisées à entrer et à sortir du pare-feu, l'ordinateur infecté est autorisé à envoyer une requête au résolveur DNS. Le résolveur DNS est un serveur qui relaie les demandes d'adresses IP vers les serveurs de domaine racine et de niveau supérieur.
+Le résolveur DNS achemine la requête vers le serveur de commande et de contrôle de l'attaquant, où le programme de tunnellisation est installé. Une connexion est maintenant établie entre la victime et l'attaquant via le résolveur DNS. Ce tunnel peut être utilisé pour exfiltrer des données ou à d'autres fins malveillantes. Parce qu'il n'y a pas de connexion directe entre l'attaquant et la victime, il est plus difficile de retracer l'ordinateur de l'attaquant.
 
 # Les risques associés pour chaque menace (Risque = probabilité d’occurrence de la menace x impact de la menace)  
 
@@ -72,3 +80,4 @@ Il peut s'agir de : [6]
 [4] Wikipédia définition d'une attaque 'man in the middle', https://fr.wikipedia.org/wiki/Attaque_de_l%27homme_du_milieu, consulté le 08/05/2023  
 [5] Le DNS Spoofing : Comment ça marche et comment se protéger?, https://www.securiteinfo.com/attaques/hacking/dnsspoofing.shtml, consulté le 08/05/2023  
 [6] Article Wikipédia sur les attaques par déni de service, https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service, consulté le 08/05/2023
+[7] Qu'est-ce que le tunneling DNS ?, https://www.paloaltonetworks.com/cyberpedia/what-is-dns-tunneling, consulté le 08/05/2023
