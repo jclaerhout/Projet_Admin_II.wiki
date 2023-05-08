@@ -102,7 +102,8 @@ _Perturbation du réseau_
 
 # Mise en place des contre-mesures  
 
-
+Pour la mise en place des contre-mesures, ce qui sera important au départ sera d'avoir une bonne architecture DNS sécurisée. Elle permettra de minimiser l'exposition des ressources DNS.  Elle nécessite une séparation stricte entre les zones publiques et les zones internes.  
+Ensuite, il est impératif d'implémenter DNSSEC. 
 
 # Documentation des risques résiduels  
 
