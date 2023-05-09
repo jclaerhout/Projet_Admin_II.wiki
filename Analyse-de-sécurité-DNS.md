@@ -89,9 +89,10 @@ _Perturbation du réseau_
 
 ### Contre-mesure déni de service [6]   
 * Filtrage anti-DDoS (firewall)  
-* Configuration de DNSSEC  
+* Empêcher les requêtes récursives 
 
 ### Contre-mesure DNS spoofing [5]  
+* Configuration du DNSSEC
 * Limiter le cache  
 * Suppression régulière des caches DNS  
 * Vérifier que le cache ne garde pas des enregistrements additionnels  
@@ -103,10 +104,10 @@ _Perturbation du réseau_
 
 | Menaces                                            | Probabilité | Impact | Estimation du risque | Contre-mesures                                                                                                                                      |
 |----------------------------------------------------|-------------|--------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| Attaques par déni de service (DDoS) | Forte       | Fort (interruption complète du service DNS)  | Élevé | Pare-feu anti-DDoS et empêcher les requêtes récursives |
-| ID spoofing                         | Moyenne     | Moyen à élevé (accès au service DNS)  | Moyen à élevé |                                                                                                                 
-| Cache poisoning                     | Moyenne     | Moyen (réponses DNS incorrectes, divulgation d'informations sur le serveur DNS)| Moyen  |
-| Tunneling DNS                       | Moyenne     | Moyen  | Faible  |
+| Attaques par déni de service (DDoS) | Forte       | Fort          | Élevé         |  Pare-feu anti-DDoS et empêcher les requêtes récursives |
+| ID spoofing                         | Moyenne     | Moyen à élevé | Moyen à élevé |  Mise en place de DNSSEC                                |
+| Cache poisoning                     | Moyenne     | Moyen         | Moyen         |  Mise en place de DNSSEC                                |
+| Tunneling DNS                       | Moyenne     | Moyen         | Faible        |  Blocage des nom de domaine de mauvaise réputation      |
 
 
 # Mise en place des contre-mesures  
