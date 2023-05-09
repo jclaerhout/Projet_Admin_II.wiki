@@ -100,6 +100,15 @@ _Perturbation du réseau_
 ### Contre-mesure tunneling DNS [7]   
 * Blocage des noms de domaine en fonction de la réputation connue ou du danger perçu.  
 
+
+| Menaces                                            | Probabilité | Impact | Estimation du risque | Contre-mesures                                                                                                                                      |
+|----------------------------------------------------|-------------|--------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| Attaques par déni de service (DDoS) | Forte       | Fort (interruption complète du service DNS)  | Élevé | Pare-feu anti-DDoS et empêcher les requêtes récursives |
+| ID spoofing                         | Moyenne     | Moyen à élevé (accès au service DNS)  | Moyen à élevé |                                                                                                                 
+| Cache poisoning                     | Moyenne     | Moyen (réponses DNS incorrectes, divulgation d'informations sur le serveur DNS)| Moyen  |
+| Tunneling DNS                       | Moyenne     | Moyen  | Faible  |
+
+
 # Mise en place des contre-mesures  
 
 Pour la mise en place des contre-mesures, ce qui sera important au départ sera d'avoir une bonne architecture DNS sécurisée. Elle permettra de minimiser l'exposition des ressources DNS.  Elle nécessite une séparation stricte entre les zones publiques et les zones internes.  
