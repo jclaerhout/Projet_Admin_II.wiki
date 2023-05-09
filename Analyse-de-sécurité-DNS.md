@@ -135,6 +135,9 @@ Si des solutions de contre-mesures sont mal configurées, cela peut entraîner d
 * Vulnérabilités logicielles :  
 Les vulnérabilités dans les logiciels utilisés pour se protéger peuvent également être exploitées par des attaquants pour compromettre la sécurité du système DNS.
 
+* Redondance du système :  
+Il est conseillé d'avoir deux versions du système qui tourne en permanence. Dans le cas ou une version à un problème, l'autre prend le relais.
+
 # Assurer la maintenance   
 * Mise à jour régulière des services DNS
 * Vérification régulier du cache du résolveur
