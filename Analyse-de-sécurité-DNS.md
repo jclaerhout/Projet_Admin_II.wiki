@@ -108,14 +108,15 @@ Ensuite, il est impératif d'implémenter DNSSEC.  Protocole standardisé par l'
 Tutoriel d'implémentation DNSSEC avec Bind9 : https://blog.apnic.net/2019/05/23/how-to-deploying-dnssec-with-bind-and-ubuntu-server/  
 Outil de vérification de configuration : https://mxtoolbox.com/SuperTool.aspx  
 
-Pour se protéger des attaques par déni de service, il est impératifs de mettre en place des pare-feu anti-DDoS.
+Pour se protéger des attaques par déni de service, il est impératifs de mettre en place des pare-feu anti-DDoS, mais il faut surtout s'assurer que le soa public n'accepte pas de requête récursive.
 
-**Dans le fichier named.conf**
-* Empêcher le transfert de zone  
-`allow-transfer { none; };`
+**Dans le fichier named.conf**  
 
 * Empêcher la récursion  
-`allow-recursion { none; }; recursion no;`
+`allow-recursion { none; }; recursion no;`  
+
+* Empêcher le transfert de zone  
+`allow-transfer { none; };`
 
 # Risques résiduels  
 
