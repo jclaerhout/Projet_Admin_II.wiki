@@ -10,5 +10,13 @@ Lors de l'utilisation de protocoles de messagerie tels que SMTP, POP3 et IMAP, l
 Il est crucial que les e-mails de l'entreprise ne soient pas considérés comme du spam pour garantir leur arrivée dans la boîte de réception du destinataire. Pour réussir cela, les filtres anti-spam doivent être passés. Pour cela, l'adresse IP doit être sur la white-lists DNS et non sur la black-lists DNS, un RR de type PTR doit être enregistré dans le serveur DNS et des mécanismes de protection contre le spoofing tels que SPF et DKIM doivent être utilisés.   
 
 ## Stockages des mails   
-Le serveur de messagerie est conteneurisé et hébergé sur Google Cloud Platform pour permettre une utilisation légère et une grande portabilité. Cependant, il est essentiel de sauvegarder les e-mails de manière permanente et sécurisée. Les volumes sont une solution pour enregistrer tous les fichiers d'un dossier en particulier. Ainsi, pour garantir la conservation de tous les e-mails, il est nécessaire de mettre en place un volume sur l'hébergement cloud utilisé.     
+Le serveur de messagerie est conteneurisé et hébergé sur Google Cloud Platform pour permettre une utilisation légère et une grande portabilité. Cependant, il est essentiel de sauvegarder les e-mails de manière permanente et sécurisée. Les volumes sont une solution pour enregistrer tous les fichiers d'un dossier en particulier. Ainsi, pour garantir la conservation de tous les e-mails, il est nécessaire de mettre en place un volume sur l'hébergement cloud utilisé.   
+
+# Tableau récapitulatif   
+| Menaces                                            | Probabilité | Impact | Estimation du risque | Contre-mesures                                                                                                                                      |
+|----------------------------------------------------|-------------|--------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| Attaques par déni de service (DDoS) | Forte       | Fort          | Élevé         |  Pare-feu anti-DDoS et empêcher les requêtes récursives |
+| ID spoofing                         | Moyenne     | Moyen à élevé | Moyen à élevé |  Mise en place de DNSSEC                                |
+| Cache poisoning                     | Moyenne     | Moyen         | Moyen         |  Mise en place de DNSSEC                                |
+| Tunneling DNS                       | Moyenne     | Moyen         | Faible        |  Blocage des nom de domaine de mauvaise réputation      |
 
