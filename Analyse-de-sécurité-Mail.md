@@ -15,8 +15,8 @@ Le serveur de messagerie est conteneurisé et hébergé sur Google Cloud Platfor
 # Tableau récapitulatif   
 | Menaces                                            | Probabilité | Impact | Estimation du risque | Contre-mesures                                                                                                                                      |
 |----------------------------------------------------|-------------|--------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| Attaques par déni de service (DDoS) | Forte       | Fort          | Élevé         |  Pare-feu anti-DDoS et empêcher les requêtes récursives |
-| ID spoofing                         | Moyenne     | Moyen à élevé | Moyen à élevé |  Mise en place de DNSSEC                                |
-| Cache poisoning                     | Moyenne     | Moyen         | Moyen         |  Mise en place de DNSSEC                                |
-| Tunneling DNS                       | Moyenne     | Moyen         | Faible        |  Blocage des nom de domaine de mauvaise réputation      |
+| Connexion au serveur                         | Forte       | Fort          | Élevé         |  Configuration d'un MSA                                 |
+| Gain d'accès aux mails                       | Moyenne     | Moyen à élevé | Moyen à élevé |  Mise en place de S/MIME ou PGP                         |
+| Les Spams                                    | Moyenne     | Moyen         | Moyen         |  Ajout d'une white/black-list pour trier les arrivées   |                
+| Stockages des mails                          | Moyenne     | Moyen         | Faible        |  Blocage des nom de domaine de mauvaise réputation      |
 
