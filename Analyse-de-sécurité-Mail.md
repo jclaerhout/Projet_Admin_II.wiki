@@ -10,13 +10,17 @@ Lors de l'utilisation de protocoles de messagerie tels que SMTP, POP3 et IMAP, l
 Il est crucial que les e-mails de l'entreprise ne soient pas considérés comme du spam pour garantir leur arrivée dans la boîte de réception du destinataire. Pour réussir cela, les filtres anti-spam doivent être passés. Pour cela, l'adresse IP doit être sur la white-lists DNS et non sur la black-lists DNS, un RR de type PTR doit être enregistré dans le serveur DNS et des mécanismes de protection contre le spoofing tels que SPF et DKIM doivent être utilisés.   
 
 ## Stockages des mails   
-Le serveur de messagerie est conteneurisé et hébergé sur Google Cloud Platform pour permettre une utilisation légère et une grande portabilité. Cependant, il est essentiel de sauvegarder les e-mails de manière permanente et sécurisée. Les volumes sont une solution pour enregistrer tous les fichiers d'un dossier en particulier. Ainsi, pour garantir la conservation de tous les e-mails, il est nécessaire de mettre en place un volume sur l'hébergement cloud utilisé.   
+Le serveur de messagerie est conteneurisé et hébergé sur Google Cloud Platform pour permettre une utilisation légère et une grande portabilité. Cependant, il est essentiel de sauvegarder les e-mails de manière permanente et sécurisée. Les volumes sont une solution pour enregistrer tous les fichiers d'un dossier en particulier. Ainsi, pour garantir la conservation de tous les e-mails, il est nécessaire de mettre en place un volume sur l'hébergement cloud utilisé.
+
+## Spoofing   
+Il est possible pour une personne malveillante d'usurper l'identité de l'entreprise en utilisant son nom de domaine pour envoyer des e-mails. Pour minimiser ce risque, des solutions comme SPF et DKIM peuvent être mises en place. SPF permet d'authentifier les adresses IP autorisées pour envoyer des e-mails avec le nom de domaine de l'entreprise, tandis que DKIM signe numériquement les e-mails pour garantir leur authenticité.     
 
 # Tableau récapitulatif   
 | Menaces                                            | Probabilité | Impact | Estimation du risque | Contre-mesures                                                                                                                                      |
 |----------------------------------------------------|-------------|--------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| Connexion au serveur                         | Forte       | Fort          | Élevé         |  Configuration d'un MSA                                 |
-| Gain d'accès aux mails                       | Moyenne     | Moyen à élevé | Moyen à élevé |  Mise en place de S/MIME ou PGP                         |
-| Les Spams                                    | Moyenne     | Moyen         | Moyen         |  Ajout d'une white/black-list pour trier les arrivées   |                
-| Stockages des mails                          | Moyenne     | Moyen         | Faible        |  Blocage des nom de domaine de mauvaise réputation      |
+| Connexion au serveur                         | Élevé       | Élevé         | Élevé          |  Configuration d'un MSA                                 |
+| Gain d'accès aux mails                       | Moyenne     | Moyen à élevé | Élevé          |  Mise en place de S/MIME ou PGP                         |
+| Les Spams                                    | Moyenne     | Moyen         | Moyen          |  Ajout d'une white/black-list pour trier les arrivées   |                
+| Stockages des mails                          | Faible      | Élevé         | Élevé          |  Mise en place d'un volume servant à stocker les e-mails|   
+| Spoofing                                     | Moyenne     | Moyen         | Élevé          |  Utilisation de SPF/DKIM                                |
 
