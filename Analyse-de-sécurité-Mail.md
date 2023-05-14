@@ -1,4 +1,4 @@
-# Bien à protéger
+# Bien à protéger[1][2]
 
 ## Connexion au serveur   
 Notre système de courrier électronique est géré via les services Postfix et Dovecot. Cependant, l'utilisation d'un MTA tel que Postfix présente une vulnérabilité importante. Pour éviter les utilisations malveillantes du nom de domaine de notre entreprise, nous recommandons de configurer un MSA qui exige une authentification pour envoyer des e-mails. Cette mesure de sécurité permettra de protéger l'accès au MTA et de prévenir les utilisations malveillantes du nom de domaine de notre entreprise.   
@@ -24,3 +24,6 @@ Il est possible pour une personne malveillante d'usurper l'identité de l'entrep
 | Stockages des mails                          | Faible      | Élevé         | Élevé          |  Mise en place d'un volume servant à stocker les e-mails|   
 | Spoofing                                     | Moyenne     | Moyen         | Élevé          |  Utilisation de SPF/DKIM                                |
 
+# Bibliographie   
+[1] Wikipedia (https://fr.wikipedia.org/wiki/Transport_Layer_Security), Date de consultation : 12/05/2023   
+[2] Virginie Van Den Schrieck  (https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=77107), Date de consultation : 12/05/2023   
