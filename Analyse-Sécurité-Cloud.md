@@ -66,7 +66,8 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 # Contre-mesures
 
 ### 1. Accès non autorisé
-
+#### Système de clés SSHµ
+Le système de transfert de clés SSH est déjà implémenté automatiquement chez l'hébergeur 
 #### Mise en place d'un pare-feu
 #### Mise en place de mots de passe forts pour les comptes des utilisateurs du VPS :
   * Les mots de passe fort permettent d'éviter les attaques par force brute.
@@ -84,7 +85,6 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 #### Appliquer régulièrement les correctifs de sécurité pour corriger les failles de sécurité connues
 #### Vérifier que les logiciels/images utilisées ne possèdent pas de failles connues
 
-
 ### 4. Malware
 #### Mise en place d'un pare-feu pour bloquer les attaques de malwares
 #### Mise en place de logiciels antivirus pour détecter et supprimer les malwares
@@ -92,17 +92,14 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 * Installation de ClamAV voir [How to Install and Use ClamAV on Ubuntu](https://linuxhint.com/install_clamav_ubuntu/)[9]
 #### Scanner régulièrement le VPS pour détecter les malwares
 
-
 ### 5. Erreur humaine
 #### Former le personnel pour éviter les erreurs humaines
 #### Mise en place de procédures internes à l'entreprise pour encadrer les actions des employés
 #### Mettre en place des processus de vérification et de validation pour détecter les erreurs avant qu'elles ne causent des problèmes
 
-
 ### 6. Attaques DDoS
 #### Utiliser un service anti-DDoS
  * Utilisation de Google Cloud Armor (inclus dans l'offre Google Compute Engine)[7]
-
 
 ### 7. Panne de l'infrastructure du fournisseur
 #### Utiliser plusieurs instances de VM[4] pour passer de 99,5% SLA[3] (43 heures et 48min down/an) à 99,99% SLA[3] (53min down/an)
@@ -129,8 +126,12 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 
 # Risques résiduels
 
+* Perte de données
+  Backups difficiles à mettre en place dans le cadre de notre projet
+* Destruction/disparition de serveurs du fournisseur
+  Backups difficiles à mettre en place dans le cadre de notre projet
 * Erreur Humaine : 
-Quelles que soient les formations suivies par le personnel un risque subsiste toujours. Le risque 0 n'est pas atteignable.
+  Il s'agit d'un travail à mettre en œuvre au niveau de l'entreprise
 
 # Plan de maintenance
 
