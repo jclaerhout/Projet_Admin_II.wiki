@@ -2,21 +2,47 @@
 # Organisation et contenu des fichiers
 ## Web
 ```
-Projet_Admin_II/Woodytoys/dmz/web/
-                                 ├── 📜Dockerfile
-                                 └── 📂php
-                                      └── 📂src
-                                           └── 📜index.php
+Projet_Admin_II/Woodytoys/dmz/web-externe/
+                                         ├── 📜Dockerfile
+                                         ├── 📂config
+                                         |    ├── 📂sites
+                                         |    |     ├── 📜b2b.conf
+                                         |    |     └── 📜vitrine.conf
+                                         |    ├── 📜apache2.conf
+                                         |    └── 📜ports.conf
+                                         └── 📂sites
+                                              ├── 📂html
+                                              |    └── 📜index.html
+                                              └── 📂php
+                                                   └── 📜index.php
 ```
 ### Dockerfile
-Dans le Dockerfile du serveur web on récupère l'image php:8.0-apache et installe mysqli
+Dans le Dockerfile du serveur web on récupère l'image php:8.0-apache on installe mysqli. 
+On créé deux dossiers pour les logs.
+Ensuite on copie les fichiers configs dans les zone apache
+Et enfin on run les fichiers config pour enable les virtual hosts
 
-![image](https://user-images.githubusercontent.com/93406828/232753659-fd34f5f9-8a27-4afa-913b-750d69b81483.png)
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/d446ee8b-3727-4e46-af79-298911418c4a)
 
-### index.php
-Dans le fichier index.php on a la page web avec du php. On se connecte à la base de données et on fait un ``SELECT * FROM Produits;`` et on affiche les informations reçues dans un tableau HTML  
+### Configs
+#### Sites
+On a deux virtual hosts, ils sont similaires et possèdent juste un directory différent et un server name et alias différent.  
+
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/c62bc816-4d2d-4265-8ca6-e4d2c484f378)
+
+
+### Sites
+#### html
+une page html toute simple avec simplement un message "Bienvenue sur le site Woodytoys Vitrine"
+
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/cf5e2109-4032-4ae5-8e47-c7ef0e1c28db)
+
+####php
+Dans le fichier index.php on a la page web avec du php. On se connecte à la base de données et on fait un ``SELECT * FROM Produits;`` et on affiche les informations reçues dans un tableau HTML.
 
 ![photo_2023-05-02_23-33-33](https://user-images.githubusercontent.com/93406828/235791140-7f4de9f5-0349-4583-9aa4-4f833e6b2fa5.jpg)
+
+
 
 
 ### docker-compose
