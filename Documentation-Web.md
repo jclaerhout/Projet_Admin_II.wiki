@@ -46,8 +46,7 @@ Dans le fichier index.php on a la page web avec du php. On se connecte à la bas
 
 
 ### docker-compose
-![image](https://user-images.githubusercontent.com/93406828/232771472-f1d0bc15-0829-4417-b682-01650bd285ec.png)
-
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/84752a4d-1ace-4872-89d6-f7712c238208)
 
 
 ## Base de données
