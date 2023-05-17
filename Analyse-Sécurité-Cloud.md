@@ -8,6 +8,8 @@ Justin Hespel Louis 2TL2-3
 * Les services exécutés sur le VPS.
 * L'accès au VPS lui-même, qui doit être protégé contre les accès non autorisés.
 
+<br>
+
 # Menaces et Risques associés[1][2]
 
 ### Panne de l'infrastructure du fournisseur
@@ -49,19 +51,20 @@ l'installation de logiciels malveillants par inadvertance ou la suppression acci
 * En cas de catastrophe naturelle, d'incendie ou d'autres événements imprévus, les serveurs hébergeant les VPS cloud peuvent être détruits ou perdus. 
 Cela peut entraîner l'indisponibilité des services et une perte de l'entièreté des données du VPS.
 
+<br>
 
 # Classement des menaces en fonction du risque
 
-#### 1. Accès non autorisé
-#### 2. Perte de données
-#### 3. Vulnérabilités logicielles
-#### 4. Malware
-#### 5. Erreur humaine
-#### 6. Attaques DDoS
-#### 7. Panne de l'infrastructure du fournisseur
-#### 8. Destruction/disparition de serveurs du fournisseur
+ 1. Accès non autorisé
+ 2. Perte de données
+ 3. Vulnérabilités logicielles
+ 4. Malware
+ 5. Erreur humaine
+ 6. Attaques DDoS
+ 7. Panne de l'infrastructure du fournisseur
+ 8. Destruction/disparition de serveurs du fournisseur
 
-
+<br>
 
 # Contre-mesures
 
