@@ -70,45 +70,45 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 
 ### 1. Accès non autorisé
 * Système de clés SSH :  
-  Le système de transfert de clés SSH est déjà implémenté automatiquement chez l'hébergeur 
-* Mise en place d'un pare-feu  
+  Le système de transfert de clés SSH est déjà implémenté automatiquement chez l'hébergeur.
+* Mise en place d'un pare-feu.
 * Mise en place de mots de passe forts pour les comptes des utilisateurs du VPS :  
   Les mots de passe fort permettent d'éviter les attaques par force brute.
-  Mots de passe de 12 caractères minimum avec caractères spéciaux
+  Mots de passe de 12 caractères minimum avec caractères spéciaux.
 * Mise en place de la double authentification pour les comptes des utilisateurs du VPS :  
   La mise en place de la double authentification permet de grandement réduire les chances d'avoir un compte compromis.
 * Donner les droits d'accès minimum aux employés dans la liste des rôles:  
   Donner les droits d'accès minimum permet d'éviter que les employés puissent faire des actions qu'ils ne sont pas censés faire. Et si leurs compte est compromis les dégâts seront limités.
 
 ### 2. Perte de données
-* Mise en place de Backups [5]  
-  Utilisation de l'API "Backup and DR" de Google[6]
+* Mise en place de Backups. [5]  
+  Utilisation de l'API "Backup and DR" de Google[6].
 
 ### 3. Vulnérabilités logicielles
-* Appliquer régulièrement les correctifs de sécurité pour corriger les failles de sécurité connues
-* Vérifier que les logiciels/images utilisées ne possèdent pas de failles connues
+* Appliquer régulièrement les correctifs de sécurité pour corriger les failles de sécurité connues.
+* Vérifier que les logiciels/images utilisées ne possèdent pas de failles connues.
 
 ### 4. Malware
-* Mise en place d'un pare-feu pour bloquer les attaques de malwares
-* Mise en place de logiciels antivirus pour détecter et supprimer les malwares  
-Utilisation de ClamAV qui est un antivirus open source fort réputé [8] 
-Installation de ClamAV voir [How to Install and Use ClamAV on Ubuntu](https://linuxhint.com/install_clamav_ubuntu/)[9]
-* Scanner régulièrement le VPS pour détecter les malwares
+* Mise en place d'un pare-feu pour bloquer les attaques de malwares.
+* Mise en place de logiciels antivirus pour détecter et supprimer les malwares :
+Utilisation de ClamAV qui est un antivirus open source fort réputé. [8] 
+Installation de ClamAV voir [How to Install and Use ClamAV on Ubuntu](https://linuxhint.com/install_clamav_ubuntu/)[9].
+* Scanner régulièrement le VPS pour détecter les malwares.
 
 ### 5. Erreur humaine
-* Former le personnel pour éviter les erreurs humaines
-* Mise en place de procédures internes à l'entreprise pour encadrer les actions des employés
-* Mettre en place des processus de vérification et de validation pour détecter les erreurs avant qu'elles ne causent des problèmes
+* Former le personnel pour éviter les erreurs humaines.
+* Mise en place de procédures internes à l'entreprise pour encadrer les actions des employés.
+* Mettre en place des processus de vérification et de validation pour détecter les erreurs avant qu'elles ne causent des problèmes.
 
 ### 6. Attaques DDoS
-* Utiliser un service anti-DDoS  
+* Utiliser un service anti-DDoS :
  Utilisation de Google Cloud Armor (inclus dans l'offre Google Compute Engine)[7]
 
 ### 7. Panne de l'infrastructure du fournisseur
 * Utiliser plusieurs instances de VM[4] pour passer de 99,5% SLA[3] (43 heures et 48min down/an) à 99,99% SLA[3] (53min down/an)
 
 ### 8. Destruction/disparition de serveurs du fournisseur
-* Mise en place de Backups dans un autre datacenter pour éviter la perte totale des données en cas d'incident majeur.  
+* Mise en place de Backups dans un autre datacenter pour éviter la perte totale des données en cas d'incident majeur : 
   Utilisation de l'API "Backup and DR" de Google[6]
 
 
