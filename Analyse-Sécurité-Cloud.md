@@ -77,7 +77,7 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
   Mots de passe de 12 caractères minimum avec caractères spéciaux.
 * Mise en place de la double authentification pour les comptes des utilisateurs du VPS :  
   La mise en place de la double authentification permet de grandement réduire les chances d'avoir un compte compromis.
-* Donner les droits d'accès minimum aux employés dans la liste des rôles:  
+* Donner les droits d'accès minimum aux employés dans la liste des rôles :  
   Donner les droits d'accès minimum permet d'éviter que les employés puissent faire des actions qu'ils ne sont pas censés faire. Et si leurs compte est compromis les dégâts seront limités.
 
 ### 2. Perte de données
