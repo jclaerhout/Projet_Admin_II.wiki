@@ -126,6 +126,7 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 | Erreur humaine                                     | Moyenne     | Fort   | Moyen                | - Mettre en place des processus de vérification et de validation <br> - Former le personnel                                                         |
 | Destruction/disparition de serveurs du fournisseur | Faible      | Fort   | Moyen                | - Backups sur un autre datacenter                                                                                                                   |
 
+<br>
 
 # Risques résiduels
 
@@ -136,6 +137,8 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 * Erreur Humaine : 
   Il s'agit d'un travail à mettre en œuvre au niveau de l'entreprise
 
+<br>
+
 # Plan de maintenance
 
 1. Changement régulier de mot de passes
@@ -145,6 +148,7 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 5. Vérification du fonctionnement des backups
 6. Vérification des règles du pare-feu
 
+<br>
 
 # Bibliographie
 
