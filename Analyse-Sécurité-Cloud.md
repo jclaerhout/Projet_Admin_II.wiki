@@ -69,8 +69,8 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 # Contre-mesures
 
 ### 1. Accès non autorisé
-* Authentification par clés au SSH 
-  - Le système de de clés et de transfert de clés SSH est déjà implémenté automatiquement chez l'hébergeur.
+* Authentification par échange de clés SSH
+  - Le système de de clés et de transfert de clés SSH est déjà implémenté automatiquement chez l'hébergeur choisit.
 * Mise en place d'un pare-feu.
 * Mise en place de mots de passe forts pour les comptes des utilisateurs du VPS.  
   - Les mots de passe fort permettent d'éviter les attaques par force brute.
@@ -120,7 +120,7 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 | Panne de l'infrastructure du fournisseur           | Moyenne     | Fort   | Élevé                | - Utiliser plusieurs instances de VM                                                                                                                |
 | Perte de données                                   | Élevée      | Fort   | Élevé                | - Backups sur un autre datacenter                                                                                                                   |
 | Attaques DDoS                                      | Moyenne     | Fort   | Élevé                | - Utiliser le service anti DDoS compris dans l'offre Google Compute Engine                                                                          |
-| Accès non autorisé                                 | Élevée      | Fort   | Élevé                | - Mots de passe forts <br> - Authentification à deux facteurs <br> - Authentification par clés au SSH |
+| Accès non autorisé                                 | Élevée      | Fort   | Élevé                | - Mots de passe forts <br> - Authentification à deux facteurs <br> - Authentification par échange de clés SSH |
 | Malware                                            | Moyenne     | Fort   | Élevé                | - Logiciels antivirus <br> - Scan régulier du VPS                                                                                                   |
 | Vulnérabilités logicielles                         | Élevée      | Fort   | Élevé                | - Appliquer régulièrement les correctifs de sécurité                                                                                                |
 | Erreur humaine                                     | Moyenne     | Fort   | Moyen                | - Mettre en place des processus de vérification et de validation <br> - Former le personnel                                                         |
