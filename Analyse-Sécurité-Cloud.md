@@ -102,7 +102,7 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 
 ### 6. Attaques DDoS
 * Utiliser un service anti-DDoS  
- - Utilisation de Google Cloud Armor (inclus dans l'offre Google Compute Engine)[7].
+  - Utilisation de Google Cloud Armor (inclus dans l'offre Google Compute Engine)[7].
 
 ### 7. Panne de l'infrastructure du fournisseur
 * Utiliser plusieurs instances de VM[4] pour passer de 99,5% SLA[3] (43 heures et 48min down/an) à 99,99% SLA[3] (53min down/an).
