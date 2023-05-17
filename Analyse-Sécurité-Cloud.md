@@ -70,7 +70,7 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 
 ### 1. Accès non autorisé
 #### Système de clés SSHµ
-Le système de transfert de clés SSH est déjà implémenté automatiquement chez l'hébergeur 
+  * Le système de transfert de clés SSH est déjà implémenté automatiquement chez l'hébergeur 
 #### Mise en place d'un pare-feu
 #### Mise en place de mots de passe forts pour les comptes des utilisateurs du VPS :
   * Les mots de passe fort permettent d'éviter les attaques par force brute.
