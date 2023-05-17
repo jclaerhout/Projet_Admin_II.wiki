@@ -101,15 +101,15 @@ Installation de ClamAV voir [How to Install and Use ClamAV on Ubuntu](https://li
 * Mettre en place des processus de vérification et de validation pour détecter les erreurs avant qu'elles ne causent des problèmes.
 
 ### 6. Attaques DDoS
-* Utiliser un service anti-DDoS :
- Utilisation de Google Cloud Armor (inclus dans l'offre Google Compute Engine)[7]
+* Utiliser un service anti-DDoS :  
+ Utilisation de Google Cloud Armor (inclus dans l'offre Google Compute Engine)[7].
 
 ### 7. Panne de l'infrastructure du fournisseur
-* Utiliser plusieurs instances de VM[4] pour passer de 99,5% SLA[3] (43 heures et 48min down/an) à 99,99% SLA[3] (53min down/an)
+* Utiliser plusieurs instances de VM[4] pour passer de 99,5% SLA[3] (43 heures et 48min down/an) à 99,99% SLA[3] (53min down/an).
 
 ### 8. Destruction/disparition de serveurs du fournisseur
-* Mise en place de Backups dans un autre datacenter pour éviter la perte totale des données en cas d'incident majeur : 
-  Utilisation de l'API "Backup and DR" de Google[6]
+* Mise en place de Backups dans un autre datacenter pour éviter la perte totale des données en cas d'incident majeur :   
+  Utilisation de l'API "Backup and DR" de Google[6].
 
 
 <br>
