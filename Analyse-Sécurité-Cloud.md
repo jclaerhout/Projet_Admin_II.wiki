@@ -90,7 +90,7 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 
 ### 4. Malware
 * Mise en place d'un pare-feu pour bloquer les attaques de malwares.
-* Mise en place de logiciels antivirus pour détecter et supprimer les malwares :
+* Mise en place de logiciels antivirus pour détecter et supprimer les malwares :  
 Utilisation de ClamAV qui est un antivirus open source fort réputé. [8] 
 Installation de ClamAV voir [How to Install and Use ClamAV on Ubuntu](https://linuxhint.com/install_clamav_ubuntu/)[9].
 * Scanner régulièrement le VPS pour détecter les malwares.
