@@ -130,12 +130,12 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 
 # Risques résiduels
 
-* Perte de données
-  Backups difficiles à mettre en place dans le cadre de notre projet
-* Destruction/disparition de serveurs du fournisseur
-  Backups difficiles à mettre en place dans le cadre de notre projet
-* Erreur Humaine : 
-  Il s'agit d'un travail à mettre en œuvre au niveau de l'entreprise
+* Perte de données  
+  Backups difficiles à mettre en place dans le cadre de notre projet.
+* Destruction/disparition de serveurs du fournisseur  
+  Backups difficiles à mettre en place dans le cadre de notre projet.
+* Erreur Humaine :   
+  Il s'agit d'un travail à mettre en œuvre au niveau de l'entreprise.
 
 <br>
 
