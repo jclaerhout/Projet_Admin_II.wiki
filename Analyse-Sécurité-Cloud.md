@@ -91,8 +91,8 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 ### 4. Malware
 * Mise en place d'un pare-feu pour bloquer les attaques de malwares.
 * Mise en place de logiciels antivirus pour détecter et supprimer les malwares 
-- Utilisation de ClamAV qui est un antivirus open source fort réputé. [8] 
-- Installation de ClamAV voir [How to Install and Use ClamAV on Ubuntu](https://linuxhint.com/install_clamav_ubuntu/)[9].
+  - Utilisation de ClamAV qui est un antivirus open source fort réputé. [8] 
+  - Installation de ClamAV voir [How to Install and Use ClamAV on Ubuntu](https://linuxhint.com/install_clamav_ubuntu/)[9].
 * Scanner régulièrement le VPS pour détecter les malwares.
 
 ### 5. Erreur humaine
@@ -101,7 +101,7 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 * Mettre en place des processus de vérification et de validation pour détecter les erreurs avant qu'elles ne causent des problèmes.
 
 ### 6. Attaques DDoS
-* Utiliser un service anti-DDoS :  
+* Utiliser un service anti-DDoS  
  - Utilisation de Google Cloud Armor (inclus dans l'offre Google Compute Engine)[7].
 
 ### 7. Panne de l'infrastructure du fournisseur
