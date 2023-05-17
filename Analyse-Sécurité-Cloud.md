@@ -132,13 +132,11 @@ Cela peut entraîner l'indisponibilité des services et une perte de l'entièret
 
 
 * Panne de l'infrastructure du fournisseur
-    - Utiliser plusieurs instances de VM coute trop d'argent pour être mis en place lors de notre projet
-* Perte de données  
-    - Backups difficiles à mettre en place dans le cadre de notre projet.
+    - Utiliser plusieurs instances de VM coute trop d'argent pour être mis en place lors de notre projet.
+* Perte de données et Destruction/disparition de serveurs du fournisseur
+    - Les Backups prendraient trop de temps à être mises en en place dans le cadre de notre projet.
 * Erreur Humaine :   
     - Il s'agit d'un travail à mettre en œuvre au niveau de l'entreprise.
-* Destruction/disparition de serveurs du fournisseur  
-    - Backups difficiles à mettre en place dans le cadre de notre projet.
 
 <br>
 
