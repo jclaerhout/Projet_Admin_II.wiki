@@ -1,6 +1,6 @@
 
 # Organisation et contenu des fichiers
-## Web
+## Web Externe (www et b2b)
 ```
 Projet_Admin_II/Woodytoys/dmz/web-externe/
                                          ├── 📜Dockerfile
