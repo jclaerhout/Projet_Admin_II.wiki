@@ -66,6 +66,11 @@ Dans le fichier index.php on a la page web avec du php. On se connecte à la bas
 
 ![photo_2023-05-02_23-33-33](https://user-images.githubusercontent.com/93406828/235791140-7f4de9f5-0349-4583-9aa4-4f833e6b2fa5.jpg)
 
+### Dockerfile
+
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/239da306-95df-4cb5-917b-088b59a0c2a8)
+
+
 ## Base de données
 ```
 Projet_Admin_II/Woodytoys/database-zone/db/
