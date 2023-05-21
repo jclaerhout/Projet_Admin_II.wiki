@@ -74,15 +74,8 @@ Dans le fichier index.php on a la page web avec du php. On se connecte à la bas
 ## Base de données
 ```
 Projet_Admin_II/Woodytoys/database-zone/db/
-                                         ├── 📜Dockerfile
-                                         └── 📜data.sql
+                                         └── 📜Dockerfile
 ```
-
-### data.sql
-Le fichier data.sql pour l'instant est très simpliste. Créé une database avec une table et ajoute des éléments d'exemple dedans.  
-
-![image](https://user-images.githubusercontent.com/93406828/232753339-50b87e00-ded7-43a0-ba8d-3bcfffe62e7b.png)
-
 ### Dockerfile
 Le Dockerfile de la base de données ne fait que récupérer l'image mysql  
 
@@ -90,12 +83,20 @@ Le Dockerfile de la base de données ne fait que récupérer l'image mysql
 
 
 ### docker-compose  
-![image](https://user-images.githubusercontent.com/93406828/232771767-77c9e543-865a-4cab-8a90-c354d5adc5c5.png)
+On créé un volume db pour la base de données afin de
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/909952e0-3229-4f4e-b6ea-417bfb960d37)
 
 # Utilisateur actuels de la base de données
-Pour l'instant dans notre base de données afin de pouvoir effectuer nos tests il n'y a qu'un utilisateur root.
 
-![photo_2023-05-02_23-43-43](https://user-images.githubusercontent.com/93406828/235792681-1aeceb05-da8e-4cf3-9d4d-30f4ab365cd4.jpg)
+Dans notre base de données nous avons 3 utilisateurs:
+* Utilisateur root
+    * Possède tout les droits
+* Utilisateur Admin:
+    * Possède tt les droits sur la base de données woodytoys_db  
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/75a803e4-a7c7-49c2-87d2-adb0bb95cf5c)
+* Utilisateur userphp:
+    * Ne possède que le droit de se connecter à la base de données d'appeler la procédure getProduits() de la base de donnée woodytoys_db  
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/f99889f4-38a2-4a97-bd0f-98875cdc3921)
 
 # Commandes utiles
 
