@@ -32,12 +32,12 @@ On a deux virtual hosts, ils sont similaires et possèdent juste un directory di
 
 
 ### Sites
-#### html
+#### html  
 une page html toute simple avec simplement un message "Bienvenue sur le site Woodytoys Vitrine"
 
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/cf5e2109-4032-4ae5-8e47-c7ef0e1c28db)
 
-####php
+#### php  
 Dans le fichier index.php on a la page web avec du php. On se connecte à la base de données et on fait un ``SELECT * FROM Produits;`` et on affiche les informations reçues dans un tableau HTML.
 
 ![photo_2023-05-02_23-33-33](https://user-images.githubusercontent.com/93406828/235791140-7f4de9f5-0349-4583-9aa4-4f833e6b2fa5.jpg)
