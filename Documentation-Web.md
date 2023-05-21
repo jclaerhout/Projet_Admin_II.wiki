@@ -48,6 +48,23 @@ Dans le fichier index.php on a la page web avec du php. On se connecte à la bas
 ### docker-compose
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/84752a4d-1ace-4872-89d6-f7712c238208)
 
+## Web Interne
+```
+Projet_Admin_II/Woodytoys/trusted-zone/web-interne/
+                                 ├── 📜Dockerfile
+                                 └── 📂php
+                                      └── 📂src
+                                           └── 📜index.php
+```
+### Dockerfile
+Dans le Dockerfile du serveur web on récupère l'image php:8.0-apache et installe mysqli
+
+![image](https://user-images.githubusercontent.com/93406828/232753659-fd34f5f9-8a27-4afa-913b-750d69b81483.png)
+
+### index.php
+Dans le fichier index.php on a la page web avec du php. On se connecte à la base de données et on fait un ``SELECT * FROM Produits;`` et on affiche les informations reçues dans un tableau HTML
+
+![photo_2023-05-02_23-33-33](https://user-images.githubusercontent.com/93406828/235791140-7f4de9f5-0349-4583-9aa4-4f833e6b2fa5.jpg)
 
 ## Base de données
 ```
