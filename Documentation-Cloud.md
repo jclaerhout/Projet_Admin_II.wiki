@@ -38,7 +38,7 @@ Dans le menu Pare-feu l'on peux peux configurer les règles de Pare-feu
 ![image](https://user-images.githubusercontent.com/93406828/232559223-4e1b115d-427d-4515-a2ba-cc07db49f413.png)
 
 ## Configuration du Pare-feu pour la partie Public  
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/687050c8-cfa0-40b9-8e8f-6a7832d7f65b)
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/52cc8fd9-ebab-409b-9b1f-588ded74231d)
 
 
 # Documentation officielle 
