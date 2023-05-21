@@ -7,7 +7,17 @@ De plus, le DNS n'est pas destiné à l'exfiltration de données, de nombreuses 
 
 # Les biens à protéger  
 
-Le serveur de `SOA externe` : il est situé dans la DMZ et est donc on contact avec l'extérieur. 
+Nous avons le `résolveur`, le `soa interne` et le `soa externe` à protéger.  
+
+Ce qu'il faut protéger dans ces services :  
+
+* Les **zones DNS** car elles contiennent des enregistrements DNS qui lie des noms de domaine à des adresses IP. Ces informations ne doivent évidement pas être publiques.
+
+* Les **configurations de ces services**. Ces configurations contiennent des informations sur l'utilisation des serveurs DNS.  
+
+* Les **enregistrements DNS**: Les enregistrements DNS contiennent des informations sur les noms de domaine, les adresses IP et les enregistrements de messagerie.
+
+* Les **informations d'identification**: Les informations d'identification permettent de se connecter au serveur qui contient le dns et faire d'éventuelle modification.
 
 # Les vulnérabilités des biens et les menaces qui en découlent  
 
@@ -51,7 +61,19 @@ Il peut s'agir de : [6]
 Les attaques par tunnel DNS exploitent le protocole DNS pour tunneler les logiciels malveillants et d'autres données via un modèle client-serveur.
 Ici, le dns va servir au contournement de Firewall. Comme mentionné dans l'intro de cette analyse, le DNS est considéré comme du traffic sans transport de données, il n'est donc pas toujours surveillé et il est souvent autorisé à traverser les firewalls. Les cybercriminels peuvent du coup utiliser ces messages normalement inoffensifs pour établir des communications avec des machines infestées derrière des firewall.
 
+### **Vulnérabilités de Bind9**  
+
+Tout logiciel est susceptible d'avoir des vulnérabilités à un moment ou un autre de son existence et ces vulnérabilités peuvent permettre d’entrer dans le serveur physique.
+
 # Les risques associés pour chaque menace  
+
+| Menaces                                            | Probabilité | Impact | Estimation du risque | Contre-mesures                                                                                                                                      |
+|----------------------------------------------------|-------------|--------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| ID spoofing                         | Moyenne     | Elevé         | Moyen à élevé |  Mise en place de DNSSEC                                         |
+| Cache poisoning                     | Moyenne     | Moyen         | Moyen         |  Mise en place de DNSSEC                                         |
+| Attaques par déni de service (DDoS) | Moyen       | Elevé         | Elevé         |  Pare-feu anti-DDoS et empêcher les requêtes récursives          |
+| Tunneling DNS                       | Moyenne     | Moyen         | Faible        |  Blocage des nom de domaine de mauvaise réputation               |
+| Vulnérabilité de Bind9              | Faible      | moyen à Élevé | Moyen         |  Maj régulière et blocage d'accès au fichier de conf logiciel    |
 
 * **DNS spoofing :**  
 _Usurpation d'identité_ (ID spoofing décrit ci-dessus)   
@@ -71,13 +93,23 @@ _Utilisation frauduleuse_
 _Exfiltration de données_  
 -> Exfiltration de donnée d'une organisation hors de sont réseau. Informations sur des clients, données financières, propriétés intellectuelles...  
 _Perturbation du réseau_  
--> Les requêtes DNS liées au tunneling peuvent causer une surcharge du réseau et perturber des services.
+-> Les requêtes DNS liées au tunneling peuvent causer une surcharge du réseau et perturber des services.  
+
+* **Vulnérabilité de Bind9 :**
+Les vulnérabilités de logiciel peuvent être utilisées pour accéder à un serveur DNS et donc accéder à des informations d'une quelconque entreprise. Il y a des risques de serveur down ce qui stopperait toute utilisation des services par les utilisateurs .
 
 # Classement des menaces en fonction du risque  
 
-1. Déni de service
-2. DNS spoofing
-3. Tunneling DNS
+* **Risque élevé** :  
+Attaques de déni de service (DDoS)  
+
+* **Risque moyen** :  
+ID spoofing  
+Cache poisoning  
+Vulnérabilité de Bind9  
+
+* **Risque faible** :  
+Tunneling DNS  
 
 # Identification des contre-mesures [3]  
 
@@ -101,14 +133,9 @@ _Perturbation du réseau_
 ### Contre-mesure tunneling DNS [7]   
 * Blocage des noms de domaine en fonction de la réputation connue ou du danger perçu.  
 
-
-| Menaces                                            | Probabilité | Impact | Estimation du risque | Contre-mesures                                                                                                                                      |
-|----------------------------------------------------|-------------|--------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| Attaques par déni de service (DDoS) | Forte       | Fort          | Élevé         |  Pare-feu anti-DDoS et empêcher les requêtes récursives |
-| ID spoofing                         | Moyenne     | Moyen à élevé | Moyen à élevé |  Mise en place de DNSSEC                                |
-| Cache poisoning                     | Moyenne     | Moyen         | Moyen         |  Mise en place de DNSSEC                                |
-| Tunneling DNS                       | Moyenne     | Moyen         | Faible        |  Blocage des nom de domaine de mauvaise réputation      |
-
+### Contre-mesure vulnérabilité de Bind9  
+* Mise à jour régulière de BIND9  
+* limitation d'accès au logiciel et à ses fichiers de configuration  
 
 # Mise en place des contre-mesures  
 
