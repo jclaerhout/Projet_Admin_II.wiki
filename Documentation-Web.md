@@ -83,7 +83,7 @@ Le Dockerfile de la base de données ne fait que récupérer l'image mysql
 
 
 ### docker-compose  
-On créé un volume db pour la base de données afin de
+On créé un volume db pour la base de données afin d'avoir des données persistantes 
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/909952e0-3229-4f4e-b6ea-417bfb960d37)
 
 # Utilisateur actuels de la base de données
