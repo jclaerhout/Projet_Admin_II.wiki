@@ -24,7 +24,7 @@ Projet_Admin_II/Woodytoys/dmz/mail/
 ## Configuration des services     
 * Configuration de Postfix :   
 La configuration de Postfix a lieux dans le fichier `main.cf`   
-![image](https://user-images.githubusercontent.com/115147258/235797439-e5e67e85-0a8f-4ba3-8a02-dde421d25ec0.png)   
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/3a63b9ae-40bc-4255-ab78-4cb30459d50b)   
 Ce fichier permet de personnaliser le comportement de Postfix pour répondre aux besoins spécifiques d'installation et d'administration.
 Le fichier `master.cf` permet quant à lui de limiter/traiter les connexions passant par le port SMTP   
 ![image](https://user-images.githubusercontent.com/115147258/235798384-a71582f5-3d69-4a13-837a-248532d89c50.png)   
