@@ -151,8 +151,7 @@ Ensuite, on va implémenter DNSSEC.  Il faut le configurer à deux niveaux : [3]
 * Chiffrer les RRs de la zone en utilisant la ZKS, et ajouter les signatures (RRSIG) dans la zone.  
 * Chiffrer la ZSK publique avec la KSK privée, et publier la ZSK signée ainsi que la KSK publique dans la zone, sous forme de RRs DNSKEY.  
 
-Tutoriel d'implémentation DNSSEC avec Bind9 : [tuto DNSSEC](https://blog.apnic.net/2019/05/23/how-to-deploying-dnssec-with-bind-and-ubuntu-server/ )  
-Outil de vérification de configuration : [mxtoolbox](https://mxtoolbox.com/SuperTool.aspx)  
+Tutoriel d'implémentation DNSSEC avec Bind9 : [tuto DNSSEC](https://blog.apnic.net/2019/05/23/how-to-deploying-dnssec-with-bind-and-ubuntu-server/ )    
 
 Pour se protéger des attaques par déni de service, l'on mettra en place des pare-feu anti-DDoS, mais il faut surtout s'assurer que le soa public n'accepte pas de requête récursive.  
 
@@ -180,6 +179,7 @@ Grâce à cela, la confidentialité du DNS sera garantie!
 ### Comment vérifier que les contre-mesures à implémenter le sont effectivement?  
 Vérification de configuration de DNSSEC: [DNSSEC analyser](https://dnssec-analyzer.verisignlabs.com/)  
 Vérification d'utilisation de DoH: [cloudflare-dns.com](https://cloudflare-dns.com/help) ou [Browsing Experience Security Check](https://www.cloudflare.com/en-gb/ssl/encrypted-sni/#results)  
+Outil de vérification de configuration d'un tas de services: [mxtoolbox](https://mxtoolbox.com/SuperTool.aspx)  
 
 # Risques résiduels  
 Il y à plusieurs situation que nous ne pouvons pas contrer ou prévoir :  
