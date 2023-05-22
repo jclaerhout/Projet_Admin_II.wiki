@@ -26,9 +26,6 @@ Projet_Admin_II/Woodytoys/dmz/mail/
 La configuration de Postfix a lieux dans le fichier `main.cf`   
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/3a63b9ae-40bc-4255-ab78-4cb30459d50b)   
 Ce fichier permet de personnaliser le comportement de Postfix pour répondre aux besoins spécifiques d'installation et d'administration.
-Le fichier `master.cf` permet quant à lui de limiter/traiter les connexions passant par le port SMTP   
-![image](https://user-images.githubusercontent.com/115147258/235798384-a71582f5-3d69-4a13-837a-248532d89c50.png)   
-Ce fichier est susceptible d'être modifier avec l'ajout de spamassassin
 
 * Configuration de Dovecot :   
 La configuration de Dovecot a lieux dans le fichier `dovecot.conf`      
@@ -36,11 +33,14 @@ La configuration de Dovecot a lieux dans le fichier `dovecot.conf`
 Ce fichier contient les paramètres de configuration de IMAP et POP3 afin que Dovecot les traite correctement.   
 
 * Configuration des Users :   
-Cette configuration n'est pas encore fonctionnelle et va changer dans un futur proche.   
+Les users `contact` et `b2b` sont configuré grace à deux fichiers.   
 
-* Configuration Mutt :   
-Exemple de fichier de configuration du fichier `.muttrc_maxence` provenant de `Woodytoys/pc_users/mutt/.muttrc_maxence`   
-![image](https://user-images.githubusercontent.com/115147258/235805786-1b0d7e43-6769-48e8-8b8a-902931fb5534.png)   
+- Fichier .muttrc :   
+Exemple de fichier .muttrc pour l'utilisateur `contact` provenant de `Client-mail`   
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/18e86218-86f7-43ee-a80f-507dc5ffcc87)
+- Fichier Dockerfile :   
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/e7fd3091-e43a-4f6e-90a2-269d6594031b)
+Ces fichiers permette la configuration des utilisateurs et leurs permet d'utiliser mutt, un client de messagerie libre en mode console. Ce qui donne une facilité dans la rédaction et l'envoi de mails.    
 
 ## Commandes   
 * Afficher le status/lancer/arrêter le service Postfix : `postfix status/start/stop`   
