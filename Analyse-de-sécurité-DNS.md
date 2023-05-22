@@ -116,7 +116,7 @@ Tunneling DNS
 ###  Contre-mesure globale  
 * Une architecture DNS sécurisée (minimise l'exposition des ressources DNS)  
 * Mettre à jour régulièrement les services DNS  
-* Configuration de DNSSEC  
+* Configuration de DNSSEC : garantit l'intégrité et l'authenticité des réponses DNS en utilisant des signatures numériques  
 * Configurer le serveur DNS pour qu'il résolve que les noms des machines du domaine sur lequel il a autorité  
 
 ### Contre-mesure déni de service [6]   
@@ -124,7 +124,7 @@ Tunneling DNS
 * Empêcher les requêtes récursives 
 
 ### Contre-mesure DNS spoofing [5]  
-* Configuration du DNSSEC
+* Configuration du DNSSEC  
 * Limiter le cache  
 * Suppression régulière des caches DNS  
 * Vérifier que le cache ne garde pas des enregistrements additionnels  
@@ -141,11 +141,20 @@ Tunneling DNS
 
 Pour la mise en place des contre-mesures, ce qui sera important au départ sera d'avoir une bonne architecture DNS sécurisée. Elle permettra de minimiser l'exposition des ressources DNS.  Elle nécessite une séparation stricte entre les zones publiques et les zones internes.  
 
-Ensuite, il est impératif d'implémenter DNSSEC.  Protocole standardisé par l'IETF permettant de résoudre certains problèmes de sécurité liés au protocole DNS[8].  
-Tutoriel d'implémentation DNSSEC avec Bind9 : https://blog.apnic.net/2019/05/23/how-to-deploying-dnssec-with-bind-and-ubuntu-server/  
-Outil de vérification de configuration : https://mxtoolbox.com/SuperTool.aspx  
+Ensuite, on va implémenter DNSSEC.  Il faut le configurer à deux niveaux : [3] 
 
-Pour se protéger des attaques par déni de service, il est impératifs de mettre en place des pare-feu anti-DDoS, mais il faut surtout s'assurer que le soa public n'accepte pas de requête récursive.
+1. Au niveau des résolveurs, qui doivent effectuer la validation des records qu'ils reçoivent, et refuser ceux dont la validation n'aboutit pas. 
+
+2. Au niveau du SOA public, en effectuant les étapes suivantes :  
+* Générer les clés KSK et ZSK  
+* Faire signer le hash de la KSK par l'autorité parente.  
+* Chiffrer les RRs de la zone en utilisant la ZKS, et ajouter les signatures (RRSIG) dans la zone.  
+* Chiffrer la ZSK publique avec la KSK privée, et publier la ZSK signée ainsi que la KSK publique dans la zone, sous forme de RRs DNSKEY.  
+
+Tutoriel d'implémentation DNSSEC avec Bind9 : [tuto DNSSEC](https://blog.apnic.net/2019/05/23/how-to-deploying-dnssec-with-bind-and-ubuntu-server/ )  
+Outil de vérification de configuration : [mxtoolbox](https://mxtoolbox.com/SuperTool.aspx)  
+
+Pour se protéger des attaques par déni de service, l'on mettra en place des pare-feu anti-DDoS, mais il faut surtout s'assurer que le soa public n'accepte pas de requête récursive.  
 
 **Dans le fichier named.conf**  
 
@@ -153,18 +162,36 @@ Pour se protéger des attaques par déni de service, il est impératifs de mettr
 `allow-recursion { none; }; recursion no;`  
 
 * Empêcher le transfert de zone  
-`allow-transfer { none; };`
+`allow-transfer { none; };`  
+
+Le dernier point qu'il reste à couvrir, c'est la confidentialité des échanges DNS. En effet, grâce à DNSSEC, l'intégrité et l'authenticité de ces échanges sont garanties mais pas la confidentialité. L'on va donc `chiffrer` le trafic DNS.  
+
+Pour ce faire, il y a deux solutions : `DoH`(DNS over HTTPS) et `DoT`(DNS over TLS).  
+Nous avons choisi d'utiliser le DoH car il utilise le port 443 qui est bien connu, contrairement au DoT qui utilise le port TCP 853 qui n'est pas encore bien reconnu au niveau des équipements intermédiaires tels que les firewalls.  
+Donc, nos messages DNS seront encapsulés dans des requêtes HTTP, elles-mêmes encapsulaient dans du TLS.  
+Grâce à cela, la confidentialité du DNS sera garantie!  
+
+### Pour résumer, les différentes contre-mesures qui seront implémentées sont :  
+* Bonne architecture DNS sécurisée
+* DNSSEC
+* Pare-feu anti-DDoS et pas de requêtes récursive sur le soa public
+* DoH
+
+### Comment vérifier que les contre-mesures à implémenter le sont effectivement?  
+Vérification de configuration de DNSSEC: [DNSSEC analyser](https://dnssec-analyzer.verisignlabs.com/)  
+Vérification d'utilisation de DoH: [cloudflare-dns.com](https://cloudflare-dns.com/help) ou [Browsing Experience Security Check](https://www.cloudflare.com/en-gb/ssl/encrypted-sni/#results)  
 
 # Risques résiduels  
-
-* Erreurs de configuration :  
-Si des solutions de contre-mesures sont mal configurées, cela peut entraîner des vulnérabilités qui pourraient être exploitées par des attaquants.
+Il y à plusieurs situation que nous ne pouvons pas contrer ou prévoir :  
 
 * Vulnérabilités logicielles :  
 Les vulnérabilités dans les logiciels utilisés pour se protéger peuvent également être exploitées par des attaquants pour compromettre la sécurité du système DNS.
 
-* Redondance du système :  
-Il est conseillé d'avoir deux versions du système qui tourne en permanence. Dans le cas ou une version à un problème, l'autre prend le relais.
+* Erreurs de configuration :  
+Si des solutions de contre-mesures sont mal configurées, cela peut entraîner des vulnérabilités qui pourraient être exploitées par des attaquants.
+
+* Panne physique ou de connexion internet :  
+Nous n'avons pas de redondance par manque de moyen. Le service DNS hébergé sur une machine physique qui tomberait en panne serait impacté avec pour conséquence une indisponibilité.
 
 # Assurer la maintenance   
 * Mise à jour régulière des services DNS
@@ -181,3 +208,4 @@ Il est conseillé d'avoir deux versions du système qui tourne en permanence. Da
 [6] Article Wikipédia sur les attaques par déni de service, https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service, consulté le 08/05/2023  
 [7] Qu'est-ce que le tunneling DNS ?, https://www.paloaltonetworks.com/cyberpedia/what-is-dns-tunneling, consulté le 08/05/2023  
 [8] Article Wikipédia sur le Domain Name System Security Extensions (DNSSEC), https://fr.wikipedia.org/wiki/Domain_Name_System_Security_Extensions, consulté le 08/05/2023  
+[9] L'explication du chiffrement des DNS, https://blog.cloudflare.com/fr-fr/dns-encryption-explained-fr-fr/, consulté le 22/05/23  
