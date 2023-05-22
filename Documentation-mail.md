@@ -37,9 +37,9 @@ Les users `contact` et `b2b` sont configuré grace à deux fichiers.
 
 - Fichier .muttrc :   
 Exemple de fichier .muttrc pour l'utilisateur `contact` provenant de `Client-mail`   
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/18e86218-86f7-43ee-a80f-507dc5ffcc87)
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/18e86218-86f7-43ee-a80f-507dc5ffcc87)   
 - Fichier Dockerfile :   
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/e7fd3091-e43a-4f6e-90a2-269d6594031b)
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/e7fd3091-e43a-4f6e-90a2-269d6594031b)   
 Ces fichiers permette la configuration des utilisateurs et leurs permet d'utiliser mutt, un client de messagerie libre en mode console. Ce qui donne une facilité dans la rédaction et l'envoi de mails.    
 
 ## Commandes   
