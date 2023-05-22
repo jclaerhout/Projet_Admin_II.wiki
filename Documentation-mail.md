@@ -32,7 +32,7 @@ La configuration de Dovecot a lieux dans le fichier `dovecot.conf`
 ![image](https://user-images.githubusercontent.com/115147258/235800946-ebb3ebf2-16d2-40b9-a8e9-a9b01d1faad4.png)        
 Ce fichier contient les paramètres de configuration de IMAP et POP3 afin que Dovecot les traite correctement.   
 
-* Configuration des Users :   
+## Configuration des Users :   
 Les users `contact` et `b2b` sont configuré grace à deux fichiers.   
 
 - Fichier .muttrc :   
