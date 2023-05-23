@@ -61,6 +61,10 @@ Nous avons choisi de mettre 2 firewalls pour protéger les services internes et 
 3. La zone base de données (database network)
 4. La zone Woodytoys (Woodytoys zone)
 
+> 2 Firewall
+1. Firewall du VPS
+2. Firewall Docker
+
 *  Explication  
 
 Le schéma montre comment les conteneurs Docker sont configurés sur le VPS (Virtual Private Server). Les Docker networks sont utilisés pour isoler les conteneurs dans différents réseaux. Chaque conteneur peut interagir avec les autres conteneurs connectés au même réseau, et peut potentiellement atteindre un autre réseau avec un routage correspondant. On isoles donc les différent services/applications afin d'avoir une meilleure sécurité globale et permet de facilement ajouter au projet étant donné qu'une nouvelle application est rajoutée tout en étant isolés. Chaque partie étant indépendante dans son propre conteneur, les tests et avancement sur le projet seront plus sur et simple d'implémentation.
