@@ -55,10 +55,11 @@ Nous avons choisi de mettre 2 firewalls pour protéger les services internes et 
 2. Le réseau interne qui est composé de la zone base de données et de la zone sécurisée.  
 3. Le réseau qui contient la DMZ qui à un accés externe à notre système grâce à sa connection au firewall externe.  
 
-> 3 zones (Docker network):  
+> 4 zones (Docker network):  
 1. La zone démilitarisé (DMZ network)
 2. La zone de confiance (trusted network)
 3. La zone base de données (database network)
+4. La zone Woodytoys (Woodytoys zone)
 
 *  Explication  
 
