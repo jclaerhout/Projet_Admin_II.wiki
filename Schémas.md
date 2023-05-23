@@ -42,8 +42,8 @@ Nous avons choisi de mettre 2 firewalls pour protéger les services internes et 
 ***
 
 # Schéma de l'infrastructure de conteneurisation  
- 
-![Schéma-infra drawio (2)](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/639e092c-3f16-47ce-8095-45a42a8a100f)
+
+![Schéma-infra drawio](https://github.com/jclaerhout/Projet_Admin_II/assets/93406828/5ed9792c-ba63-41ee-afeb-307e5091054d)
 
 
 ## Explication  
