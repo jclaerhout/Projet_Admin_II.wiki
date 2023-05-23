@@ -51,8 +51,18 @@ Ces fichiers permette la configuration des utilisateurs et leurs permet d'utilis
 * Lancer les conteneurs avec le `docker-compose up -d`   
 * Se connecter sur à l'utilisateur pc de votre choix      
 * Effectuer la commande `mutt`
-* Pour envoyer un mail à un autre user provenant du réseaux Woodytoys écrivez la commande suivante : `mutt -s "Le Sujet de l'email à envoyer" *le destinataire*@woodytoys.be` suivi de `y` pour confirmer l'envoi de l'email.
+* Pour envoyer un mail à un autre user provenant du réseaux Woodytoys écrivez la commande suivante : `mutt -s "Le Sujet de l'email à envoyer" *le destinataire*@woodytoys.be` suivi de `y` pour confirmer l'envoi de l'email.   
 
+## Troubleshooting   
+# Commandes   
+* Vérifier que le service postfix est en cours d'utilisation : `postfix status`
+* Vérifier que le service dovecot est en cours d'utilisation : `service dovecot start`      
+* Vérifier si les ports du serveur mail sont bien ouvert : `nmap` / `docker ps`   
+# Accès aux logs   
+* Depuis le serveur mail : `cat /var/log/postfix.log`   
+# Erreurs possible   
+* Problème d'accès au ports 25 : Se résolve en indiquant `EXPOSE 25` dans le Dockerfile ou en précisant les ports dans le docker-compose.
+* Problème de configuration du service postfix : Vérifier la configuration et l'ortographe cfr ci dessus.
 
 
 
