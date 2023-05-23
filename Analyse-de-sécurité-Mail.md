@@ -17,19 +17,19 @@ Il est possible pour une personne malveillante d'usurper l'identité de l'entrep
 
 # Contre-mesures   
 ## Connexion au serveur      
-* L'ajout d'un pare-feu   
+* Ajout d'un pare-feu   
 Cela permet d'avoir une barrière de sécurité entre le serveur mail et Internet. Il examine et filtre le trafic entrant, permettant ainsi de bloquer les connexions provenant d'adresses IP suspectes ou non autorisées. Cela empêche les personnes non autorisées d'accéder directement au serveur mail.   
 ## Gain d'accès aux mails   
-* La mise en place de S/MIME   
+* Ajout de S/MIME   
 Cela permet de protéger l'accès aux mails de personnes non autorisées en cryptant les messages, en authentifiant les expéditeurs, en garantissant l'intégrité des messages et en offrant une protection contre les attaques d'interception. Ces fonctionnalités renforcent la confidentialité, l'authenticité et l'intégrité des communications   
 ## Les Spams   
-* La mise en place de Spamassassin   
+* Ajout de Spamassassin   
 Cela permet l'ajout d'une whitelist et d'une blacklist ce qui permet d'empêcher les spams d'atteindre une boîte mail en contrôlant les expéditeurs autorisés ou bloqués. Spamassassin utilise aussi un ensemble de règles et de critères prédéfinis pour évaluer les e-mails entrants comme l'analyse du contenu, la vérification des en-têtes, la détection de caractéristiques des spams connus et bien d'autres.   
 ## Stockages des mails   
-* La mise en place d'un volume   
+* Ajout d'un volume   
 Cela permet de séparer les données sensibles, telles que les emails envoyés, du reste de l'infrastructure. Cela renforce la sécurité en réduisant les points d'accès potentiels aux données sensibles. Par exemple, si le serveur de messagerie est compromis, les données stockées dans le volume peuvent être mieux protégées, car elles sont isolées du reste du système.   
 ## Spoofing   
-* La mise en place de DKIM    
+* Ajout de DKIM    
 Les e-mails sont authentifiés et vérifiés, ce qui permet de protéger contre le spoofing et de renforcer la confiance dans les communications par e-mail. Les destinataires peuvent s'assurer de l'origine légitime des e-mails en vérifiant la signature DKIM. Ce qui permet de limiter les risques de fraude, de phishing et d'autres attaques basées sur l'usurpation d'identité.      
 
 # Tableau récapitulatif   
