@@ -51,7 +51,7 @@ Ces fichiers permette la configuration des utilisateurs et leurs permet d'utilis
 * Lancer les conteneurs avec le `docker-compose up -d`   
 * Se connecter sur à l'utilisateur pc de votre choix      
 * Effectuer la commande `mutt`
-* Pour envoyer un mail à un autre user provenant du réseaux Woodytoys écrivez la commande suivante : `mutt -s "Le Sujet de l'email à envoyer" *le destinataire*@woodytoys.be` suivi de `y` pour confirmer l'envoi de l'email.   
+* Pour envoyer un mail à un autre user provenant du réseaux Woodytoys écrivez la commande suivante : `mutt -s "Le Sujet de l'email à envoyer" *le destinataire*` suivi de `y` pour confirmer l'envoi de l'email.   
 
 ## Troubleshooting   
 # Commandes   
