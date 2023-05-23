@@ -42,6 +42,6 @@ Les e-mails sont authentifiés et vérifiés, ce qui permet de protéger contre 
 | Spoofing                                     | Moyenne     | Moyen         | Élevé          |  Utilisation de SPF/DKIM                                |
 
 # Bibliographie   
-[1] Wikipedia (https://fr.wikipedia.org/wiki/Transport_Layer_Security), Date de consultation : 12/05/2023   
+[1] Wikipedia TCP (https://fr.wikipedia.org/wiki/Transport_Layer_Security), Date de consultation : 12/05/2023   
 [2] Virginie Van Den Schrieck  (https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=77107), Date de consultation : 12/05/2023   
 [3] Wikipedia MSA (https://en.wikipedia.org/wiki/Message_submission_agent), Date de consultation : 22/05/2023   
