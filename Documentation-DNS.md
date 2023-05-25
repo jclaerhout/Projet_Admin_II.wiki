@@ -116,6 +116,7 @@ Comme pour la partie interne, ce fichier contient la configuration de base de bi
 La zone est de type 'master', car c'est sur ce serveur que seront géré les requêtes.  
 
 Quelques options à préciser :  
+* **allow-query { any; };** --> autorise n'importe qui à joindre notre système DNS.  
 * **allow-transfer { none; };** --> Empêche le transfert de zone car qu'il n'y a qu'un serveur pour cette zone.  
 * **allow-recursion { none; }; recursion no;** --> Empêche la récursion pour éviter les attaque DDOS. Très important niveau sécurité!  
 * **dnssec-validation yes**; --> Active le DNSSEC. Système qui garantit l'intégrité et l'authenticité des réponses DNS en utilisant des signatures numériques.  
@@ -127,6 +128,41 @@ Quelques options à préciser :
 Ce fichier contient un ressource-record de type NS qui réfère au nom de la machine qui joue le rôle de name-serveur dans le domaine, un glue-record qui indique l'adresse du name-server du sous-domaine et également plusieurs A record qui traduisent les noms d'hôtes de chaque machine du domaine en adresses IP. Il y a également 3 CNAME-record pour la configuration du système de messagerie.  
 Pour finir, les deux dernière ligne servent à fournir à la zone deux clés public qui servent à signer la zone pour la mise en place du DNSSEC.  
 
+## Implémentation de DNSSEC  
 
+**1. Activation de DNSSEC**  
+Comme mentionné ci-dessus, il faut ajouter la ligne `dnssec-validation yes` dans la config Bind(named.conf).
+
+**2. Générer une paire de clé ZSK(zone signing key) et KSK(key signing key)**  
+Pour cela, on utilise ces commandes :  
+**ZSK** : `dnssec-keygen -a <ALGORITHM> -b <BITS> -n ZONE <ZONENAME>`  
+**KSK** : `dnssec-keygen -f KSK -a <ALGORITHM> -b <BITS> -n ZONE <ZONENAME>`  
+Cela vous génère deux paires de clés : 
+* Deux clés publiques (*.key)
+* Deux clés privée (*.private)
+
+**3. Ajout des clés publique dans le fichier de zone**  
+Il suffit d'ajouter deux lignes à votre fichier de zone que vous souhaitez signer :  
+`$INCLUDE clépubliqueZSK.key`  
+`$INCLUDE clépubliqueKSK.key`  
+
+**4. Signez votre zone**  
+Pour ce faire, il faut utiliser cette commande :  
+`dnssec-signzone -A -3 $(head -c 1000 /dev/random | sha1sum | cut -b 1-16) -N INCREMENT -o <zonename> -t <zonefilename>`  
+Cela vous créera un nouveau fichier zone nommé comme le précédent mais cette fois-ci avec l'extension `.signed`  
+La zone est maintenant sécurisé.
+
+**5. Dire à votre configuration d'utiliser la zone signée**  
+Ca se passe dans le fichier `named.conf` du SOA.  
+A l'endroit de définition de la zone il faut simplement le indiqué l'emplacement de la zone signée et non plus celui de la zone non sécurisée.  
+Comme ceci :  
+
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115146900/de6a9531-cebd-4602-8b7c-cebd41b91386)  
+
+Si ces explications ne vous suffise pas, voici un tutoriel complet : [DNSSEC implementation tutorial](https://computingforgeeks.com/secure-bind-dns-server-with-dnssec-keys/)  
+
+Et enfin pour vérifier si DNSSEC est bien configuré sur une zone il existe différents outils :  
+[DNSSEC Analyser](https://dnssec-analyzer.verisignlabs.com/)  
+[MXtoolbox](https://mxtoolbox.com/SuperTool.aspx)  
 
 [Documentation Bind9](https://doc.ubuntu-fr.org/bind9)
