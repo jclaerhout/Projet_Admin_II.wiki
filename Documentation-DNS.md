@@ -1,4 +1,6 @@
-# Fichier de configuration
+# **Partie interne**
+
+## Fichier de configuration
 
 Pour ce service, il y a deux containers à maintenir et les fichiers de configuration s'y trouvent. Le résolveur et le soa-interne.
 
@@ -8,7 +10,7 @@ Le fichier important dans ce container se trouve ici :
 `/etc/bind`  
 Il se nomme **named.conf**.  
 
-### Contenu du fichier named.conf  
+### Contenu du fichier `named.conf ` 
 
 ![image](https://user-images.githubusercontent.com/115146900/232732543-4930e23e-30fe-4d15-b209-0fac411b96f9.png)  
 
@@ -21,20 +23,20 @@ Les fichiers important dans ce container se trouve ici :
 `/etc/bind`  
 Ils se nomment **named.conf**, **woodytoys.zone**, **woodytoys.reverse.zone**  
 
-### Contenu du fichier named.conf  
+### Contenu du fichier `named.conf ` 
 
 ![image](https://user-images.githubusercontent.com/115146900/232737596-dad9a220-9dc9-4f6a-b8cb-f677a1a9011f.png)  
 
 Assez similaire au fichier named.conf du résolveur mais, celui-ci empêche la récursion.  
 En ce qui concerne les zones, elles sont ici de type 'master'. Ce qui veut dire que le serveur possède une copie principale des données relatives à la zone et sera en mesure de fournir des réponses autoritaires pour cette zone.
 
-### Contenu du fichier woodytoys.zone  
+### Contenu du fichier `woodytoys.zone`  
 
 ![image](https://user-images.githubusercontent.com/115146900/232737737-2d62e028-90b2-44cf-b3ed-753302895706.png)  
 
 Ce fichier contient un ressource record de type NS qui réfère au nom de la machine qui joue le rôle de name serveur dans le domaine, un glue record qui indique l'adresse du name server du sous-domaine et également plusieurs A record qui traduisent les noms d'hôtes de chaque machine du domaine en adresses ip.
 
-### Contenu du fichier woodytoys.reverse.zone  
+### Contenu du fichier `woodytoys.reverse.zone ` 
 
 ![image](https://user-images.githubusercontent.com/115146900/232737887-146b8817-3612-49fa-8178-0a5152c580dc.png)  
 
@@ -95,5 +97,36 @@ commande : "nom serveur" IN "type d'adresse" "ip"
 
   [sous domaine] IN NS [ns.(nomdedomaine)].  
   [ns.(nomdedomaine)]. IN A [adresse IP du SOA externe]  
+
+***  
+# **Partie public**
+
+## Fichier de configuration
+
+## Soa-externe
+
+Les fichier importants dans ce container se trouvent ici :  
+`/etc/bind`
+
+### Contenu du fichier `named.conf`  
+
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115146900/1e49935b-2716-4c6e-9ef0-f79492e17ee1)
+
+Comme pour la partie interne, ce fichier contient la configuration de base de bind et définit le nom de la zone externe.
+La zone est de type 'master', car c'est sur ce serveur que seront géré les requêtes.  
+
+Quelques options à préciser :  
+* **allow-transfer { none; };** --> Empêche le transfert de zone car qu'il n'y a qu'un serveur pour cette zone.  
+* **allow-recursion { none; }; recursion no;** --> Empêche la récursion pour éviter les attaque DDOS. Très important niveau sécurité!  
+* **dnssec-validation yes**; --> Active le DNSSEC. Système qui garantit l'intégrité et l'authenticité des réponses DNS en utilisant des signatures numériques.  
+
+### Contenu du fichier `l2-3.ephec-ti.be`  
+
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115146900/0e064a44-2e31-4ae2-bf37-60731d305c6d)
+
+Ce fichier contient un ressource-record de type NS qui réfère au nom de la machine qui joue le rôle de name-serveur dans le domaine, un glue-record qui indique l'adresse du name-server du sous-domaine et également plusieurs A record qui traduisent les noms d'hôtes de chaque machine du domaine en adresses IP. Il y a également 3 CNAME-record pour la configuration du système de messagerie.  
+Pour finir, les deux dernière ligne servent à fournir à la zone deux clés public qui servent à signer la zone pour la mise en place du DNSSEC.  
+
+
 
 [Documentation Bind9](https://doc.ubuntu-fr.org/bind9)
