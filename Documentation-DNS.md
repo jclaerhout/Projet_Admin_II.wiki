@@ -15,7 +15,14 @@ Il se nomme **named.conf**.
 ![image](https://user-images.githubusercontent.com/115146900/232732543-4930e23e-30fe-4d15-b209-0fac411b96f9.png)  
 
 Ce fichier contient la configuration de base de bind et définit les noms de la zone interne et de la zone inverse.  
-Les zones sont de type 'forward', pour diriger toutes les requêtes qu'elle contient vers un autre serveur. Ici, vers le serveur qui se trouve dans le champ 'forwarders'.
+Les zones sont de type 'forward', pour diriger toutes les requêtes qu'elle contient vers un autre serveur. Ici, vers le serveur qui se trouve dans le champ 'forwarders'.  
+
+### Dockerfile  
+
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115146900/e41d908c-9966-45e2-9dfd-996336bf1d9c)
+
+Un simple fichier docker qui prend une image ubuntu/bind9. Les commandes "RUN" servent à installer bind et quelques utilitaires qui servent au test de la configuration du conteneur. La commande "COPY" sert à fournir la configuration bind qui l'on à paramétré dans le fichier `named.conf` ci-dessus.  
+Pour finir, avec la commande "CMD" on lance le service bind.  
 
 ## Soa-interne  
 
@@ -40,63 +47,14 @@ Ce fichier contient un ressource record de type NS qui réfère au nom de la mac
 
 ![image](https://user-images.githubusercontent.com/115146900/232737887-146b8817-3612-49fa-8178-0a5152c580dc.png)  
 
-Légèrement différent de woodytoys.zone mais cette fois-ci, contient des pointer records qui sont le contraire des resources records A. Ils font correspondre les  adresses IP au nom d'hôte de leur machine.
+Légèrement différent de woodytoys.zone mais cette fois-ci, contient des pointer records qui sont le contraire des resources records A. Ils font correspondre les  adresses IP au nom d'hôte de leur machine.  
 
-# Commandes utiles pour le service DNS  
+### Dockerfile  
 
-**Ajouter**
-* Ajout d'un serveur : il faut ajouter une ligne dans le fichier de zone et redémarrer
-commande : "nom serveur" IN "type d'adresse" "ip"  
-* Ajout d'une zone : 
-    - Ajout des spécifications de la zone dans les fichiers `named.conf` du resolver et du soa.  
-    - Création des fichiers zone dans le soa.
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115146900/28bdf21b-6c79-4fe6-a657-a17ea131bdb0)  
 
-**Supprimer**
-* Suppression d'un serveur : il faut retirer la ligne qui concerne le serveur dans le fichier de zone et redémarrer
-
-**Modifier**
-* Modifier un serveur : modifier la ligne qui concerne le serveur dans le fichier de zone et redémarrer
-
-# Troubleshooting  
-
-## Collecte d'information pour localiser le problème  
-
-### Commandes :
-
-* Vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]` [man page ping](https://linux.die.net/man/8/ping)
-* Effectuer des requêtes DNS à l'aide de la commande : dig -> utilisation : `dig @[10.0.0.3] [nom-de-domaine]` [man page dig](https://linux.die.net/man/1/dig)
-* Vérifier si les ports sont bien ouvert : `nmap` -> utilisation : `nmap localhost` [man page nmap](https://linux.die.net/man/1/nmap)
-* Regarder si les services tournent `sudo service --status-all`  
-
-### Configs :
-
-* Vérifier les configs de bind: `named-checkconf /etc/bind/named.conf` [man page checkconf](https://linux.die.net/man/8/named-checkconf)
-* Vérifier les configs de zone: `named-checkzone [nom de zone] [nom du fichier de zone]` [man page checkzone](https://linux.die.net/man/8/named-checkzone)  
-
-### Logs :  
-
-* `docker logs [nom du container]`  
-
-# Erreurs fréquentes  
-  
-* Oubli de mettre un point à la fin de chaque FQDN  
-  => cause une répétition du nom de domaine à la fin du FQDN erroné
-
-* Oubli de l'ouverture des ports UDP et TCP du port 53 pour le container DNS du service bind9  
-  => le service n'est pas joignable car le port est fermé (ou déjà utilisé par un autre service) et donc inaccessible.
-  Pour ouvrir les ports il faut les définir dans le docker-compose à l'aide de la directive: ports: - "53:53/tcp" - "53:53/udp" ou bien dans le 
-  dockerfile avec : expose 53/udp et expose 53/tcp
-
-* Mauvaise utilisation de la variable $ORIGIN qui permet de définir un alias  
-  => Rends la configuration du fichier de zone hors zone et ne fournit pas le résultat attendu  
-  L'ORIGIN n'est pas une directive indispensable, elle sert à définir un ALIAS pour nommer le SOA du DNS et réutiliser ce nommage facilement dans le 
-  fichier de zone à l'aide d'un « @ ». Ici nous avons fait le choix de ne pas l'utiliser.  
-
-* La délégation du DNS n'est pas effectuée sur la zone mère  
-  => Le service ne peut être opérationnel en ligne et est donc inutilisable. Il faut donc le rajouter à la zone mère sous la forme suivante :
-
-  [sous domaine] IN NS [ns.(nomdedomaine)].  
-  [ns.(nomdedomaine)]. IN A [adresse IP du SOA externe]  
+Comme pour le resolver, un simple fichier docker qui prend une image ubuntu/bind9. Les commandes "RUN" servent à installer bind et quelques utilitaires qui servent au test de la configuration du conteneur. Les commande "COPY" servent à fournir la configuration bind et les configurations des différentes zones. Donc les fichiers `named.conf` - `woodytoys.zone` - `woodytoys.reverse.zone` décrient ci-dessus.   
+Pour finir, avec la commande "CMD" on lance le service bind.  
 
 ***  
 # **Partie public**
@@ -164,5 +122,62 @@ Si ces explications ne vous suffise pas, voici un tutoriel complet : [DNSSEC imp
 Et enfin pour vérifier si DNSSEC est bien configuré sur une zone il existe différents outils :  
 [DNSSEC Analyser](https://dnssec-analyzer.verisignlabs.com/)  
 [MXtoolbox](https://mxtoolbox.com/SuperTool.aspx)  
+
+# Commandes utiles pour le service DNS  
+
+**Ajouter**
+* Ajout d'un serveur : il faut ajouter une ligne dans le fichier de zone et redémarrer
+commande : "nom serveur" IN "type d'adresse" "ip"  
+* Ajout d'une zone : 
+    - Ajout des spécifications de la zone dans les fichiers `named.conf` du resolver et du soa.  
+    - Création des fichiers zone dans le soa.
+
+**Supprimer**
+* Suppression d'un serveur : il faut retirer la ligne qui concerne le serveur dans le fichier de zone et redémarrer
+
+**Modifier**
+* Modifier un serveur : modifier la ligne qui concerne le serveur dans le fichier de zone et redémarrer
+
+# Troubleshooting  
+
+## Collecte d'information pour localiser le problème  
+
+### Commandes :
+
+* Vérifier la connexion entre deux entités à l'aide de la commande : `ping [service IP]` [man page ping](https://linux.die.net/man/8/ping)
+* Effectuer des requêtes DNS à l'aide de la commande : dig -> utilisation : `dig @[10.0.0.3] [nom-de-domaine]` [man page dig](https://linux.die.net/man/1/dig)
+* Vérifier si les ports sont bien ouvert : `nmap` -> utilisation : `nmap localhost` [man page nmap](https://linux.die.net/man/1/nmap)
+* Regarder si les services tournent `sudo service --status-all`  
+
+### Configs :
+
+* Vérifier les configs de bind: `named-checkconf /etc/bind/named.conf` [man page checkconf](https://linux.die.net/man/8/named-checkconf)
+* Vérifier les configs de zone: `named-checkzone [nom de zone] [nom du fichier de zone]` [man page checkzone](https://linux.die.net/man/8/named-checkzone)  
+
+### Logs :  
+
+* `docker logs [nom du container]`  
+
+# Erreurs fréquentes  
+  
+* Oubli de mettre un point à la fin de chaque FQDN  
+  => cause une répétition du nom de domaine à la fin du FQDN erroné
+
+* Oubli de l'ouverture des ports UDP et TCP du port 53 pour le container DNS du service bind9  
+  => le service n'est pas joignable car le port est fermé (ou déjà utilisé par un autre service) et donc inaccessible.
+  Pour ouvrir les ports il faut les définir dans le docker-compose à l'aide de la directive: ports: - "53:53/tcp" - "53:53/udp" ou bien dans le 
+  Dockerfile avec : expose 53/udp et expose 53/tcp
+
+* Mauvaise utilisation de la variable $ORIGIN qui permet de définir un alias  
+  => Rends la configuration du fichier de zone hors zone et ne fournit pas le résultat attendu  
+  L'ORIGIN n'est pas une directive indispensable, elle sert à définir un ALIAS pour nommer le SOA du DNS et réutiliser ce nommage facilement dans le 
+  fichier de zone à l'aide d'un « @ ». Ici nous avons fait le choix de ne pas l'utiliser.  
+
+* La délégation du DNS n'est pas effectuée sur la zone mère  
+  => Le service ne peut être opérationnel en ligne et est donc inutilisable. Il faut donc le rajouter à la zone mère sous la forme suivante :
+
+  [sous domaine] IN NS [ns.(nomdedomaine)].  
+  [ns.(nomdedomaine)]. IN A [adresse IP du SOA externe]   
+
 
 [Documentation Bind9](https://doc.ubuntu-fr.org/bind9)
