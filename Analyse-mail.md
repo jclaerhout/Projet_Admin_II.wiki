@@ -119,12 +119,12 @@ Sur base du cahier des charges, il existe plusieurs logiciels capable de répond
 * **Sendmail**   
 Ce MTA est installé par défaut sur la plupart des systèmes Unix mais c'est une solution vieillissante. Il est très critiqué pour sa lenteur, sa complexité et sa maintenance compliquée.  
 
-* **Postfix**  
+* **Postfix** [8]  
 Postfix a été créé comme alternative à Sendmail. Il vise à être plus performant en terme de rapidité, de sécurité et facilité d’administration.
-Il propose une multitude d'options, de fonctions et de paramètres, avec un design centré sur la sécurité. [8]  
+Il propose une multitude d'options, de fonctions et de paramètres, avec un design centré sur la sécurité.   
 
-* **Exim**    
-Exim dispose de bonne fonctionnalités d'intégration. Il est capable de prendre en charge la plupart des fonctionnalités MTA. Par contre, il ne met pas les mails en fils d'attentes. Le temps de traitement d'un mail peut être très long. [9]
+* **Exim** [9]    
+Exim dispose de bonne fonctionnalités d'intégration. Il est capable de prendre en charge la plupart des fonctionnalités MTA. Par contre, il ne met pas les mails en fils d'attentes. Le temps de traitement d'un mail peut être très long.  
 
 * **qmail** [7]  
 qmail est similaire à Exim ou Postfix, mais possède des commandes simples ce qui le rend efficace. Il a été conçu pour être très sécurisé.
@@ -147,10 +147,10 @@ Serveur de messagerie IMAP et POP3 open source pour les systèmes UNIX, orienté
 Cyrus est un serveur de courriel (MDA) créé dans le but d'optimiser la fiabilité et l'évolutivité, principalement utilisé pour la gestion de très grandes quantités de comptes de courriel. [11]
 
 **Caractéristiques de chacun** :  
-Logiciels | Linux | Windows | SSL | POP | IMAP
--- | -- | -- | -- | -- | -- | 
-Dovecot      | ✅  | ❌ | ✅  | ✅  | ✅ 
-Cyrus        | ✅  | ❌ | ✅  | ✅  | ✅  
+Logiciels | Linux | Windows | SSL | POP | IMAP | TLS
+-- | -- | -- | -- | -- | -- | -- |
+Dovecot      | ✅  | ❌ | ✅  | ✅  | ✅ | ✅ 
+Cyrus        | ✅  | ❌ | ✅  | ✅  | ✅ | ✅  
 
 ## Choix logiciel et justification
 
@@ -163,6 +163,7 @@ Exim et Sendmail peuvent déjà être enlevés surtout à cause de leur lenteur.
 **Avantages Postfix**  
 * Efficace et rapide  
 * Axé sécurité  
+* Supporte TLS
 * Bonne gestion des ressources  
 * Bonne documentation  
 * Mises à jour régulières  
@@ -174,7 +175,8 @@ Exim et Sendmail peuvent déjà être enlevés surtout à cause de leur lenteur.
 ***
 
 **Avantages qmail**  
-* Axé sécurité
+* Axé sécurité  
+* Supporte TLS
 * Pour augmenter la rapidité, qmail gère les mails de manières parallèles   
 * La configuration est très simple  
 
@@ -192,19 +194,21 @@ Le configuration difficile de Postfix peut être réglé grace à sa documentati
 ### Logiciel POP/IMAP [14]  
 
 Avantages Cyrus IMAP :  
-Le design de la base de données permet une efficacité, évolutivité.  
-Possibilité de connection à plusieurs boîtes mails différentes.  
-Gestion des permissions d'accès aux boîtes mails.  
+* Le design de la base de données permet une efficacité, évolutivité.  
+* Possibilité de connection à plusieurs boîtes mails différentes.  
+* Supporte TLS.
+* Gestion des permissions d'accès aux boîtes mails.  
 
 Désavantage Cyrus IMAP :
-Compliqué à comprendre.  
+* Compliqué à comprendre.  
 
 Avantages Dovecot :
-Une fois déployé, ne demande que très peu de maintenance.  
-Peu couteux en ressources.  
-Outils de migration pour les boîtes mails.  
-Simple à configurer.  
-Très utilisé et donc plus de support sur internet.  
+* Une fois déployé, ne demande que très peu de maintenance.  
+* Supporte TLS
+* Peu couteux en ressources.  
+* Outils de migration pour les boîtes mails.  
+* Simple à configurer.  
+* Très utilisé et donc plus de support sur internet.  
 
 Comme pour le serveur SMTP et Postfix, la consommation réduite de Dovecot est un avantage pour l'entreprise.  
 De plus, la forte utilisation de Dovecot comparée à Cyrus aide au troubleshooting.  
