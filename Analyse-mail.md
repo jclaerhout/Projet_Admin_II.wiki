@@ -193,14 +193,18 @@ Le configuration difficile de Postfix peut être réglé grace à sa documentati
 
 ### Logiciel POP/IMAP [14]  
 
+***
+
 Avantages Cyrus IMAP :  
 * Le design de la base de données permet une efficacité, évolutivité.  
 * Possibilité de connection à plusieurs boîtes mails différentes.  
 * Supporte TLS.
 * Gestion des permissions d'accès aux boîtes mails.  
 
-Désavantage Cyrus IMAP :
+Désavantage Cyrus :
 * Compliqué à comprendre.  
+
+***
 
 Avantages Dovecot :
 * Une fois déployé, ne demande que très peu de maintenance.  
@@ -212,6 +216,8 @@ Avantages Dovecot :
 
 Désavantage Dovecot :
 * Complexité de configuration
+
+***
 
 Comme pour le serveur SMTP et Postfix, la consommation réduite de Dovecot est un avantage pour l'entreprise.  
 De plus, la forte utilisation de Dovecot comparée à Cyrus aide au troubleshooting.  
