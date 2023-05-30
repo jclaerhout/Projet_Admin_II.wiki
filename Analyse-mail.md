@@ -34,7 +34,7 @@ La gestion des utilisateurs est sollicité à deux endroits :
 
 * Lors de la récupération des emails. Il est logique que l'utilisateur distant s'authentifie afin que les boîtes email ne soient consultés que par les personnes autorisées.  
 
-Il faut donc définir quel type d'utilisateurs et d'authentification seront utilisés dans le service mail. Pour le mieux, on utilise le système de gestion des utilisateurs global de l'entreprise si elle en dispose (LDAP, Active Directory, Radius, ...).  
+Il faut donc définir quel type d'utilisateurs et d'authentification seront utilisés dans le service mail. Pour le mieux, on utilise le système de gestion des utilisateurs global de l'entreprise si elle en dispose (LDAP, Active Directory, Radius…).  
 Il existe d'autres options si elle n'en dispose pas :  
 
 * Utilisateurs Unix de l'OS. C'est une option peu sécurisée et peu pratique qui est à réserver uniquement pour des tests.  
@@ -43,7 +43,7 @@ Il existe d'autres options si elle n'en dispose pas :
 
 * Fournisseurs d'identité tiers. Tels que Google, Facebook ou GitHub pour gérer les identités des utilisateurs. Ces fournisseurs fournissent des services d'authentification et d'autorisation qui peuvent être intégrés à un service de messagerie via des protocoles tels que OAuth ou SAML. [4]  
 
-En plus du type d'utilisateur, il faut évidemment utiliser un système d'authentification sécurisé, et éviter les solutions trop légères.
+En plus du type d'utilisateur, il faut évidemment utiliser un système d'authentification sécurisé, et éviter les solutions trop légères. (Voir analyse de sécurité mail)
 
 ### Stockage des boites mails [2][3]  
 Pour gérer le stockage des boîtes mail d'un service de messagerie déployé avec des conteneurs Docker, il faut spécifier **`où`** et **`comment`** les emails seront stockés. Afin que les différents agents (surtout le MDA) puissent accéder aux boîtes mail pour y déposer des messages ou les consulter.
@@ -70,7 +70,7 @@ Deux formats sont souvent mentionnés pour les emails : [5]
 
 ### Gestion des identités utilisateurs
 
-
+Comme l'entreprise ne dispose pas d'un système de gestion des utilisateurs global, nous utilisons pour l'instant des utilisateurs Unix de l'OS car nous sommes encore en phase de test. Le but est de passé à des utilisateurs virtuels car ils sont plus pratique et plus sécurisé que les utilisateurs Unix.
 
 ### Stockage des boites mails
 
@@ -89,30 +89,65 @@ Maildir plutôt que mbox car : Contrairement à mbox, Maildir ne sauvegarde pas 
 Le service mail doit être accessible depuis l'intérieur de l'entreprise, en déplacement et depuis le domicile des employés(depuis n'importe ou). Il faut donc placer le serveur mail dans la DMZ du réseau.  
 L'on distingue bien ici le volume pour le stockage des boites mails. On peut aussi avoir un aperçu des technologies choisies mais on en parle plus en details ci-dessous.
 
-# 4. Solutions logicielles mail  
+# 4. Choix des solutions logicielles  
+
+## Détermination des critères de choix en regard de la demande du client  
+
+Pour respecter la structure du projet, les services de gestion des mails et ceux de consultation seront séparés en deux conteneurs. Le fait qu'un logiciel serveur puisse utiliser les deux protocoles(SMTP et POP/IMAP) ne seront donc pas un critère essentiel.  
+
+### Critères généraux :  
+* L'hébergement se fait sur un système de type Linux. Le support sur d'autres OS sera donc un critère plus léger.
+* La sécurité, les services doivent supporter TLS.
+* La rapidité.
+* Les logiciels gratuit seront à privilégier.
+* La popularité du logiciel est importante, car plus d'informations sur un logiciel populaire pourront être trouvées.
+* Une bonne documentation est toujours un plus.
+
+
+Il nous faut :  
+* Un `MTA` (protocol : SMTP)  
+L'entreprise ne fournissant que des mails pour les employés, le serveur n'aura pas besoin d'un logiciel gérant une grande quantité de compte mails.
+
+* Un `MRA` (protocol : POP/IMAP)  
+Le support des deux protocoles ce qui permettra aux employés de choisir la manière dont ils veulent consulter leurs mails.
+
+* Un `client mail` lourd (pas de webmail)  
+
+## Identification des solutions possibles [6]  
+
+### Candidats pour le logiciel de serveur SMTP :  
+Sur base du cahier des charges, il existe plusieurs logiciels capable de répondre à nos besoins :  
+
+* **Sendmail**   
+Ce MTA est installé par défaut sur la plupart des systèmes Unix mais c'est une solution vieillissante. Il est très critiqué pour sa lenteur, sa complexité et sa maintenance compliquée.  
+
+* **Postfix**  
+Postfix a été créé comme alternative à Sendmail. Il vise à être plus performant en terme de rapidité, de sécurité et facilité d’administration.
+Il propose une multitude d'options, de fonctions et de paramètres, avec un design centré sur la sécurité.  
+
+* **Exim**    
+Exim dispose de bonne fonctionnalités d'intégration. Il est capable de prendre en charge la plupart des fonctionnalités MTA. Par contre, il ne met pas les mails en fils d'attentes. Le temps de traitement d'un mail peut être très long.
+
+* **qmail** [7]  
+qmail est similaire à Exim ou Postfix, mais possède des commandes simples ce qui le rend efficace. Il a été conçu pour être très sécurisé.
+
+### Candidats pour le logiciel de serveur POP/IMAP :  
+
+
+
+## Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés  
+
+
+
+## Présentation du choix et justification de la solution sélectionnée  
+
+ 
 
 ### Alternatives possibles  
 
 **Solutions SMTP possible:** Sendmail, Postfix ou Exim(MTA).   
 
-1. **Sendmail**  [4]  
 
-Ce MTA est installé par défaut sur la plupart des systèmes Unix mais c'est une solution vieillissante.  
-En effet, Sendmail pourrait disparaître dans les prochaines années. Sa part de marché a considérablement chuté depuis 1996, 80% des serveurs de messageries publics l'utilisent à cette époque pour plus que quelque 4% de nos jours.   
-
-Malheureusement, Sendmail ne peut rivaliser avec Postfix ou Exim dans aucun domaine. Aucune raison évidente ne justifie l'installation de ce MTA.
-
-2. **Postfix**  [4]  
-
-Postfix a été créé comme alternative à Sendmail. Il vise à être plus performant en terme de rapidité, de sécurité et facilité d’administration.
-Il propose une multitude d'options, de fonctions et de paramètres, avec un design centré sur la sécurité. Il dispose d'un gestionnaire de files d'attente centrales (contrairement à Exim) et est capable de gérer les files d'attente à un niveau plus élevé et à une vitesse plus impressionnante.
-
-3. **Exim**  [4]  
-
-Exim dispose de fonctionnalités d'intégration exceptionnelle et peut fournir aux administrateurs systèmes ce dont ils ont besoin. Il est capable de prendre en charge la plupart des fonctionnalités MTA et va également avec cPanel, qui est l'un des panneaux de contrôle les plus connus et les plus utilisés disponibles pour les propriétaires de domaine.
-Développé pour fonctionner uniquement sur un système d'exploitation Unix.  
-
-**INSERER AVANTAGES ET INCONVENIENTS**
 
 **Solution POP/IMAP possible:** Dovecot, Cyrus ou Courrier Mail Server.  
 
@@ -206,9 +241,12 @@ Outlook organise les courriers électroniques, calendriers, contacts, tâches et
 Comment gérer le stockage des boites mail d'un service mail déployé avec des container docker?', consulté le 30/05/2023  
 [4] Prompt chatGPT : 'Gestion des identités utilisateurs d'un service mail', consulté le 30/05/2023  
 [5] Article Wikipedia Maildir, https://fr.wikipedia.org/wiki/Maildir#:~:text=6.2%20Liens%20externes-,Principe,logiciel%20de%20client%20de%20messagerie., consulté le 30/05/23  
+[6] Quel MTA est le meilleur?, https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/, consulté le 06/03/2023  
+[7] Article Wikipedia qmail, https://fr.wikipedia.org/wiki/Qmail, consulté le 06/03/2023  
+
+
 [2] Article Wikipedia SMTP, https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol, consulté le 30/05/2023  
-[3] Article POP/IMAP : https://support.microsoft.com/fr-fr/office/que-sont-les-protocoles-pop-et-imap-ca2c5799-49f9-4079-aefe-ddca85d5b1c9, consulté le 06/03/2023  
-[!4] Quel MTA est le meilleur ? https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/, consulté le 06/03/2023  
+[3] Article POP/IMAP : https://support.microsoft.com/fr-fr/office/que-sont-les-protocoles-pop-et-imap-ca2c5799-49f9-4079-aefe-ddca85d5b1c9, consulté le 06/03/2023    
 [!5] Article Wikipedia Postfix, https://fr.wikipedia.org/wiki/Postfix, consulté le 06/03/2023  
 [!6] Article Wikipedia Exim, https://fr.wikipedia.org/wiki/Exim, consulté le 06/03/2023  
 [!7] Qu'est ce que Dovecot ? https://stackshare.io/dovecot, consulté le 06/03/2023  
