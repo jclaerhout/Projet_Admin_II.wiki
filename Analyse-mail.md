@@ -210,6 +210,9 @@ Avantages Dovecot :
 * Simple à configurer.  
 * Très utilisé et donc plus de support sur internet.  
 
+Désavantage Dovecot :
+* Complexité de configuration
+
 Comme pour le serveur SMTP et Postfix, la consommation réduite de Dovecot est un avantage pour l'entreprise.  
 De plus, la forte utilisation de Dovecot comparée à Cyrus aide au troubleshooting.  
 
