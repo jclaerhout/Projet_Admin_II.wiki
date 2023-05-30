@@ -105,13 +105,11 @@ Pour respecter la structure du projet, les services de gestion des mails et ceux
 
 
 Il nous faut :  
-* Un `MTA` (protocol : SMTP)  
+* Un `serveur SMTP`  
 L'entreprise ne fournissant que des mails pour les employés, le serveur n'aura pas besoin d'un logiciel gérant une grande quantité de compte mails.
 
-* Un `MRA` (protocol : POP/IMAP)  
+* Un `serveur POP/IMAP`  
 Le support des deux protocoles ce qui permettra aux employés de choisir la manière dont ils veulent consulter leurs mails.
-
-* Un `client mail` lourd (pas de webmail)  
 
 ## Identification des solutions possibles [6]  
 
@@ -131,7 +129,16 @@ Exim dispose de bonne fonctionnalités d'intégration. Il est capable de prendre
 * **qmail** [7]  
 qmail est similaire à Exim ou Postfix, mais possède des commandes simples ce qui le rend efficace. Il a été conçu pour être très sécurisé.
 
+**Caractéristiques de chacun* :    
+Logiciel | Linux | Windows | SSL | Sauvegarde | Base de données
+-- | -- | -- | -- | -- | --
+Sendmail | ✅ | ✅ | ✅ | ❌ | ❌
+Postfix  | ✅ | ❌ | ✅ | ❌ | ✅
+Exim     | ✅ | ❌ | ✅ | ❌ | ❌
+qmail    | ✅ | ❌ | ✅ | ❌ | ❌
+
 ### Candidats pour le logiciel de serveur POP/IMAP :  
+Il existe bien plus de solutions que celles proposés ci-dessous mais ce sont les plus intéressantes pour l'entreprise.
 
 * **Dovecot**  
 Serveur de messagerie IMAP et POP3 open source pour les systèmes UNIX, orienté sécurité. Très bon choix pour les petites et les grandes installations. Il est rapide, simple à installer, ne nécessite aucune administration spéciale et utilise très peu de mémoire. [10]
@@ -139,70 +146,70 @@ Serveur de messagerie IMAP et POP3 open source pour les systèmes UNIX, orienté
 * **Cyrus**
 Cyrus est un serveur de courriel (MDA) créé dans le but d'optimiser la fiabilité et l'évolutivité, principalement utilisé pour la gestion de très grandes quantités de comptes de courriel. [11]
 
-* **Courrier mail server**  
-Serveur d’agent de transfert de courrier qui fournit des services tels que : ESMTP, IMAP, POP3, SMAP, webmail et liste de diffusion avec des composants individuels. Il est surtout connu pour son composant serveur IMAP. [12]
+**Caractéristiques de chacun** :  
+Logiciels | Linux | Windows | SSL | POP | IMAP
+-- | -- | -- | -- | -- | -- | 
+Dovecot      | ✅  | ❌ | ✅  | ✅  | ✅ 
+Cyrus        | ✅  | ❌ | ✅  | ✅  | ✅  
 
-## Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés  
+## Choix logiciel et justification
 
+### Logiciel SMTP [13]
 
+Exim et Sendmail peuvent déjà être enlevés surtout à cause de leur lenteur. Il reste donc plus que qmail et Postfix.  
 
-## Présentation du choix et justification de la solution sélectionnée  
+***
 
- 
+**Avantages Postfix**  
+* Efficace et rapide  
+* Axé sécurité  
+* Bonne gestion des ressources  
+* Bonne documentation  
+* Mises à jour régulières  
 
+**Désavantage Postfix**
+* Difficile à configurer  
+* Prend beaucoup de temps
 
-### Justification du choix  
+***
 
-* **Choix SMTP:**  
+**Avantages qmail**  
+* Axé sécurité
+* Pour augmenter la rapidité, qmail gère les mails de manières parallèles   
+* La configuration est très simple  
 
-Nous avons choisi d'utiliser Postfix car il est très répandu et il possède une large documentation. De plus, il a plus d'avantages que d'inconvénients et il est bon dans beaucoup de domaines.  
-Sa plus grosse qualité est son orientation sur la sécurité et la fiabilité.  De plus, nous le connaissons déjà partiellement grâce au cours d'Admin I.
+**Désavantage qmail**
+* Difficile à installer
 
-* **Choix POP/IMAP:**  
+***
 
-Nous avons choisi d'utiliser Dovecot car il est également très répandu et possède une documentation correcte. Il possède de nombreuses qualités décrites ci-dessus.  
-SpamAssassin n'est pas inclus dans la configuration de base mais il est facilement installable.
+Avec cette liste d'avantages/désavantages, notre choix porte plus sur Postfix. Il semble être plus intéressant que qmail car il a une meilleure gestion de ses ressources. Ce qui va en accord avec le souhait de l'entreprise de s'engager dans le développement durable.
 
-* **Pour conclure ce point:**
+Le gros point négatif de qmail est son installation difficile sur certaines distributions Linux à cause de sa dépréciation. Contrairement à Postfix qui est mis à jour très régulièrement.
 
-Nous avons fait ces choix principalement parce que l'association de ces deux serveurs permet un service de mail complet répondant aux attentes et aux besoins du client WoodyToys. En effet, pour SMTP, la transmission des mails avec Postfix. Pour POP/IMAP le téléchargement et la consultation en local avec Dovecot.
+Le configuration difficile de Postfix peut être réglé grace à sa documentation très complète et le fait que ce soit un logiciel populaire avec de nombreuses aides sur Internet.
 
-### Détermination des critères de choix en regard de la demande du client  
+### Logiciel POP/IMAP [14]  
 
-Suite à la demande du client, il nous faut un logiciel de gestion complète des protocoles SMTP et POP/IMAP.
+Avantages Cyrus IMAP :  
+Le design de la base de données permet une efficacité, évolutivité.  
+Possibilité de connection à plusieurs boîtes mails différentes.  
+Gestion des permissions d'accès aux boîtes mails.  
 
-### Identification des solutions possibles  
+Désavantage Cyrus IMAP :
+Compliqué à comprendre.  
 
-Il en existe énormément mais nous en avons sélectionné quelques-uns qui nous paraissaient intéressants.
+Avantages Dovecot :
+Une fois déployé, ne demande que très peu de maintenance.  
+Peu couteux en ressources.  
+Outils de migration pour les boîtes mails.  
+Simple à configurer.  
+Très utilisé et donc plus de support sur internet.  
 
-1. **Outlook**  
+Comme pour le serveur SMTP et Postfix, la consommation réduite de Dovecot est un avantage pour l'entreprise.  
+De plus, la forte utilisation de Dovecot comparée à Cyrus aide au troubleshooting.  
 
-Microsoft Outlook est un gestionnaire d'informations personnelles et un client de courrier électronique propriétaire édité par Microsoft. Il fait partie de la suite bureautique Microsoft Office. Principalement utilisé en tant qu'application de courrier électronique, il propose aussi un calendrier et un gestionnaire de tâche et de contact.
-
-2. **Mail(Windows)**
-
-Mail est un client de messagerie développé par Microsoft et inclus dans Windows Vista et les versions ultérieures de Windows. La fonction principale de Mail est d'envoyer et de recevoir des e-mails.
-
-3. **Thunderbird**
-
-Mozilla Thunderbird est un client de messagerie, libre, distribué gratuitement par la fondation Mozilla et issu du projet Mozilla. Consacré à l'origine au courrier électronique, aux groupes de discussion, il s'est au fil du temps équipé de fonctionnalités supplémentaires tels qu'agenda, de gestionnaire de tâches et de messagerie instantanée.
-
-4. **Mailbird**
-
-Mailbird est un client de messagerie de bureau pour Windows. Il gère l’envoi et la réception de courriels, les événements, les contacts, partage de fichiers et intégration de vidéoconférences.  
-
-5. **GNOME Evolution**  
-
-Evolution est un logiciel de groupe de travail libre. C'est un client de messagerie et un gestionnaire d'informations personnelles (carnet d'adresses, agenda).
-
-### Comparaison de logiciels serveur mail
-
-De nos jours, les clients mails offrent un peu tous les mêmes fonctionnalités. Tel que l'envoie et la réception de mail, un calendrier, un gestionnaire de tâches, un gestionnaire d'évènements...
-
-### Présentation du choix et justification de la solution sélectionnée  
-
-Après quelques réflexions, nous avons choisi d'utiliser Outlook car il est très répandu et donc connu de la plupart des gens. Cela facilitera la prise en main des employés de chez Woodytoys. Il est également très complet en terme de fonctionnalité.  
-Outlook organise les courriers électroniques, calendriers, contacts, tâches et listes de tâches. Tout cela, à partir d’un emplacement unique. Cette organisation commence par un compte de courrier. À partir de là, on peut commencer à utiliser des courriers électroniques, à les convertir en tâches ou en rendez-vous et enregistrer des informations sur les personnes avec lesquelles on interagit dans nos contacts, de sorte que l'on n'ait jamais à se souvenir d’une adresse de courrier ou d’un numéro de téléphone.
+Il est même possible de passer d'un serveur mail vers un autre via Dovecot, si l'entreprise possède déjà un serveur mail, il sera donc possible de migrer vers le nouveau serveur mail.
 
 # 5. Synthèse de la solution finale et de son architecture.  
 
@@ -216,9 +223,7 @@ Outlook organise les courriers électroniques, calendriers, contacts, tâches et
 * Téléchargement et consultation des messages  
 * En harmonie avec Postfix
 
-**Client mail : Outlook**  
-
-* Logiciel très répandu et connu de tous
+***
 
 # Bibliographie  
 [1] Cahier des charge du projet, https://ephec-my.sharepoint.com/:b:/g/personal/he202145_students_ephec_be/EYU9JipqaPBOsgJr_ZaB4IYBSS0njyw78wlJNArZRe5KaA?e=gljHwh, consulté le 30/05/2023  
@@ -231,12 +236,9 @@ Comment gérer le stockage des boites mail d'un service mail déployé avec des 
 [7] Article Wikipedia qmail, https://fr.wikipedia.org/wiki/Qmail, consulté le 06/03/2023    
 [8] Article Wikipedia Postfix, https://fr.wikipedia.org/wiki/Postfix, consulté le 06/03/2023  
 [9] Article Wikipedia Exim, https://fr.wikipedia.org/wiki/Exim, consulté le 06/03/2023  
-[10] Qu'est ce que Dovecot ? https://stackshare.io/dovecot, consulté le 06/03/2023  
-[11] Qu'est ce que Cyrus ? https://doc.ubuntu-fr.org/cyrus, consulté le 06/03/2023  
-[12] Qu'est ce que Courrier Mail server ? https://stackshare.io/courier-mail-server, consulté le 06/03/2023  
-
-[!10] Article wikipedia fonctionnement serveurs mail + solutions architecture et logiciel, https://fr.wikipedia.org/wiki/Serveur_de_messagerie_%C3%A9lectronique, consulté le 06/03/2023   
-[!11] Article wikipedia client mail, https://fr.wikipedia.org/wiki/Client_de_messagerie, consulté le 06/03/2023  
-[!12] Fontionnalités Outlook, https://support.microsoft.com/fr-fr/office/t%C3%A2ches-de-base-dans-outlook-192eb102-2ee2-4049-b7f5-aa0eb4231fbb#:~:text=Outlook%20organise%20vos%20courriers%20%C3%A9lectroniques,avec%20votre%20compte%20de%20courrier, consulté le 06/03/2023    
-
+[10] Qu'est ce que Dovecot? https://stackshare.io/dovecot, consulté le 06/03/2023  
+[11] Qu'est ce que Cyrus? https://doc.ubuntu-fr.org/cyrus, consulté le 06/03/2023  
+[12] Qu'est ce que Courrier Mail server? https://stackshare.io/courier-mail-server, consulté le 06/03/2023  
+[13] Avantages/inconvénients Postfix et qmail, https://www.slant.co/versus/4996/4997/~postfix_vs_qmail, consulté le 30/05/2023  
+[14] Avantages/inconvénients Cyrus et Dovecot, https://forum.hardware.fr/hfr/OSAlternatifs/reseaux-securite/dovecot-cyrus-courier-sujet_70962_1.htm, consulté le 30/05/2023  
 
