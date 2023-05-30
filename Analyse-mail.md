@@ -219,8 +219,8 @@ Il est même possible de passer d'un serveur mail vers un autre via Dovecot, si 
 
 **Serveur SMTP : Postfix**  
 
-* Permettra le transfère de mail
-* Filtrage des messages grace à un logiciel(SpamAssassin)  
+* Gestion des mails
+* Filtrage des messages grace à un logiciel (SpamAssassin)  
 
 **Serveur POP/IMAP : Dovecot**  
 
