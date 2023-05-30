@@ -26,7 +26,7 @@ Pour finir, il sera nécessaire d'utiliser un logiciel de filtrage pour vérifie
 
 ## Alternatives possibles  
 
-### Gestion des identités utilisateurs [14][15]  
+### Gestion des identités utilisateurs [2][15]  
 
 La gestion des utilisateurs est sollicité à deux endroits : 
 
@@ -41,11 +41,11 @@ Il existe d'autres options si elle n'en dispose pas :
 
 * Utilisateurs virtuels. Il s'agit d'utilisateurs qui ne correspondent pas à des comptes Unix (pas de shell ni de home directory) et n'existent que dans le cadre du système de courrier électronique.  Ils peuvent être définis soit dans des fichiers de configuration, soit via une base de données.  
 
-* Fournisseurs d'identité tiers. Tels que Google, Facebook ou GitHub pour gérer les identités des utilisateurs. Ces fournisseurs fournissent des services d'authentification et d'autorisation qui peuvent être intégrés à un service de messagerie via des protocoles tels que OAuth ou SAML. [15]  
+* Fournisseurs d'identité tiers. Tels que Google, Facebook ou GitHub pour gérer les identités des utilisateurs. Ces fournisseurs fournissent des services d'authentification et d'autorisation qui peuvent être intégrés à un service de messagerie via des protocoles tels que OAuth ou SAML. [4]  
 
 En plus du type d'utilisateur, il faut évidemment utiliser un système d'authentification sécurisé, et éviter les solutions trop légères.
 
-### Stockage des boites mails [13][14]  
+### Stockage des boites mails [2][3]  
 Pour gérer le stockage des boîtes mail d'un service de messagerie déployé avec des conteneurs Docker, il faut spécifier **`où`** et **`comment`** les emails seront stockés. Afin que les différents agents (surtout le MDA) puissent accéder aux boîtes mail pour y déposer des messages ou les consulter.
 
 **`Où?`**
@@ -75,7 +75,12 @@ Deux formats sont souvent mentionnés pour les emails :
 ### Stockage des boites mails
 
 Nous sommes partis sur un stockage dans des volumes docker et un format Maildir.  
-Ces deux solutions couvrent les besoins de l'entreprise en étant assez simple d'implémentation et d'utilisation.  
+
+Des volumes docker car cette solution à beaucoup d'avantages :
+* **Persistance des données** :  Si le conteneur est détruit ou recréé, les données restent intactes.  
+* **Facilité de sauvegarde et de restauration** : Facile de mettre en place des mécanismes de sauvegarde réguliers et sans avoir besoin d'accéder directement au conteneur. Cela facilite également la restauration des données.  
+
+Maildir plutôt que mbox car : Contrairement à mbox, Maildir ne sauvegarde pas tous les courriels dans le même fichier et ne nécessite donc pas que ce fichier soit bloqué en écriture. Maildir est donc bien plus pratique et performant.
 
 ## Traduction du choix d'architecture en schéma réseau  
 
@@ -196,20 +201,20 @@ Outlook organise les courriers électroniques, calendriers, contacts, tâches et
 
 # Bibliographie  
 [1] Cahier des charge du projet, https://ephec-my.sharepoint.com/:b:/g/personal/he202145_students_ephec_be/EYU9JipqaPBOsgJr_ZaB4IYBSS0njyw78wlJNArZRe5KaA?e=gljHwh, consulté le 30/05/2023  
+[2] Point 6 de la synthèse du cours d'Admin système II de l'Ephec par Mme. V.Van Den Schriek, https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=77107, consulté le 30/05/2023  
+[3] Prompt chatGPT : '
+Comment gérer le stockage des boites mail d'un service mail déployé avec des container docker?', consulté le 30/05/2023  
+[4] Prompt chatGPT : 'Gestion des identités utilisateurs d'un service mail', consulté le 30/05/2023
 [2] Article Wikipedia SMTP, https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol, consulté le 30/05/2023  
 [3] Article POP/IMAP : https://support.microsoft.com/fr-fr/office/que-sont-les-protocoles-pop-et-imap-ca2c5799-49f9-4079-aefe-ddca85d5b1c9, consulté le 06/03/2023  
-[4] Quel MTA est le meilleur ? https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/, consulté le 06/03/2023  
-[5] Article Wikipedia Postfix, https://fr.wikipedia.org/wiki/Postfix, consulté le 06/03/2023  
-[6] Article Wikipedia Exim, https://fr.wikipedia.org/wiki/Exim, consulté le 06/03/2023  
-[7] Qu'est ce que Dovecot ? https://stackshare.io/dovecot, consulté le 06/03/2023  
-[8] Qu'est ce que Courrier Mail server ? https://stackshare.io/courier-mail-server, consulté le 06/03/2023  
-[9] Qu'est ce que Cyrus ? https://doc.ubuntu-fr.org/cyrus, consulté le 06/03/2023  
-[10] Article wikipedia fonctionnement serveurs mail + solutions architecture et logiciel, https://fr.wikipedia.org/wiki/Serveur_de_messagerie_%C3%A9lectronique, consulté le 06/03/2023   
-[11] Article wikipedia client mail, https://fr.wikipedia.org/wiki/Client_de_messagerie, consulté le 06/03/2023  
-[12] Fontionnalités Outlook, https://support.microsoft.com/fr-fr/office/t%C3%A2ches-de-base-dans-outlook-192eb102-2ee2-4049-b7f5-aa0eb4231fbb#:~:text=Outlook%20organise%20vos%20courriers%20%C3%A9lectroniques,avec%20votre%20compte%20de%20courrier, consulté le 06/03/2023  
-[13] Prompt chatGPT : '
-Comment gérer le stockage des boites mail d'un service mail déployé avec des container docker?', consulté le 30/05/2023  
-[14] Point 6 de la synthèse du cours d'Admin système II de l'Ephec par Mme. V.Van Den Schriek, https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=77107, consulté le 30/05/2023  
-[15] Prompt chatGPT : 'Gestion des identités utilisateurs d'un service mail', consulté le 30/05/2023  
+[!4] Quel MTA est le meilleur ? https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/, consulté le 06/03/2023  
+[!5] Article Wikipedia Postfix, https://fr.wikipedia.org/wiki/Postfix, consulté le 06/03/2023  
+[!6] Article Wikipedia Exim, https://fr.wikipedia.org/wiki/Exim, consulté le 06/03/2023  
+[!7] Qu'est ce que Dovecot ? https://stackshare.io/dovecot, consulté le 06/03/2023  
+[!8] Qu'est ce que Courrier Mail server ? https://stackshare.io/courier-mail-server, consulté le 06/03/2023  
+[!9] Qu'est ce que Cyrus ? https://doc.ubuntu-fr.org/cyrus, consulté le 06/03/2023  
+[!10] Article wikipedia fonctionnement serveurs mail + solutions architecture et logiciel, https://fr.wikipedia.org/wiki/Serveur_de_messagerie_%C3%A9lectronique, consulté le 06/03/2023   
+[!11] Article wikipedia client mail, https://fr.wikipedia.org/wiki/Client_de_messagerie, consulté le 06/03/2023  
+[!12] Fontionnalités Outlook, https://support.microsoft.com/fr-fr/office/t%C3%A2ches-de-base-dans-outlook-192eb102-2ee2-4049-b7f5-aa0eb4231fbb#:~:text=Outlook%20organise%20vos%20courriers%20%C3%A9lectroniques,avec%20votre%20compte%20de%20courrier, consulté le 06/03/2023    
 
 
