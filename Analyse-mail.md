@@ -2,7 +2,7 @@ Julien Claerhout - 2TL2-3
 
 ***
 
-# 1. Fonctionnalités et demandes liée au service 
+# 1. Identification des fonctionnalités depuis le CdC [1]  
 
 L'entreprise désire avoir un serveur mail et disposer de trois types d'adresse mail. Chaque email aura un but précis et sera si besoin redirigé vers le bon service.  
 Ces adresses mail sont :
@@ -13,7 +13,7 @@ Ces adresses mail sont :
 
 Les employés vont pouvoir consulter et envoyer des mails depuis les postes de l'entreprise, en déplacement et à domicile.
 
-# 2. Besoins techniques  
+# 2. Identification des besoins techniques 
 
 Mise en place d'un service mail :  
 
@@ -22,26 +22,25 @@ Mise en place d'un service mail :
   
 Pour finir, il sera nécessaire d'utiliser un logiciel de filtrage pour vérifier la conformité des mails.(SpamAssassin)
 
-
 # 3. Choix architecturaux 
 
 ### Alternatives possibles  
 
 **Solutions SMTP possible:** Sendmail, Postfix ou Exim(MTA).   
 
-1. **Sendmail**  [3]  
+1. **Sendmail**  [4]  
 
 Ce MTA est installé par défaut sur la plupart des systèmes Unix mais c'est une solution vieillissante.  
 En effet, Sendmail pourrait disparaître dans les prochaines années. Sa part de marché a considérablement chuté depuis 1996, 80% des serveurs de messageries publics l'utilisent à cette époque pour plus que quelque 4% de nos jours.   
 
 Malheureusement, Sendmail ne peut rivaliser avec Postfix ou Exim dans aucun domaine. Aucune raison évidente ne justifie l'installation de ce MTA.
 
-2. **Postfix**  [3]  
+2. **Postfix**  [4]  
 
 Postfix a été créé comme alternative à Sendmail. Il vise à être plus performant en terme de rapidité, de sécurité et facilité d’administration.
 Il propose une multitude d'options, de fonctions et de paramètres, avec un design centré sur la sécurité. Il dispose d'un gestionnaire de files d'attente centrales (contrairement à Exim) et est capable de gérer les files d'attente à un niveau plus élevé et à une vitesse plus impressionnante.
 
-3. **Exim**  [3]  
+3. **Exim**  [4]  
 
 Exim dispose de fonctionnalités d'intégration exceptionnelle et peut fournir aux administrateurs systèmes ce dont ils ont besoin. Il est capable de prendre en charge la plupart des fonctionnalités MTA et va également avec cPanel, qui est l'un des panneaux de contrôle les plus connus et les plus utilisés disponibles pour les propriétaires de domaine.
 Développé pour fonctionner uniquement sur un système d'exploitation Unix.  
@@ -141,12 +140,13 @@ Outlook organise les courriers électroniques, calendriers, contacts, tâches et
 
 * Logiciel très répandu et connu de tous
 
-# Bibliographie
-Documentation SMTP : https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol  
-Documentation POP/IMAP : https://support.microsoft.com/fr-fr/office/que-sont-les-protocoles-pop-et-imap-ca2c5799-49f9-4079-aefe-ddca85d5b1c9  
-[3] Quel MTA est le meilleur ? https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/  
-Documentation Postfix : https://fr.wikipedia.org/wiki/Postfix  
-Documentation Exim : https://fr.wikipedia.org/wiki/Exim  
+# Bibliographie  
+[1] Cahier des charge du projet, https://ephec-my.sharepoint.com/:b:/g/personal/he202145_students_ephec_be/EYU9JipqaPBOsgJr_ZaB4IYBSS0njyw78wlJNArZRe5KaA?e=gljHwh, consulté le 30/05/2023  
+[2] Article Wikipedia SMTP, https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol, consulté le 30/05/2023  
+[3] Article POP/IMAP : https://support.microsoft.com/fr-fr/office/que-sont-les-protocoles-pop-et-imap-ca2c5799-49f9-4079-aefe-ddca85d5b1c9  
+[4] Quel MTA est le meilleur ? https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/  
+[5] Article Wikipedia Postfix : https://fr.wikipedia.org/wiki/Postfix  
+[6] Article Wikipedia Exim : https://fr.wikipedia.org/wiki/Exim  
 Qu'est ce que Dovecot ? https://stackshare.io/dovecot  
 Qu'est ce que Courrier Mail server ? https://stackshare.io/courier-mail-server  
 Qu'est ce que Cyrus ? https://doc.ubuntu-fr.org/cyrus  
