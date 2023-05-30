@@ -26,7 +26,7 @@ Pour finir, il sera nécessaire d'utiliser un logiciel de filtrage pour vérifie
 
 ## Alternatives possibles  
 
-### Gestion des identités utilisateurs [2][15]  
+### Gestion des identités utilisateurs [2][4]  
 
 La gestion des utilisateurs est sollicité à deux endroits : 
 
@@ -123,17 +123,24 @@ Ce MTA est installé par défaut sur la plupart des systèmes Unix mais c'est un
 
 * **Postfix**  
 Postfix a été créé comme alternative à Sendmail. Il vise à être plus performant en terme de rapidité, de sécurité et facilité d’administration.
-Il propose une multitude d'options, de fonctions et de paramètres, avec un design centré sur la sécurité.  
+Il propose une multitude d'options, de fonctions et de paramètres, avec un design centré sur la sécurité. [8]  
 
 * **Exim**    
-Exim dispose de bonne fonctionnalités d'intégration. Il est capable de prendre en charge la plupart des fonctionnalités MTA. Par contre, il ne met pas les mails en fils d'attentes. Le temps de traitement d'un mail peut être très long.
+Exim dispose de bonne fonctionnalités d'intégration. Il est capable de prendre en charge la plupart des fonctionnalités MTA. Par contre, il ne met pas les mails en fils d'attentes. Le temps de traitement d'un mail peut être très long. [9]
 
 * **qmail** [7]  
 qmail est similaire à Exim ou Postfix, mais possède des commandes simples ce qui le rend efficace. Il a été conçu pour être très sécurisé.
 
 ### Candidats pour le logiciel de serveur POP/IMAP :  
 
+* **Dovecot**  
+Serveur de messagerie IMAP et POP3 open source pour les systèmes UNIX, orienté sécurité. Très bon choix pour les petites et les grandes installations. Il est rapide, simple à installer, ne nécessite aucune administration spéciale et utilise très peu de mémoire. [10]
 
+* **Cyrus**
+Cyrus est un serveur de courriel (MDA) créé dans le but d'optimiser la fiabilité et l'évolutivité, principalement utilisé pour la gestion de très grandes quantités de comptes de courriel. [11]
+
+* **Courrier mail server**  
+Serveur d’agent de transfert de courrier qui fournit des services tels que : ESMTP, IMAP, POP3, SMAP, webmail et liste de diffusion avec des composants individuels. Il est surtout connu pour son composant serveur IMAP. [12]
 
 ## Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés  
 
@@ -143,27 +150,6 @@ qmail est similaire à Exim ou Postfix, mais possède des commandes simples ce q
 
  
 
-### Alternatives possibles  
-
-**Solutions SMTP possible:** Sendmail, Postfix ou Exim(MTA).   
-
-
-
-**Solution POP/IMAP possible:** Dovecot, Cyrus ou Courrier Mail Server.  
-
-1. **Dovecot**  
-
-Serveur de messagerie IMAP et POP3 open source pour les systèmes UNIX, orienté sécurité. Très bon choix pour les petites et les grandes installations. Il est rapide, simple à installer, ne nécessite aucune administration spéciale et utilise très peu de mémoire.
-
-2. **Cyrus**
-
-Cyrus est un serveur de courriel (MDA) créé dans le but d'optimiser la fiabilité et l'évolutivité, principalement utilisé pour la gestion de très grandes quantités de comptes de courriel.
-
-3. **Courrier mail server**  
-
-Serveur d’agent de transfert de courrier qui fournit des services tels que : ESMTP, IMAP, POP3, SMAP, webmail et liste de diffusion avec des composants individuels. Il est surtout connu pour son composant serveur IMAP.
-
-**INSERER AVANTAGES ET INCONVENIENTS**
 
 ### Justification du choix  
 
@@ -242,16 +228,13 @@ Comment gérer le stockage des boites mail d'un service mail déployé avec des 
 [4] Prompt chatGPT : 'Gestion des identités utilisateurs d'un service mail', consulté le 30/05/2023  
 [5] Article Wikipedia Maildir, https://fr.wikipedia.org/wiki/Maildir#:~:text=6.2%20Liens%20externes-,Principe,logiciel%20de%20client%20de%20messagerie., consulté le 30/05/23  
 [6] Quel MTA est le meilleur?, https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/, consulté le 06/03/2023  
-[7] Article Wikipedia qmail, https://fr.wikipedia.org/wiki/Qmail, consulté le 06/03/2023  
+[7] Article Wikipedia qmail, https://fr.wikipedia.org/wiki/Qmail, consulté le 06/03/2023    
+[8] Article Wikipedia Postfix, https://fr.wikipedia.org/wiki/Postfix, consulté le 06/03/2023  
+[9] Article Wikipedia Exim, https://fr.wikipedia.org/wiki/Exim, consulté le 06/03/2023  
+[10] Qu'est ce que Dovecot ? https://stackshare.io/dovecot, consulté le 06/03/2023  
+[11] Qu'est ce que Cyrus ? https://doc.ubuntu-fr.org/cyrus, consulté le 06/03/2023  
+[12] Qu'est ce que Courrier Mail server ? https://stackshare.io/courier-mail-server, consulté le 06/03/2023  
 
-
-[2] Article Wikipedia SMTP, https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol, consulté le 30/05/2023  
-[3] Article POP/IMAP : https://support.microsoft.com/fr-fr/office/que-sont-les-protocoles-pop-et-imap-ca2c5799-49f9-4079-aefe-ddca85d5b1c9, consulté le 06/03/2023    
-[!5] Article Wikipedia Postfix, https://fr.wikipedia.org/wiki/Postfix, consulté le 06/03/2023  
-[!6] Article Wikipedia Exim, https://fr.wikipedia.org/wiki/Exim, consulté le 06/03/2023  
-[!7] Qu'est ce que Dovecot ? https://stackshare.io/dovecot, consulté le 06/03/2023  
-[!8] Qu'est ce que Courrier Mail server ? https://stackshare.io/courier-mail-server, consulté le 06/03/2023  
-[!9] Qu'est ce que Cyrus ? https://doc.ubuntu-fr.org/cyrus, consulté le 06/03/2023  
 [!10] Article wikipedia fonctionnement serveurs mail + solutions architecture et logiciel, https://fr.wikipedia.org/wiki/Serveur_de_messagerie_%C3%A9lectronique, consulté le 06/03/2023   
 [!11] Article wikipedia client mail, https://fr.wikipedia.org/wiki/Client_de_messagerie, consulté le 06/03/2023  
 [!12] Fontionnalités Outlook, https://support.microsoft.com/fr-fr/office/t%C3%A2ches-de-base-dans-outlook-192eb102-2ee2-4049-b7f5-aa0eb4231fbb#:~:text=Outlook%20organise%20vos%20courriers%20%C3%A9lectroniques,avec%20votre%20compte%20de%20courrier, consulté le 06/03/2023    
