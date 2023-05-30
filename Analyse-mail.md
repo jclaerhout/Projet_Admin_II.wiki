@@ -60,7 +60,7 @@ On a plusieurs options :
 
 **`Comment?`**
 
-Deux formats sont souvent mentionnés pour les emails : 
+Deux formats sont souvent mentionnés pour les emails : [5]  
 
 * Le format mbox : il s'agit du format de boîte électronique traditionnel Unix, basé sur un fichier unique concaténant les emails les uns après les autres.  Il est peu pratique pour l'accès aux emails, dès lors que la boite mail devient volumineuse. 
 
@@ -80,7 +80,7 @@ Des volumes docker car cette solution à beaucoup d'avantages :
 * **Persistance des données** :  Si le conteneur est détruit ou recréé, les données restent intactes.  
 * **Facilité de sauvegarde et de restauration** : Facile de mettre en place des mécanismes de sauvegarde réguliers et sans avoir besoin d'accéder directement au conteneur. Cela facilite également la restauration des données.  
 
-Maildir plutôt que mbox car : Contrairement à mbox, Maildir ne sauvegarde pas tous les courriels dans le même fichier et ne nécessite donc pas que ce fichier soit bloqué en écriture. Maildir est donc bien plus pratique et performant.
+Maildir plutôt que mbox car : Contrairement à mbox, Maildir ne sauvegarde pas tous les courriels dans le même fichier et ne nécessite donc pas que ce fichier soit bloqué en écriture. Maildir est donc bien plus pratique et performant. [5]  
 
 ## Traduction du choix d'architecture en schéma réseau  
 
@@ -204,7 +204,8 @@ Outlook organise les courriers électroniques, calendriers, contacts, tâches et
 [2] Point 6 de la synthèse du cours d'Admin système II de l'Ephec par Mme. V.Van Den Schriek, https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=77107, consulté le 30/05/2023  
 [3] Prompt chatGPT : '
 Comment gérer le stockage des boites mail d'un service mail déployé avec des container docker?', consulté le 30/05/2023  
-[4] Prompt chatGPT : 'Gestion des identités utilisateurs d'un service mail', consulté le 30/05/2023
+[4] Prompt chatGPT : 'Gestion des identités utilisateurs d'un service mail', consulté le 30/05/2023  
+[5] Article Wikipedia Maildir, https://fr.wikipedia.org/wiki/Maildir#:~:text=6.2%20Liens%20externes-,Principe,logiciel%20de%20client%20de%20messagerie., consulté le 30/05/23  
 [2] Article Wikipedia SMTP, https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol, consulté le 30/05/2023  
 [3] Article POP/IMAP : https://support.microsoft.com/fr-fr/office/que-sont-les-protocoles-pop-et-imap-ca2c5799-49f9-4079-aefe-ddca85d5b1c9, consulté le 06/03/2023  
 [!4] Quel MTA est le meilleur ? https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/, consulté le 06/03/2023  
