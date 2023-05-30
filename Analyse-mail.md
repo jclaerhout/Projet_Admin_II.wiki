@@ -22,7 +22,60 @@ Mise en place d'un service mail :
   
 Pour finir, il sera nécessaire d'utiliser un logiciel de filtrage pour vérifier la conformité des mails.(SpamAssassin)
 
-# 3. Choix architecturaux 
+# 3. Choix architecturaux  
+
+## Alternatives possibles  
+
+### Gestion des identités utilisateurs [14]  
+
+La gestion des utilisateurs est sollicité à deux endroits : 
+
+* Dans l'étape de soumission de l'envoi d'un mail : l'utilisateur doit être authentifié et autorisé. Il faut donc un système qui permettent l'enregistrement des utilisateurs et de leur mode d'authentification.  
+
+* Lors de la récupération des emails. Il est logique que l'utilisateur distant s'authentifie afin que les boîtes email ne soient consultés que par les personnes autorisées.  
+
+Il faut donc définir quel type d'utilisateurs et d'authentification seront utilisés dans le service mail. Pour le mieux, on utilise le système de gestion des utilisateurs global de l'entreprise si elle en dispose (LDAP, Active Directory, Radius, ...).  
+Il existe d'autres options si elle n'en dispose pas :  
+
+* Utilisateurs Unix de l'OS. C'est une option peu sécurisée et peu pratique qui est à réserver uniquement pour des tests.  
+
+* Utilisateurs virtuels. Il s'agit d'utilisateurs qui ne correspondent pas à des comptes Unix (pas de shell ni de home directory) et n'existent que dans le cadre du système de courrier électronique.  Ils peuvent être définis soit dans des fichiers de configuration, soit via une base de données.  
+
+* Fournisseurs d'identité tiers. Tels que Google, Facebook ou GitHub pour gérer les identités des utilisateurs. Ces fournisseurs fournissent des services d'authentification et d'autorisation qui peuvent être intégrés à un service de messagerie via des protocoles tels que OAuth ou SAML. [15]  
+
+En plus du type d'utilisateur, il faut évidemment utiliser un système d'authentification sécurisé, et éviter les solutions trop légères (mots de passe en clair par ex.).
+
+### Stockage des boites mails [13][14]  
+Pour gérer le stockage des boîtes mail d'un service de messagerie déployé avec des conteneurs Docker, il faut spécifier **`où`** et **`comment`** les emails seront stockés. Afin que les différents agents (surtout le MDA) puissent accéder aux boîtes mail pour y déposer des messages ou les consulter.
+
+**`Où?`**
+
+On a plusieurs options :  
+
+1. **Montage de volume externe** : consiste à stocker les données des boîtes mail en dehors du conteneur. Cela permet de conserver les données même si le conteneur est détruit ou recréé.  
+
+2. **Service de stockage externe** : Tel que Amazon S3, Google Cloud Storage ou un système de fichiers réseau (NFS, Ceph, GlusterFS) pour stocker les données des boîtes mail. Garantit la persistance des données même si les conteneurs sont détruits ou déplacés.
+
+3. **Utilisation d'une base de données** : Dans ce cas, chaque conteneur peut se connecter à la base de données pour accéder aux données des boîtes mail. Cela peut être une solution plus évolutive et flexible. Garantit également la persistance des données même si les conteneurs sont détruits ou déplacés. 
+
+**`Comment?`**
+
+Deux formats sont souvent mentionnés pour les emails : 
+
+* Le format mbox : il s'agit du format de boîte électronique traditionnel Unix, basé sur un fichier unique concaténant les emails les uns après les autres.  Il est peu pratique pour l'accès aux emails, dès lors que la boite mail devient volumineuse, et nécessite d'être entièrement bloqué en écriture lors des accès.  
+
+* Le format Maildir : dans ce format, proposé à l'origine pour le serveur QMail, les emails sont stockés dans des répertoires, chaque message dans un fichier dédié.   Ce format est plus pratique et plus efficace que le format mbox, et lui est généralement préféré. 
+On pourrait imaginer stocker les emails dans une base de données.  Néanmoins, les emails avec leurs pièces jointes ne constituent pas des données structurées pour lesquels une base de données apporterait une forte valeur ajoutée, sauf cas d'usage spécifique.  Dans un cas d'utilisation classique, les formats de mailbox classiques conviennent.  
+
+## Choix posé
+
+## Traduction du choix d'architecture en schéma réseau  
+
+![Schéma mail](https://user-images.githubusercontent.com/115146900/223083399-333d5042-5dd1-4ed1-9883-32529e4c5154.png)  
+
+Le service mail doit être accessible depuis l'intérieur de l'entreprise, en déplacement et depuis le domicile des employés(depuis n'importe ou). Il faut donc placer le serveur mail dans la DMZ du réseau.
+
+# 4. Solutions logicielles mail  
 
 ### Alternatives possibles  
 
@@ -78,14 +131,6 @@ SpamAssassin n'est pas inclus dans la configuration de base mais il est facileme
 * **Pour conclure ce point:**
 
 Nous avons fait ces choix principalement parce que l'association de ces deux serveurs permet un service de mail complet répondant aux attentes et aux besoins du client WoodyToys. En effet, pour SMTP, la transmission des mails avec Postfix. Pour POP/IMAP le téléchargement et la consultation en local avec Dovecot.
-
-### Traduction du choix d'architecture en schéma réseau  
-
-![Schéma mail](https://user-images.githubusercontent.com/115146900/223083399-333d5042-5dd1-4ed1-9883-32529e4c5154.png)  
-
-Le service mail doit être accessible depuis l'intérieur de l'entreprise, en déplacement et depuis le domicile des employés(depuis n'importe ou). Il faut donc placer le serveur mail dans la DMZ du réseau.
-
-# 4. Solutions logicielles mail  
 
 ### Détermination des critères de choix en regard de la demande du client  
 
@@ -143,15 +188,19 @@ Outlook organise les courriers électroniques, calendriers, contacts, tâches et
 # Bibliographie  
 [1] Cahier des charge du projet, https://ephec-my.sharepoint.com/:b:/g/personal/he202145_students_ephec_be/EYU9JipqaPBOsgJr_ZaB4IYBSS0njyw78wlJNArZRe5KaA?e=gljHwh, consulté le 30/05/2023  
 [2] Article Wikipedia SMTP, https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol, consulté le 30/05/2023  
-[3] Article POP/IMAP : https://support.microsoft.com/fr-fr/office/que-sont-les-protocoles-pop-et-imap-ca2c5799-49f9-4079-aefe-ddca85d5b1c9  
-[4] Quel MTA est le meilleur ? https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/  
-[5] Article Wikipedia Postfix : https://fr.wikipedia.org/wiki/Postfix  
-[6] Article Wikipedia Exim : https://fr.wikipedia.org/wiki/Exim  
-Qu'est ce que Dovecot ? https://stackshare.io/dovecot  
-Qu'est ce que Courrier Mail server ? https://stackshare.io/courier-mail-server  
-Qu'est ce que Cyrus ? https://doc.ubuntu-fr.org/cyrus  
-Explication fonctionnement serveurs mail + solutions architecture et logiciel : https://fr.wikipedia.org/wiki/Serveur_de_messagerie_%C3%A9lectronique   
-Différent client mail : https://fr.wikipedia.org/wiki/Client_de_messagerie  
-Fontionnalités Outlook : https://support.microsoft.com/fr-fr/office/t%C3%A2ches-de-base-dans-outlook-192eb102-2ee2-4049-b7f5-aa0eb4231fbb#:~:text=Outlook%20organise%20vos%20courriers%20%C3%A9lectroniques,avec%20votre%20compte%20de%20courrier.
+[3] Article POP/IMAP : https://support.microsoft.com/fr-fr/office/que-sont-les-protocoles-pop-et-imap-ca2c5799-49f9-4079-aefe-ddca85d5b1c9, consulté le 06/03/2023  
+[4] Quel MTA est le meilleur ? https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/, consulté le 06/03/2023  
+[5] Article Wikipedia Postfix, https://fr.wikipedia.org/wiki/Postfix, consulté le 06/03/2023  
+[6] Article Wikipedia Exim, https://fr.wikipedia.org/wiki/Exim, consulté le 06/03/2023  
+[7] Qu'est ce que Dovecot ? https://stackshare.io/dovecot, consulté le 06/03/2023  
+[8] Qu'est ce que Courrier Mail server ? https://stackshare.io/courier-mail-server, consulté le 06/03/2023  
+[9] Qu'est ce que Cyrus ? https://doc.ubuntu-fr.org/cyrus, consulté le 06/03/2023  
+[10] Article wikipedia fonctionnement serveurs mail + solutions architecture et logiciel, https://fr.wikipedia.org/wiki/Serveur_de_messagerie_%C3%A9lectronique, consulté le 06/03/2023   
+[11] Article wikipedia client mail, https://fr.wikipedia.org/wiki/Client_de_messagerie, consulté le 06/03/2023  
+[12] Fontionnalités Outlook, https://support.microsoft.com/fr-fr/office/t%C3%A2ches-de-base-dans-outlook-192eb102-2ee2-4049-b7f5-aa0eb4231fbb#:~:text=Outlook%20organise%20vos%20courriers%20%C3%A9lectroniques,avec%20votre%20compte%20de%20courrier, consulté le 06/03/2023  
+[13] Prompt chatGPT : '
+Comment gérer le stockage des boites mail d'un service mail déployé avec des container docker?', consulté le 30/05/2023  
+[14] Point 6 de la synthèse du cours d'Admin système II de l'Ephec par Mme. V.Van Den Schriek, https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=77107, consulté le 30/05/2023  
+[15] Prompt chatGPT : 'Gestion des identités utilisateurs d'un service mail', consulté le 30/05/2023  
 
 
