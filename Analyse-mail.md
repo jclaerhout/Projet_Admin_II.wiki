@@ -26,7 +26,7 @@ Pour finir, il sera nécessaire d'utiliser un logiciel de filtrage pour vérifie
 
 ## Alternatives possibles  
 
-### Gestion des identités utilisateurs [14]  
+### Gestion des identités utilisateurs [14][15]  
 
 La gestion des utilisateurs est sollicité à deux endroits : 
 
@@ -43,7 +43,7 @@ Il existe d'autres options si elle n'en dispose pas :
 
 * Fournisseurs d'identité tiers. Tels que Google, Facebook ou GitHub pour gérer les identités des utilisateurs. Ces fournisseurs fournissent des services d'authentification et d'autorisation qui peuvent être intégrés à un service de messagerie via des protocoles tels que OAuth ou SAML. [15]  
 
-En plus du type d'utilisateur, il faut évidemment utiliser un système d'authentification sécurisé, et éviter les solutions trop légères (mots de passe en clair par ex.).
+En plus du type d'utilisateur, il faut évidemment utiliser un système d'authentification sécurisé, et éviter les solutions trop légères.
 
 ### Stockage des boites mails [13][14]  
 Pour gérer le stockage des boîtes mail d'un service de messagerie déployé avec des conteneurs Docker, il faut spécifier **`où`** et **`comment`** les emails seront stockés. Afin que les différents agents (surtout le MDA) puissent accéder aux boîtes mail pour y déposer des messages ou les consulter.
@@ -62,18 +62,27 @@ On a plusieurs options :
 
 Deux formats sont souvent mentionnés pour les emails : 
 
-* Le format mbox : il s'agit du format de boîte électronique traditionnel Unix, basé sur un fichier unique concaténant les emails les uns après les autres.  Il est peu pratique pour l'accès aux emails, dès lors que la boite mail devient volumineuse, et nécessite d'être entièrement bloqué en écriture lors des accès.  
+* Le format mbox : il s'agit du format de boîte électronique traditionnel Unix, basé sur un fichier unique concaténant les emails les uns après les autres.  Il est peu pratique pour l'accès aux emails, dès lors que la boite mail devient volumineuse. 
 
-* Le format Maildir : dans ce format, proposé à l'origine pour le serveur QMail, les emails sont stockés dans des répertoires, chaque message dans un fichier dédié.   Ce format est plus pratique et plus efficace que le format mbox, et lui est généralement préféré. 
-On pourrait imaginer stocker les emails dans une base de données.  Néanmoins, les emails avec leurs pièces jointes ne constituent pas des données structurées pour lesquels une base de données apporterait une forte valeur ajoutée, sauf cas d'usage spécifique.  Dans un cas d'utilisation classique, les formats de mailbox classiques conviennent.  
+* Le format Maildir : ici, les emails sont stockés dans des répertoires, chaque message dans un fichier dédié. Ce format est plus pratique et plus efficace que le format mbox. Dans un cas d'utilisation classique, les formats de mailbox classiques conviennent.  
 
 ## Choix posé
 
+### Gestion des identités utilisateurs
+
+
+
+### Stockage des boites mails
+
+Nous sommes partis sur un stockage dans des volumes docker et un format Maildir.  
+Ces deux solutions couvrent les besoins de l'entreprise en étant assez simple d'implémentation et d'utilisation.  
+
 ## Traduction du choix d'architecture en schéma réseau  
 
-![Schéma mail](https://user-images.githubusercontent.com/115146900/223083399-333d5042-5dd1-4ed1-9883-32529e4c5154.png)  
+![Schéma mail](https://github.com/jclaerhout/Projet_Admin_II/assets/115146900/ff907111-7a4a-4da4-b2fe-c62cb1980166)
 
-Le service mail doit être accessible depuis l'intérieur de l'entreprise, en déplacement et depuis le domicile des employés(depuis n'importe ou). Il faut donc placer le serveur mail dans la DMZ du réseau.
+Le service mail doit être accessible depuis l'intérieur de l'entreprise, en déplacement et depuis le domicile des employés(depuis n'importe ou). Il faut donc placer le serveur mail dans la DMZ du réseau.  
+L'on distingue bien ici le volume pour le stockage des boites mails. On peut aussi avoir un aperçu des technologies choisies mais on en parle plus en details ci-dessous.
 
 # 4. Solutions logicielles mail  
 
