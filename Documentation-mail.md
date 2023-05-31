@@ -3,11 +3,15 @@
 ```
 Projet_Admin_II/Woodytoys/dmz/mail/
                                  ├── 📜Dockerfile
-                                 └── 📜start.sh
+                                 └── 📂ssl
+                                      └─── init_ssl.sh
+                                 └── 📂opendkim
+                                      └─── dkim_key.txt
                                  └── 📂dovecot
                                       └─── dovecot.conf
                                  └── 📂postfix
                                       └─── main.cf
+                                      └─── master.cf
                                  └── 📂Client-mail
                                       └─── .muttrc
                                       └─── Dockerfile
