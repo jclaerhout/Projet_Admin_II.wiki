@@ -34,14 +34,14 @@ La gestion des utilisateurs est sollicité à deux endroits :
 
 * Lors de la récupération des emails. Il est logique que l'utilisateur distant s'authentifie afin que les boîtes email ne soient consultés que par les personnes autorisées.  
 
-Il faut donc définir quel type d'utilisateurs et d'authentification seront utilisés dans le service mail. Pour le mieux, on utilise le système de gestion des utilisateurs global de l'entreprise si elle en dispose (LDAP, Active Directory, Radius…).  
+Il faut donc définir quel type d'utilisateurs et d'authentification seront utilisés dans le service mail. Pour le mieux, on utilise le système de gestion des utilisateurs globaux de l'entreprise si elle en dispose (LDAP, Active Directory, Radius…).  
 Il existe d'autres options si elle n'en dispose pas :  
 
 * Utilisateurs Unix de l'OS. C'est une option peu sécurisée et peu pratique qui est à réserver uniquement pour des tests.  
 
 * Utilisateurs virtuels. Il s'agit d'utilisateurs qui ne correspondent pas à des comptes Unix (pas de shell ni de home directory) et n'existent que dans le cadre du système de courrier électronique.  Ils peuvent être définis soit dans des fichiers de configuration, soit via une base de données.  
 
-* Fournisseurs d'identité tiers. Tels que Google, Facebook ou GitHub pour gérer les identités des utilisateurs. Ces fournisseurs fournissent des services d'authentification et d'autorisation qui peuvent être intégrés à un service de messagerie via des protocoles tels que OAuth ou SAML. [4]  
+* Fournisseurs d'identité tierce. Tels que Google, Facebook ou GitHub pour gérer les identités des utilisateurs. Ces fournisseurs fournissent des services d'authentification et d'autorisation qui peuvent être intégrés à un service de messagerie via des protocoles tels que OAuth ou SAML. [4]  
 
 En plus du type d'utilisateur, il faut évidemment utiliser un système d'authentification sécurisé, et éviter les solutions trop légères. (Voir analyse de sécurité mail)
 
@@ -54,15 +54,15 @@ On a plusieurs options :
 
 1. **Montage de volume externe** : consiste à stocker les données des boîtes mail en dehors du conteneur. Cela permet de conserver les données même si le conteneur est détruit ou recréé.  
 
-2. **Service de stockage externe** : Tel que Amazon S3, Google Cloud Storage ou un système de fichiers réseau (NFS, Ceph, GlusterFS) pour stocker les données des boîtes mail. Garantit la persistance des données même si les conteneurs sont détruits ou déplacés.
+2. **Service de stockage externe** : Tel que Amazon S3, Google Cloud Storage ou un système de fichiers réseau (NFS, Ceph, GlusterFS) pour stocker les données des boîtes mail. Garantis la persistance des données même si les conteneurs sont détruits ou déplacés.
 
-3. **Utilisation d'une base de données** : Dans ce cas, chaque conteneur peut se connecter à la base de données pour accéder aux données des boîtes mail. Cela peut être une solution plus évolutive et flexible. Garantit également la persistance des données même si les conteneurs sont détruits ou déplacés. 
+3. **Utilisation d'une base de données** : Dans ce cas, chaque conteneur peut se connecter à la base de données pour accéder aux données des boîtes mail. Cela peut être une solution plus évolutive et flexible. Garantis également la persistance des données même si les conteneurs sont détruits ou déplacés. 
 
 **`Comment?`**
 
 Deux formats sont souvent mentionnés pour les emails : [5]  
 
-* Le format mbox : il s'agit du format de boîte électronique traditionnel Unix, basé sur un fichier unique concaténant les emails les uns après les autres.  Il est peu pratique pour l'accès aux emails, dès lors que la boite mail devient volumineuse. 
+* Le format mbox : il s'agit du format de boîte électronique traditionnelle Unix, basé sur un fichier unique concaténant les emails les uns après les autres.  Il est peu pratique pour l'accès aux emails, dès lors que la boite mail devient volumineuse. 
 
 * Le format Maildir : ici, les emails sont stockés dans des répertoires, chaque message dans un fichier dédié. Ce format est plus pratique et plus efficace que le format mbox. Dans un cas d'utilisation classique, les formats de mailbox classiques conviennent.  
 
@@ -70,15 +70,15 @@ Deux formats sont souvent mentionnés pour les emails : [5]
 
 ### Gestion des identités utilisateurs
 
-Comme l'entreprise ne dispose pas d'un système de gestion des utilisateurs global, nous utilisons pour l'instant des utilisateurs Unix de l'OS car nous sommes encore en phase de test. Le but est de passé à des utilisateurs virtuels car ils sont plus pratique et plus sécurisé que les utilisateurs Unix.
+Comme l'entreprise ne dispose pas d'un système de gestion des utilisateurs global, nous utilisons pour l'instant des utilisateurs Unix de l'OS car nous sommes encore en phase de test. Le but est de passer à des utilisateurs virtuels car ils sont plus pratiques et plus sécurisés que les utilisateurs Unix.
 
 ### Stockage des boites mails
 
 Nous sommes partis sur un stockage dans des volumes docker et un format Maildir.  
 
-Des volumes docker car cette solution à beaucoup d'avantages :
+Des volumes docker car cette solution a beaucoup d'avantages :
 * **Persistance des données** :  Si le conteneur est détruit ou recréé, les données restent intactes.  
-* **Facilité de sauvegarde et de restauration** : Facile de mettre en place des mécanismes de sauvegarde réguliers et sans avoir besoin d'accéder directement au conteneur. Cela facilite également la restauration des données.  
+* **Facilité de sauvegarde et de restauration** : Facile de mettre en place des mécanismes de sauvegarde régulière et sans avoir besoin d'accéder directement au conteneur. Cela facilite également la restauration des données.  
 
 Maildir plutôt que mbox car : Contrairement à mbox, Maildir ne sauvegarde pas tous les courriels dans le même fichier et ne nécessite donc pas que ce fichier soit bloqué en écriture. Maildir est donc bien plus pratique et performant. [5]  
 
@@ -87,7 +87,7 @@ Maildir plutôt que mbox car : Contrairement à mbox, Maildir ne sauvegarde pas 
 ![Schéma mail](https://github.com/jclaerhout/Projet_Admin_II/assets/115146900/ff907111-7a4a-4da4-b2fe-c62cb1980166)
 
 Le service mail doit être accessible depuis l'intérieur de l'entreprise, en déplacement et depuis le domicile des employés(depuis n'importe ou). Il faut donc placer le serveur mail dans la DMZ du réseau.  
-L'on distingue bien ici le volume pour le stockage des boites mails. On peut aussi avoir un aperçu des technologies choisies mais on en parle plus en details ci-dessous.
+L'on distingue bien ici le volume pour le stockage des boites mails. On peut aussi avoir un aperçu des techniques choisis mais on en parle plus en détails ci-dessous.
 
 # 4. Choix des solutions logicielles  
 
@@ -99,7 +99,7 @@ Pour respecter la structure du projet, les services de gestion des mails et ceux
 * L'hébergement se fait sur un système de type Linux. Le support sur d'autres OS sera donc un critère plus léger.
 * La sécurité, les services doivent supporter TLS.
 * La rapidité.
-* Les logiciels gratuit seront à privilégier.
+* Les logiciels gratuits seront à privilégier.
 * La popularité du logiciel est importante, car plus d'informations sur un logiciel populaire pourront être trouvées.
 * Une bonne documentation est toujours un plus.
 
@@ -114,7 +114,7 @@ Le support des deux protocoles ce qui permettra aux employés de choisir la mani
 ## Identification des solutions possibles [6]  
 
 ### Candidats pour le logiciel de serveur SMTP :  
-Sur base du cahier des charges, il existe plusieurs logiciels capable de répondre à nos besoins :  
+Sur base du cahier des charges, il existe plusieurs logiciels capables de répondre à nos besoins :  
 
 * **Sendmail**   
 Ce MTA est installé par défaut sur la plupart des systèmes Unix mais c'est une solution vieillissante. Il est très critiqué pour sa lenteur, sa complexité et sa maintenance compliquée.  
@@ -124,7 +124,7 @@ Postfix a été créé comme alternative à Sendmail. Il vise à être plus perf
 Il propose une multitude d'options, de fonctions et de paramètres, avec un design centré sur la sécurité.   
 
 * **Exim** [9]    
-Exim dispose de bonne fonctionnalités d'intégration. Il est capable de prendre en charge la plupart des fonctionnalités MTA. Par contre, il ne met pas les mails en fils d'attentes. Le temps de traitement d'un mail peut être très long.  
+Exim dispose de bonnes fonctionnalités d'intégration. Il est capable de prendre en charge la plupart des fonctionnalités MTA. Par contre, il ne met pas les mails en fils d'attentes. Le temps de traitement d'un mail peut être très long.  
 
 * **qmail** [7]  
 qmail est similaire à Exim ou Postfix, mais possède des commandes simples ce qui le rend efficace. Il a été conçu pour être très sécurisé.
@@ -138,7 +138,7 @@ Exim     | ✅ | ❌ | ✅ | ❌ | ❌
 qmail    | ✅ | ❌ | ✅ | ❌ | ❌
 
 ### Candidats pour le logiciel de serveur POP/IMAP :  
-Il existe bien plus de solutions que celles proposés ci-dessous mais ce sont les plus intéressantes pour l'entreprise.
+Il existe bien plus de solutions que celles proposées ci-dessous mais ce sont les plus intéressantes pour l'entreprise.
 
 * **Dovecot**  
 Serveur de messagerie IMAP et POP3 open source pour les systèmes UNIX, orienté sécurité. Très bon choix pour les petites et les grandes installations. Il est rapide, simple à installer, ne nécessite aucune administration spéciale et utilise très peu de mémoire. [10]
@@ -156,7 +156,7 @@ Cyrus        | ✅  | ❌ | ✅  | ✅  | ✅ | ✅
 
 ### Logiciel SMTP [13]
 
-Exim et Sendmail peuvent déjà être enlevés surtout à cause de leur lenteur. Il reste donc plus que qmail et Postfix.  
+Exim et Sendmail peuvent déjà être supprimés surtout à cause de leur lenteur. Il reste donc plus que qmail et Postfix.  
 
 ***
 
@@ -170,7 +170,7 @@ Exim et Sendmail peuvent déjà être enlevés surtout à cause de leur lenteur.
 
 **Désavantage Postfix**
 * Difficile à configurer  
-* Prend beaucoup de temps
+* Prends beaucoup de temps
 
 ***
 
@@ -195,9 +195,9 @@ Le configuration difficile de Postfix peut être réglé grace à sa documentati
 
 ***
 
-Avantages Cyrus IMAP :  
+Avantages Cyrus :  
 * Le design de la base de données permet une efficacité, évolutivité.  
-* Possibilité de connection à plusieurs boîtes mails différentes.  
+* Possibilité de connexion à plusieurs boîtes mail différentes.  
 * Supporte TLS.
 * Gestion des permissions d'accès aux boîtes mails.  
 
