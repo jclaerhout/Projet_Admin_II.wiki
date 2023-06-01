@@ -20,16 +20,18 @@ Projet_Admin_II/Woodytoys/dmz/mail/
                                       └─── Dockerfile
 ```
 ## Dockerfile   
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/ca63a743-c0e4-4c83-82f4-01766ed821e8)   
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/1480b2d4-3861-4e8f-87f6-fb6930240b76)      
 
 ## Démarrage du mail   
 * Utiliser la commande `docker-compose up -d`   
 
 # Configuration des services     
 * Configuration de Postfix :   
-La configuration de Postfix a lieux dans le fichier `main.cf`   
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/3a63b9ae-40bc-4255-ab78-4cb30459d50b)   
+La configuration de Postfix a lieux dans le fichier `main.cf` :      
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/85c41d80-b67f-4bd3-a717-778695c7b676)   
 Ce fichier permet de personnaliser le comportement de Postfix pour répondre aux besoins spécifiques d'installation et d'administration.
+Fichier `master.cf` :   
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/466487b2-8a38-438c-8be1-27b39b3314e7)
 
 * Configuration de Dovecot :   
 La configuration de Dovecot a lieux dans le fichier `dovecot.conf`      
