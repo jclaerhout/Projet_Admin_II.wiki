@@ -11,7 +11,7 @@ Un logiciel professionnel permettant de gérer un ensemble de processus au sein 
 
 Site web qui servira pour toutes les personnes qui tentent d'accéder au site de l'entreprise afin de voir les produits qu'ils proposent. Ce site sera fait en HTML/CSS
 
-* Site de vente en ligne B2B ([b2b.woodytoys.be](https://b2b.l2-3.ephec-ti.be/))   
+* Site de vente en ligne B2B (https://b2b.l2-3.ephec-ti.be/) 
 
 Site de vente en ligne qui doit être uniquement accessible aux revendeurs potentiels. Ce site est dynamique et sera fait en PHP/MySQL
 
@@ -32,11 +32,15 @@ Site de vente en ligne qui doit être uniquement accessible aux revendeurs poten
  
 * [APACHE Web Server] [[1]](https://httpd.apache.org/)[[2]](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
 
-Le plus populaire et open source serveur web dans le monde. Développé par Apache Software Foundation. Le serveur web Apache peut être installé sur presque tous les systèmes d'opération comme Linux, Unix, Windows, Mac OS X et plus. Près de 60% des serveurs web français tournent sous APACHE web serveur.
+• Apache HTTP Server est un projet open-source visant à développer et maintenir un serveur HTTP pour les systèmes d'exploitation modernes tels que UNIX et Windows. L'objectif principal de ce projet est de fournir un serveur sécurisé, performant et évolutif en accord avec les normes HTTP actuelles. Lancé en 1995, le serveur HTTP Apache, également connu sous le nom de "httpd", est devenu le serveur web le plus populaire sur Internet dès avril 1996. En février 2020, il a célébré son 25e anniversaire en tant que projet majeur. [1]
 
 * [NGINX] [[3]](https://www.nginx.com/)[[4]](https://www.opportunites-digitales.com/guide-complet-du-serveur-nginx/)
 
-Serveur web open source populaire qui inclut également un serveur proxy IMAP/POP3. Il est utilisé par 7.5% des domaines dans le monde. Connu pour ses grandes performances, stabilité et configuration simple, NGINX n'utilise presque pas de ressource.
+• Nginx - NGINX Open Source, ou tout simplement NGINX (prononcé [ˌɛndʒɪnˈɛks] et également orthographié Nginx ou nginx), est un logiciel libre de serveur Web (HTTP) ainsi qu'un proxy inverse. Il a été créé par Igor Sysoev en 2002 pour répondre aux besoins d'un site russe à très fort trafic appelé Rambler. Sa documentation est disponible dans plusieurs langues. Selon Netcraft, il est le serveur web le plus utilisé au monde depuis avril 2019, tandis que W3techs le classe comme le deuxième serveur le plus utilisé. [2]
+
+* [LIGHTTPD]   
+
+• Lighttpd - lighttpd (prononcé /lighty/) est un serveur web sécurisé, rapide, conforme aux normes et extrêmement flexible, spécialement conçu pour les environnements à haute performance. Contrairement à d'autres serveurs web populaires, lighttpd utilise efficacement la mémoire et les ressources du processeur, ce qui en fait un choix idéal pour tous les types de systèmes, petits ou grands. Grâce à son large éventail de fonctionnalités avancées telles que FastCGI, CGI, Auth, Output-Compression, URL-Rewriting, lighttpd est le serveur web parfait. Il est distribué sous la licence Open Source BSD révisée. [3]
 
 ***
 
