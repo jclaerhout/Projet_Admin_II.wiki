@@ -48,8 +48,8 @@ Il est essentiel de disposer d'un serveur web sécurisé qui assure la confident
 
 # Comparaison des différents choix
 
-Choix | Prix | Documentation | Performance  
------ | ------------- | ----------|-----------
+https | Virtual hosing | IPv6 | HTTP2 | HTTP3 | PHP 
+----- | -------------- | -----|-------|-------|----
 APACHE Web Server | Gratuit(opensource) | Très complète avec de nouvelle mise à jour régulièrement | Stable, 400 connexions possible en simultané, Fiable [[5]](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/)
 NGINX | Gratuit(opensource) | Complète avec des mises à jour suffisantes | 1000 connexions en simultané et très fiable en terme d'évolution du trafic  [[5]](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/)
 
