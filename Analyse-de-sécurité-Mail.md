@@ -15,7 +15,7 @@ Le serveur de messagerie est conteneurisé et hébergé sur Google Cloud Platfor
 ## Spoofing   
 Il est possible pour une personne malveillante d'usurper l'identité de l'entreprise en utilisant son nom de domaine pour envoyer des e-mails. Pour minimiser ce risque, des solutions comme SPF et DKIM peuvent être mises en place. SPF permet d'authentifier les adresses IP autorisées pour envoyer des e-mails avec le nom de domaine de l'entreprise, tandis que DKIM signe numériquement les e-mails pour garantir leur authenticité.   
 
-# Contre-mesures[3]   
+# Contre-mesures possible[3]   
 ## Connexion au serveur      
 * Ajout d'un pare-feu   
 Cela permet d'avoir une barrière de sécurité entre le serveur mail et Internet. Il examine et filtre le trafic entrant, permettant ainsi de bloquer les connexions provenant d'adresses IP suspectes ou non autorisées. Cela empêche les personnes non autorisées d'accéder directement au serveur mail.   
@@ -30,7 +30,14 @@ Cela permet l'ajout d'une whitelist et d'une blacklist ce qui permet d'empêcher
 Cela permet de séparer les données sensibles, telles que les emails envoyés, du reste de l'infrastructure. Cela renforce la sécurité en réduisant les points d'accès potentiels aux données sensibles. Par exemple, si le serveur de messagerie est compromis, les données stockées dans le volume peuvent être mieux protégées, car elles sont isolées du reste du système.   
 ## Spoofing   
 * Ajout de DKIM    
-Les e-mails sont authentifiés et vérifiés, ce qui permet de protéger contre le spoofing et de renforcer la confiance dans les communications par e-mail. Les destinataires peuvent s'assurer de l'origine légitime des e-mails en vérifiant la signature DKIM. Ce qui permet de limiter les risques de fraude, de phishing et d'autres attaques basées sur l'usurpation d'identité.      
+Les e-mails sont authentifiés et vérifiés, ce qui permet de protéger contre le spoofing et de renforcer la confiance dans les communications par e-mail. Les destinataires peuvent s'assurer de l'origine légitime des e-mails en vérifiant la signature DKIM. Ce qui permet de limiter les risques de fraude, de phishing et d'autres attaques basées sur l'usurpation d'identité. 
+
+# Contre-mesures mises en place    
+- Pour la sécurisation de notre serveur mail, nous avons décidé de le positionner en DMZ. Cela permet une meilleur communication avec l'extérieur tout en protégeant le réseau interne de menaces pouvant provenir de mail depuis l'extérieur.   
+
+- L'utilisation de TLS pour renforcer la sécurité des messages en chiffrant les connexions et en prévenant l'interception des emails. La configuration adéquate avec TLS assure la confidentialité des communications, protégeant ainsi les informations sensibles contre les attaques potentielles.   
+
+- Utiliser DKIM pour la signature de nos mails afin qu'aucune usurpation d'identité ne sois possible.        
 
 # Tableau récapitulatif   
 | Menaces                                            | Probabilité | Impact | Estimation du risque | Contre-mesures                                                                                                                                      |
@@ -40,13 +47,6 @@ Les e-mails sont authentifiés et vérifiés, ce qui permet de protéger contre 
 | Les Spams                                    | Moyenne     | Moyen         | Moyen          |  Ajout d'une white/black-list pour trier les arrivées   |                
 | Stockages des mails                          | Faible      | Élevé         | Élevé          |  Mise en place d'un volume servant à stocker les e-mails|   
 | Spoofing                                     | Moyenne     | Moyen         | Élevé          |  Utilisation de SPF/DKIM                                |
-
-# Mettre en place les contre-mesures  
-- Pour la sécurisation de notre serveur mail, nous avons décidé de le positionner en DMZ. Cela permet une meilleur communication avec l'extérieur tout en protégeant le réseau interne de menaces pouvant provenir de mail depuis l'extérieur.   
-
-- L'utilisation de TLS pour renforcer la sécurité des messages en chiffrant les connexions et en prévenant l'interception des emails. La configuration adéquate avec TLS assure la confidentialité des communications, protégeant ainsi les informations sensibles contre les attaques potentielles.   
-
-- Utiliser DKIM pour la signature de nos mails afin qu'aucune usurpation d'identité ne sois possible.
 
 # Bibliographie   
 [1] Wikipedia TCP (https://fr.wikipedia.org/wiki/Transport_Layer_Security), Date de consultation : 12/05/2023   
