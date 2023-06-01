@@ -32,6 +32,7 @@ La configuration de Postfix a lieux dans le fichier `main.cf` :
 Ce fichier permet de personnaliser le comportement de Postfix pour répondre aux besoins spécifiques d'installation et d'administration.   
 - Le bout de code ou sont défini tout les paramètres de configuration avec smtp et smtpd servent à définir le chemin des certificats ssl `smtpd_tls_cert_file=/etc/ssl/certs/server.crt` et `smtpd_tls_key_file=/etc/ssl/private/server.key`, on définit aussi l'utilisation de tls/ssl "obligatoire". Cette commande est à modifier/adapter pour correspondre a votre configuration.   
 - Les lignes dans le Dockerfile concernant DKIM installent et configurent OpenDKIM dans le conteneur Docker, créent un répertoire pour les fichiers de configuration, et fournissent les clés DKIM nécessaires pour la signature et la vérification des emails sortants du domaine "l2-3.ephec-ti.be".      
+
 Fichier `master.cf` :   
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/466487b2-8a38-438c-8be1-27b39b3314e7)   
 Ces lignes de configuration définissent les paramètres pour SMTP dans Postfix. Ce fichier ne contient que comme fonctionnalités la configuration TLS, devrait contenir bien plus comme le filtrage des courriels avec SpamAssassin, les restrictions des destinataires et l'intégration avec Dovecot pour l'authentification des utilisateurs.   
