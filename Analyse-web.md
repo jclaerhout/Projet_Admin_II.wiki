@@ -26,9 +26,11 @@ Il faudra mettre en place les éléments techniques suivants :
 # Choix de logiciel   
 ## Identification des critères de sélection    
 Il est essentiel de disposer d'un serveur web sécurisé qui assure la confidentialité maximale des données de l'entreprise et de ses clients. Cela implique un serveur régulièrement maintenu et utilisant le protocole HTTPS.   
-- La préférence est donnée à un serveur open source, car WoodyToys attache de l'importance aux principes du développement durable.   
-- Étant donné que l'infrastructure doit être déployée sur des conteneurs, il est impératif que le logiciel soit compatible avec un système Linux.   
-- Le serveur web doit être compatible avec PHP et MySQL, car nos sites dynamiques utilisent ces deux technologies.   
+- La préférence est donnée à un serveur open source, car Woodytoys attache de l'importance au développement durable.      
+- Le logiciel doit être compatible avec un système Linux.      
+- Le serveur web doit être compatible avec PHP et MySQL pour la configuration des sites dynamiques.      
+
+## Identification des différentes possibilités :    
 
 * [APACHE Web Server] [[1]](https://httpd.apache.org/)[[2]](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
 
@@ -47,7 +49,7 @@ Il est essentiel de disposer d'un serveur web sécurisé qui assure la confident
 # Comparaison des différents choix
 
 Choix | Prix | Documentation | Performance  
---- | ------------- | ----------|-----------
+----- | ------------- | ----------|-----------
 APACHE Web Server | Gratuit(opensource) | Très complète avec de nouvelle mise à jour régulièrement | Stable, 400 connexions possible en simultané, Fiable [[5]](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/)
 NGINX | Gratuit(opensource) | Complète avec des mises à jour suffisantes | 1000 connexions en simultané et très fiable en terme d'évolution du trafic  [[5]](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/)
 
@@ -57,21 +59,9 @@ NGINX | Gratuit(opensource) | Complète avec des mises à jour suffisantes | 100
 
 ***Structure***
 
-* Le serveur WEB se trouvera dans la DMZ  
-* La DB se trouvera elle dans la trusted zone 
-* La DMZ sera la première zone de notre réseaux depuis internet   
-* La zone DMZ contiendra tous les services qui peuvent être accessible par l'extérieur    
-* La trusted zone contiendra tous les services qui ne peuvent être accessibles que par l'intérieur
+Répartir les trois sites sur des serveurs distincts car l'ERP ne doit pas être accessible depuis Internet. Nous ne le placerons donc pas dans la DMZ. Nous placerons les deux sites dynamique dans la DMZ, et l'ERP dans la Trusted-zone, de sorte qu'il ne soit pas accessible depuis l'extérieur.
 
-***A mettre en place***
-
-* Positionnement des serveurs web et de la base de données :   
-Le serveur web est placé dans la DMZ car elle interagira avec l'extérieur. La DB et le site interne (ERP) quant à eux ont été placée dans la trusted zone afin de mieux protéger les données et de mieux limiter leurs accès.
-
-* Séparation des sites web :   
-Le client souhaite avoir un site web accessible en interne (ERP) et deux autres en externe(woodytoys.be et b2b.woodytoys.be), on va donc les séparer en deux.  Le site (woodytoys.be) sera donc placé dans la DMZ car ce n'est qu'une vitrine(statique) et il ne fera pas appel à la base de donnée. Le site dynamique (b2b.woodytoys.be) sera lui aussi dans la DMZ et fera appel à la DB.
-
-
+Par facilité nous ne mettrons pas les deux sites dynamiques sur des serveurs distinct ce qui peux potentiellement poser problème lors d'une pane de serveur ou autre problème éventuel étant donner que les deux sites seront toucher.
 
 ***
 
