@@ -20,4 +20,5 @@
 ## Mail
 * [Analyse Mail](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-mail)
 * [Documentation Mail](https://github.com/jclaerhout/Projet_Admin_II/wiki/Documentation-mail)
-* [Analyse sécurité Mail](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-de-s%C3%A9curit%C3%A9-Mail)
+* [Analyse sécurité Mail](https://github.com/jclaerhout/Projet_Admin_II/wiki/Analyse-de-s%C3%A9curit%C3%A9-Mail)   
+* [Problèmes Mail](https://github.com/jclaerhout/Projet_Admin_II/wiki/Problèmes-mail)
