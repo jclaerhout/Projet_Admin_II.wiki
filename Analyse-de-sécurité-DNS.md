@@ -1,6 +1,9 @@
 Julien Claerhout 2TL2-3  
+  
+Démonstration [vidéo](https://ephec-my.sharepoint.com/:v:/g/personal/he202145_students_ephec_be/EeqNL_SjtWJLjxXC8IBwkgIBe2BYbPAW5rkhs0tsTcWzpg?e=5TmY4h) de bonne implémentation du DNSSEC.  
 
 ***
+
 
 L'omniprésence du DNS et le manque de contrôle mène à des méthodes pour communiquer et partager des données au-delà des intentions du protocole. Les cybercriminels savent que le DNS est largement utilisé, ce qui rend les solutions de sécurité DNS importantes.
 De plus, le DNS n'est pas destiné à l'exfiltration de données, de nombreuses organisations ne surveillent pas leur trafic DNS à la recherche d'activités malveillantes. [7]
