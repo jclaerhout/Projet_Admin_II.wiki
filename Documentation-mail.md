@@ -63,7 +63,13 @@ DKIM :
 - La ligne "COPY opendkim/dkim_key.txt /etc/opendkim/" copie le contenu du fichier "dkim_key.txt" dans le répertoire "/etc/opendkim" du conteneur Docker. Le fichier "dkim_key.txt" contient la clé publique DKIM, qui sera utilisée pour la vérification des signatures DKIM des emails sortants.
 
 ## Configuration dkim dans le fichier zone :   
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/a17c9dbf-a320-4fbf-88cb-ee7bafcfce29)
+```
+dkimkey._domainkey.l2-3.ephec-ti.be.      IN     TXT    "v=DKIM1;t=s;p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQD+v15Jb5SH4UHOXtHL5brt0qBKL9WPvsNjxNgPK+0mibN07P0FYeqrAUfJjLM8bgWlBIAdkmBUtMZe4Z73qraxEROiZLYo3PHmMhAoWL1UfrV7YXQ84Isic4PggIL70JhrUSHpORq3IL5ohhlLALFJwNbns5Cjajx7RA450iZn1QIDAQAB";
+
+_domainkey.l2-3.ephec-ti.be.            IN     TXT    "o=~;";
+
+_83C41C9EA56BC983BE51B08F4132A15D.l2-3.ephec-ti.be. 3600 IN CNAME 128441F103B8A3FF86399E4AF026D25A.F23D00869FBAEAE093434D9FC43A32DC.868fd468d7a6cab.comodoca.com.;
+```
 
 Les lignes suivantes correspondent aux enregistrements DNS liés à DKIM pour le domaine "l2-3.ephec-ti.be":
 
