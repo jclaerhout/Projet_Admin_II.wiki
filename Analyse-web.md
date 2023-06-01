@@ -99,11 +99,7 @@ Points négatif :
 
 # Choix de la technologies
 
-* Pourquoi Apache Web Server ?
-
-Nous allons utiliser Apache Web Server pour notre serveur web car en plus d'être le serveur web le plus utilisé dans le monde, c'est un open source. Apache est aussi connu pour sa stabilité et sa fiabilité. En raison de sa grande utilisation, il déploie régulièrement des mises à jours et des correctifs de sécurité mais possède également une grande documentation. Il fonctionne tout aussi bien sur Windows que sur Unix.
-
-Apache a tout de même quelque points négatifs mais ils ne nous impacterons pas vu la taille de notre projet
+Il est difficile de choisir entre Apache et Nginx, mais dans notre projet, nous pouvons opter pour Apache Web Server, car il est mieux adapté pour servir les sites statiques et reste très populaire pour les sites dynamiques. De plus, Apache Web Server offre une consommation de ressources optimisée, ce qui est bénéfique en termes de développement durable.
 
 ***
 
