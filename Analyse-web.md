@@ -49,9 +49,9 @@ Il est essentiel de disposer d'un serveur web sécurisé qui assure la confident
 # Comparaison des différents choix
 
 logiciel | https | Virtual hosting | IPv6 | HTTP2 | HTTP3 | PHP 
--------- |------ | -------------- | -----|-------|-------|----
 APACHE Web Server | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ 
-NGINX | Gratuit(opensource) | Complète avec des mises à jour suffisantes | 1000 connexions en simultané et très fiable en terme d'évolution du trafic  [[5]](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/)
+NGINX | ✅ | ✅ | ✅ | ✅ | ✅ | ✅
+LIGHTTPD | ✅ | ✅ | ✅ | ✅ | ❌ | ✅
 
 ***
 
