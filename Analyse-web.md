@@ -7,7 +7,7 @@ Le client souhaite 3 sites web différents :
 * Outil ERP web
 
 Un logiciel professionnel permettant de gérer un ensemble de processus au sein de l'entreprise afin de gérer plusieurs fonctions de gestion. Ce logiciel doit uniquement être accessible sur le réseau interne de l'entreprise.
-* Site web vitrine de leurs produits ([www.woodytoys.be](http://www.woodytoys.be/))
+* Site web vitrine de leurs produits ([[www.woodytoys.be](https://www.l2-3.ephec-ti.be/)](https://www.l2-3.ephec-ti.be/)
 
 Site web qui servira pour toutes les personnes qui tentent d'accéder au site de l'entreprise afin de voir les produits qu'ils proposent. Ce site sera fait en HTML/CSS
 
