@@ -35,7 +35,7 @@ Ce fichier permet de personnaliser le comportement de Postfix pour répondre aux
 
 Fichier `master.cf` :   
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/466487b2-8a38-438c-8be1-27b39b3314e7)   
-Ces lignes de configuration définissent les paramètres pour SMTP dans Postfix. Ce fichier ne contient que comme fonctionnalités la configuration TLS, devrait contenir bien plus comme le filtrage des courriels avec SpamAssassin, les restrictions des destinataires et l'intégration avec Dovecot pour l'authentification des utilisateurs.   
+Ces lignes de configuration définissent les paramètres pour SMTP dans Postfix. Ce fichier ne contient que comme fonctionnalités la configuration TLS, devrait pourrait contenir plus comme le filtrage des courriels avec SpamAssassin ou d'autres fonctionnalités.   
 
 * Configuration de Dovecot :   
 La configuration de Dovecot a lieux dans le fichier `dovecot.conf`      
