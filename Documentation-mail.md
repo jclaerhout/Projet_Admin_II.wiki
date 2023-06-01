@@ -79,8 +79,6 @@ Les lignes suivantes correspondent aux enregistrements DNS liés à DKIM pour le
 
 - L'enregistrement `_83C41C9EA56BC983BE51B08F4132A15D.l2-3.ephec-ti.be. 3600 IN CNAME 128441F103B8A3FF86399E4AF026D25A.F23D00869FBAEAE093434D9FC43A32DC.868fd468d7a6cab.comodoca.com.` Cet enregistrement CNAME permet de faire le lien entre le sous-domaine `_83C41C9EA56BC983BE51B08F4132A15D.l2-3.ephec-ti.be.` et le domaine `comodoca.com` pour les requêtes DKIM, permettant ainsi la gestion des clés DKIM par le domaine spécifié, dans ce cas `comodoca.com`
 
-
-
 # Commandes   
 * Afficher le status/lancer/arrêter le service Postfix : `postfix status/start/stop`   
 * Lancer/arrêter le service Dovecot : `service dovecot start/stop`   
