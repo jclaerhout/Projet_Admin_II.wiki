@@ -41,6 +41,13 @@ Les e-mails sont authentifiés et vérifiés, ce qui permet de protéger contre 
 | Stockages des mails                          | Faible      | Élevé         | Élevé          |  Mise en place d'un volume servant à stocker les e-mails|   
 | Spoofing                                     | Moyenne     | Moyen         | Élevé          |  Utilisation de SPF/DKIM                                |
 
+# Mettre en place les contre-mesures  
+- Pour la sécurisation de notre serveur mail, nous avons décidé de le positionner en DMZ. Cela permet une meilleur communication avec l'extérieur tout en protégeant le réseau interne de menaces pouvant provenir de mail depuis l'extérieur.   
+
+- L'utilisation de TLS pour renforcer la sécurité des messages en chiffrant les connexions et en prévenant l'interception des emails. La configuration adéquate avec TLS assure la confidentialité des communications, protégeant ainsi les informations sensibles contre les attaques potentielles.   
+
+- Utiliser DKIM pour la signature de nos mails afin qu'aucune usurpation d'identité ne sois possible.
+
 # Bibliographie   
 [1] Wikipedia TCP (https://fr.wikipedia.org/wiki/Transport_Layer_Security), Date de consultation : 12/05/2023   
 [2] Virginie Van Den Schrieck  (https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=77107), Date de consultation : 12/05/2023   
