@@ -18,18 +18,18 @@ Site de vente en ligne qui doit être uniquement accessible aux revendeurs poten
 ***
 
 # Besoin Techniques   
+Il faudra mettre en place les éléments techniques suivants :
+- Des serveurs web qui contiendront les pages web de nos 3 sites.
+- Une base de données
+- Location d’un nom de domaine auprès d’un `registar`     
 
-* Un site de vente en ligne B2B (b2b.woodytoys.be)
-* Un site vitrine des différents produits (www.woodytoys.be)
-* Serveur HTTP/HTTPS Apache2
-* Connexion avec la DB (MySQL)
-* Connexion possible avec d'autres conteneurs
-* Récupération de données depuis la DB
-* Changement de port d'écoute en fonction du service (HTTP / HTTPS)
-* Support de plusieurs utilisateurs en simultané   
+# Choix de logiciel   
+## Identification des critères de sélection    
+Il est essentiel de disposer d'un serveur web sécurisé qui assure la confidentialité maximale des données de l'entreprise et de ses clients. Cela implique un serveur régulièrement maintenu et utilisant le protocole HTTPS.   
+- La préférence est donnée à un serveur open source, car WoodyToys attache de l'importance aux principes du développement durable.   
+- Étant donné que l'infrastructure doit être déployée sur des conteneurs, il est impératif que le logiciel soit compatible avec un système Linux.   
+- Le serveur web doit être compatible avec PHP et MySQL, car nos sites dynamiques utilisent ces deux technologies.   
 
-# Choix de logiciel
- 
 * [APACHE Web Server] [[1]](https://httpd.apache.org/)[[2]](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
 
 • Apache HTTP Server est un projet open-source visant à développer et maintenir un serveur HTTP pour les systèmes d'exploitation modernes tels que UNIX et Windows. L'objectif principal de ce projet est de fournir un serveur sécurisé, performant et évolutif en accord avec les normes HTTP actuelles. Lancé en 1995, le serveur HTTP Apache, également connu sous le nom de "httpd", est devenu le serveur web le plus populaire sur Internet dès avril 1996. En février 2020, il a célébré son 25e anniversaire en tant que projet majeur. [1]
