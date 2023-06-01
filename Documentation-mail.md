@@ -52,6 +52,29 @@ Exemple de fichier .muttrc pour l'utilisateur `contact` provenant de `Client-mai
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/e7fd3091-e43a-4f6e-90a2-269d6594031b)   
 Ces fichiers permette la configuration des utilisateurs et leurs permet d'utiliser mutt, un client de messagerie libre en mode console. Ce qui donne une facilité dans la rédaction et l'envoi de mails.    
 
+# Configuration des mesures de sécurités :    
+DKIM :   
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/e3d38db4-608f-402d-8047-92dfb071d96d)      
+## Explication de ces lignes provenant du Dockerfile :     
+- La ligne "RUN apt-get update && apt-get install -y opendkim opendkim-tools" garantit que les outils OpenDKIM nécessaires sont installés dans le conteneur Docker.
+
+- La ligne "RUN mkdir /etc/opendkim" crée un répertoire nommé "/etc/opendkim" dans le système de fichiers du conteneur Docker. Ce répertoire sera utilisé pour stocker les fichiers de configuration d'OpenDKIM.
+
+- La ligne "COPY opendkim/dkim_key.txt /etc/opendkim/" copie le contenu du fichier "dkim_key.txt" dans le répertoire "/etc/opendkim" du conteneur Docker. Le fichier "dkim_key.txt" contient la clé publique DKIM, qui sera utilisée pour la vérification des signatures DKIM des emails sortants.
+
+## Configuration dkim dans le fichier zone :   
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/a17c9dbf-a320-4fbf-88cb-ee7bafcfce29)
+
+Les lignes suivantes correspondent aux enregistrements DNS liés à DKIM pour le domaine "l2-3.ephec-ti.be":
+
+L'enregistrement `dkimkey._domainkey.l2-3.ephec-ti.be. IN TXT` spécifie la clé publique DKIM pour le domaine. La clé est utilisée pour la vérification des signatures DKIM des emails sortants. Cette clé est définie avec les paramètres `v=DKIM1` (version DKIM), `t=s` (type de clé DKIM : `s` pour une clé générée par l'émetteur) et est suivit de la clé publique DKIM.
+
+L'enregistrement `_domainkey.l2-3.ephec-ti.be. IN TXT" spécifie les options de configuration DKIM pour le domaine. Dans ce cas, l'option "o=~;` est définie, ce qui indique que les politiques d'authentification DKIM sont flexibles et permettent différents résultats de vérification.
+
+L'enregistrement `_83C41C9EA56BC983BE51B08F4132A15D.l2-3.ephec-ti.be. 3600 IN CNAME 128441F103B8A3FF86399E4AF026D25A.F23D00869FBAEAE093434D9FC43A32DC.868fd468d7a6cab.comodoca.com.` Cet enregistrement CNAME permet de faire le lien entre le sous-domaine `_83C41C9EA56BC983BE51B08F4132A15D.l2-3.ephec-ti.be.` et le domaine `comodoca.com` pour les requêtes DKIM, permettant ainsi la gestion des clés DKIM par le domaine spécifié, dans ce cas `comodoca.com`
+
+
+
 # Commandes   
 * Afficher le status/lancer/arrêter le service Postfix : `postfix status/start/stop`   
 * Lancer/arrêter le service Dovecot : `service dovecot start/stop`   
