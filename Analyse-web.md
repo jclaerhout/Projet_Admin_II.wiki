@@ -38,6 +38,9 @@ Répartir les trois sites sur des serveurs distincts car l'ERP ne doit pas être
 
 Par facilité nous ne mettrons pas les deux sites dynamiques sur des serveurs distinct ce qui peux potentiellement poser problème lors d'une pane de serveur ou autre problème éventuel étant donner que les deux sites seront toucher.
 
+Schéma d'architecture :    
+![Schéma_Woodytoys drawio](https://user-images.githubusercontent.com/115146900/226847200-8cce29c8-d320-43ea-8a48-100918f1f21f.png)   
+
 ***     
 
 ## Identification des différentes possibilités :    
