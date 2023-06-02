@@ -74,8 +74,8 @@ Les serveurs Web Apache et NGINX se différencient par leur approche du traiteme
 
 # Choix et Conclusion :   
 
-Il est difficile de choisir entre Apache et Nginx, mais dans notre projet, nous pouvons opter pour Apache Web Server, car il est mieux adapté pour servir les sites statiques et reste très populaire pour les sites dynamiques. De plus, Apache Web Server offre une consommation de ressources optimisée, ce qui est bénéfique en termes de développement durable.    
-Notre choix d'Apache Web Server est également lié à la facilité car nous l'avons déjà utilisé lors du Q1 et disposons de ressources pédagogiques sur ce cours. Notre familiarité avec Apache facilite le processus, capitalisant sur notre expérience antérieure.  Choisir Apache évite une longue courbe d'apprentissage et permet une mise en place rapide du projet, sans perdre de temps à maîtriser une nouvelle technologie.  
+Il est difficile de choisir entre Apache et Nginx, mais dans notre projet, nous pouvons opter pour Apache Web Server. De plus, Apache Web Server offre une consommation de ressources optimisée, ce qui est bénéfique en termes de développement durable.    
+Notre choix d'Apache Web Server est également lié à la facilité car nous l'avons déjà utilisé lors du Q1 et disposons de ressources pédagogiques sur ce logiciel. Notre familiarité avec Apache facilite le processus, capitalisant sur notre expérience antérieure.  Choisir Apache évite une longue courbe d'apprentissage et permet une mise en place rapide du projet, sans perdre de temps à maîtriser une nouvelle technologie. Apache possède également toutes les technologies que nous avons prévu d'utiliser dans le cas de la mise en place des sites web(cfr ci dessus).  
 
 ***
 
