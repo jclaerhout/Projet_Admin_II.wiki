@@ -40,3 +40,11 @@ Les ports sont donc bien indiqué dans la configuration étant donné qu'il appa
 
 - Test d'une connexion avec client ssl.   
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/aa70d47f-3197-4403-a330-45f72f2bf580)      
+
+# Conclusion   
+Je n'ai pas su trouver comment régler mon erreur. L'erreur proviens sans doute de la configuration d'un de mes fichiers provenant du mail.   
+J'aurais aussi potentiellement du revenir à une ancienne version du mail interne quand le mail était fonctionnel avant l'implémentation en publique. Mais je n'y ai pas pensé assez rapidement.
+
+# Mise en place de la sécurité du réseau dans un cadre fonctionnel 
+J'ai néanmoins essayer d'implémenter une sécurité DKIM fonctionnelle malgré le fait de ne pas pouvoir la vérifier et tester en pratique.
+Cette sécurité est précisé dans la documentation du mail.
