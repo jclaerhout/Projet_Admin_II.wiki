@@ -95,7 +95,7 @@ Les lignes suivantes correspondent aux enregistrements DNS liés à DKIM pour le
 * Vérifier que le service postfix est en cours d'utilisation : `postfix status`
 * Vérifier que le service dovecot est en cours d'utilisation : `service dovecot start`      
 * Vérifier si les ports du serveur mail sont bien exposés : `nmap -nltpu` / `docker container ls`
-* Vérifier si les ports sont bien accessible depuis l'extérieur `à partir de votre machine : `nmap -Pn "IP de votre réseau"`    
+* Vérifier si les ports sont bien accessible depuis l'extérieur à partir de votre machine : `nmap -Pn "IP de votre réseau"`    
 ## Accès aux logs   
 * Depuis le serveur mail pour postfix : `cat /var/log/postfix.log`   
 * Depuis le serveur mail pour dovecot : `cat /var/log/dovecot.log`      
