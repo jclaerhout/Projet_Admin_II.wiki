@@ -28,7 +28,17 @@ Il faudra mettre en place les éléments techniques suivants :
 Il est essentiel de disposer d'un serveur web sécurisé qui assure la confidentialité maximale des données de l'entreprise et de ses clients. Cela implique un serveur régulièrement maintenu et utilisant le protocole HTTPS.   
 - La préférence est donnée à un serveur open source, car Woodytoys attache de l'importance au développement durable.      
 - Le logiciel doit être compatible avec un système Linux.      
-- Le serveur web doit être compatible avec PHP et MySQL pour la configuration des sites dynamiques.      
+- Le serveur web doit être compatible avec PHP et MySQL pour la configuration des sites dynamiques. 
+
+# Choix Architecturaux   
+
+***Structure***
+
+Répartir les trois sites sur des serveurs distincts car l'ERP ne doit pas être accessible depuis Internet. Nous ne le placerons donc pas dans la DMZ. Nous placerons les deux sites dynamique dans la DMZ, et l'ERP dans la Trusted-zone, de sorte qu'il ne soit pas accessible depuis l'extérieur.
+
+Par facilité nous ne mettrons pas les deux sites dynamiques sur des serveurs distinct ce qui peux potentiellement poser problème lors d'une pane de serveur ou autre problème éventuel étant donner que les deux sites seront toucher.
+
+***     
 
 ## Identification des différentes possibilités :    
 
@@ -56,16 +66,6 @@ LIGHTTPD | ✅ | ✅ | ✅ | ✅ | ❌ | ✅
 [7]
 
 Les serveurs Web Apache et NGINX se différencient par leur approche du traitement des demandes client. Apache, grâce à son architecture orientée processus, offre une grande flexibilité dans la gestion des connexions. Bien que NGINX soit réputé pour son architecture événementielle efficace, Apache propose également des fonctionnalités événementielles depuis sa version 2.4. Apache jouit d'une grande popularité et d'une vaste communauté de développeurs. Il est largement utilisé pour fournir des pages Web dynamiques et dispose d'une multitude de modules pour interpréter et exécuter le code. Apache est adapté à une variété de projets, offrant une configuration flexible et la possibilité de limiter les ressources utilisées par les processus. Malgré sa part de marché légèrement inférieure à celle de NGINX, Apache reste une option fiable et performante pour héberger des sites Web.[1][3][6][7][8]   
-
-***
-
-# Choix Architecturaux   
-
-***Structure***
-
-Répartir les trois sites sur des serveurs distincts car l'ERP ne doit pas être accessible depuis Internet. Nous ne le placerons donc pas dans la DMZ. Nous placerons les deux sites dynamique dans la DMZ, et l'ERP dans la Trusted-zone, de sorte qu'il ne soit pas accessible depuis l'extérieur.
-
-Par facilité nous ne mettrons pas les deux sites dynamiques sur des serveurs distinct ce qui peux potentiellement poser problème lors d'une pane de serveur ou autre problème éventuel étant donner que les deux sites seront toucher.
 
 ***
 
