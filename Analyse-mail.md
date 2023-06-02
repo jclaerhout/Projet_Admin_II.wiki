@@ -154,7 +154,7 @@ Cyrus        | ✅  | ❌ | ✅  | ✅  | ✅ | ✅
 
 ## Choix logiciel et justification
 
-### Logiciel SMTP [13]
+### Logiciel SMTP [12]
 
 Exim et Sendmail peuvent déjà être supprimés surtout à cause de leur lenteur. Il reste donc plus que qmail et Postfix.  
 
@@ -191,7 +191,7 @@ Le gros point négatif de qmail est son installation difficile sur certaines dis
 
 Le configuration difficile de Postfix peut être réglé grace à sa documentation très complète et le fait que ce soit un logiciel populaire avec de nombreuses aides sur Internet.
 
-### Logiciel POP/IMAP [14]  
+### Logiciel POP/IMAP [13]  
 
 ***
 
@@ -251,7 +251,6 @@ Comment gérer le stockage des boites mail d'un service mail déployé avec des 
 [9] Article Wikipedia Exim, https://fr.wikipedia.org/wiki/Exim, consulté le 06/03/2023  
 [10] Qu'est ce que Dovecot? https://stackshare.io/dovecot, consulté le 06/03/2023  
 [11] Qu'est ce que Cyrus? https://doc.ubuntu-fr.org/cyrus, consulté le 06/03/2023  
-[12] Qu'est ce que Courrier Mail server? https://stackshare.io/courier-mail-server, consulté le 06/03/2023  
-[13] Avantages/inconvénients Postfix et qmail, https://www.slant.co/versus/4996/4997/~postfix_vs_qmail, consulté le 30/05/2023  
-[14] Avantages/inconvénients Cyrus et Dovecot, https://forum.hardware.fr/hfr/OSAlternatifs/reseaux-securite/dovecot-cyrus-courier-sujet_70962_1.htm, consulté le 30/05/2023  
+[12] Avantages/inconvénients Postfix et qmail, https://www.slant.co/versus/4996/4997/~postfix_vs_qmail, consulté le 30/05/2023  
+[13] Avantages/inconvénients Cyrus et Dovecot, https://forum.hardware.fr/hfr/OSAlternatifs/reseaux-securite/dovecot-cyrus-courier-sujet_70962_1.htm, consulté le 30/05/2023  
 
