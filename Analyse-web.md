@@ -117,7 +117,7 @@ Il est difficile de choisir entre Apache et Nginx, mais dans notre projet, nous 
 [9] PlanetHoster : https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/ consulté le 05/03/2023         
 [10] Infomaniak : https://lesmakers.fr/infomaniak/ consulté le 05/03/2023         
 [11] Comparaison Green Web Hosting : https://www.journaldugeek.com/hebergeur/ecologique/ consulté le 05/03/2023     
-[12] Vidéo Youtube Apache vs NGINX de [[IBM technology]](https://www.youtube.com/@IBMTechnology) https://www.youtube.com/@IBMTechnology : https://www.youtube.com/watch?v=9nyiY-psbMs&ab_channel=IBMTechnology consulté le 1/03/2023            
+[12] Vidéo Youtube Apache vs NGINX de [[IBM technology]](https://www.youtube.com/@IBMTechnology) : https://www.youtube.com/watch?v=9nyiY-psbMs&ab_channel=IBMTechnology consulté le 1/03/2023            
 
 
 
