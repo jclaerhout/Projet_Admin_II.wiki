@@ -1,5 +1,5 @@
 # Identification du problème   
-Le réseau est implémenter sur google cloud platform. GCP bloque certains ports et possède une documentation sur les différentes règles de firewall(https://cloud.google.com/firewall/docs/using-firewalls). Ce blocage a causé beaucoup de problème lors de l'implémentation publique.
+Le réseau est implémenter sur google cloud platform. GCP bloque certains ports et possède une documentation sur les différentes règles de firewall(https://cloud.google.com/firewall/docs/using-firewalls). Malgré les règles de firewall respecté et une configuration qui a l'air correcte ce blocage a persisté avec d'autres ports ce qui a causé beaucoup de problème lors de l'implémentation publique.
 
 # Partie fonctionnel   
 ## La résolution DNS est correcte et fonctionnelle.
