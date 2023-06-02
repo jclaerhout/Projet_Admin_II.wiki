@@ -26,7 +26,7 @@ Ce nmap montre les ports lié au mail fermé. Pour contourner ce problème j'ai 
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/7a3c428d-a304-49d1-9f14-3e1475b23cbd)   
 
 - Ensuite essayer avec un `netstat -nltpu`   
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/136e1150-1221-4134-8578-4d78e3ac39c5)
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/136e1150-1221-4134-8578-4d78e3ac39c5)   
 Les ports sont donc bien indiqué dans la configuration étant donné qu'il apparaissent correctement avec ces deux commandes.   
 
 - J'ai pensé à envoyer un mail depuis Outlook vers un des utilisateurs du réseau car je sais que Outlook peu parfois fournir des pistes quant a l'échec d'envoi d'un mail. Cela n'a pas été concluent à ce niveau la et les pistes ne menait à rien.   
