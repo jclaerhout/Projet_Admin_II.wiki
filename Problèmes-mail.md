@@ -11,3 +11,6 @@
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/f0ff99af-9d3f-41ae-b237-04ca1b0dcd38)
 
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/7a3c428d-a304-49d1-9f14-3e1475b23cbd)
+
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/353b6004-81fb-4960-846c-6ac77c12f090)
+
