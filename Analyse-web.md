@@ -47,7 +47,7 @@ Schéma d'architecture :
 
 * [APACHE Web Server]
 
-• Apache HTTP Server est un projet open-source visant à développer et maintenir un serveur HTTP pour les systèmes d'exploitation modernes tels que UNIX et Windows. L'objectif principal de ce projet est de fournir un serveur sécurisé, performant et évolutif en accord avec les normes HTTP actuelles. Lancé en 1995, le serveur HTTP Apache, également connu sous le nom de "httpd", est devenu le serveur web le plus populaire sur Internet dès avril 1996. En février 2020, il a célébré son 25e anniversaire en tant que projet majeur.[1][2]
+• Apache HTTP Server est un projet open source visant à développer et maintenir un serveur HTTP pour les systèmes d'exploitation modernes tels que UNIX et Windows. L'objectif principal de ce projet est de fournir un serveur sécurisé, performant et évolutif en accord avec les normes HTTP actuelles. Lancé en 1995, le serveur HTTP Apache, également connu sous le nom de "httpd", est devenu le serveur web le plus populaire sur Internet dès avril 1996. En février 2020, il a célébré son 25e anniversaire en tant que projet majeur.[1][2]
 
 * [NGINX]
 
