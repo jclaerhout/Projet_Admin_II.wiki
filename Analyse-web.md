@@ -66,6 +66,7 @@ logiciel | https | Virtual hosting | IPv6 | HTTP2 | HTTP3 | PHP
 APACHE Web Server | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ 
 NGINX | ✅ | ✅ | ✅ | ✅ | ✅ | ✅
 LIGHTTPD | ✅ | ✅ | ✅ | ✅ | ❌ | ✅   
+
 [7]
 
 - Détails de comparaisons :   
