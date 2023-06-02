@@ -17,10 +17,13 @@ Ce nmap montre les ports lié au mail fermé. Pour contourner ce problème j'ai 
 - 3 : Problème de configuration dans un des fichiers lié au mail dans le réseau. Option la plus probable mais problématique étant donné que le problème n'est pas indiqué dans les logs des services. 
 
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/3aed81dc-cab6-486a-93fd-f63e0c467474)
+outlook
 
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/15c070e7-1a0e-4cfc-92f0-f78ba62a3d2f)
+mutt
 
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/aa70d47f-3197-4403-a330-45f72f2bf580)
+connexion avec client ssl
 
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/1fd19de4-3306-4eed-833d-304db081e013)
 
