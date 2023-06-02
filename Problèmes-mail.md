@@ -2,8 +2,12 @@
 Le réseau est implémenter sur google cloud platform. GCP bloque certains ports et possède une documentation sur les différentes règles de firewall(https://cloud.google.com/firewall/docs/using-firewalls). Ce blocage a causé beaucoup de problème lors de l'implémentation publique.
 
 # Partie fonctionnel   
-La résolution DNS est correcte et fonctionnelle.   
+## La résolution DNS est correcte et fonctionnelle.   
 Voici un ping de mon ordinateur personnel vers `mail.l2-3.ephec-ti.be` :   
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/353b6004-81fb-4960-846c-6ac77c12f090)   
+Le problème ne vient donc pas du DNS.
+
+## MX RECORD fonctionnel   
 
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/a9d76da1-d5f6-412a-abe0-92074722b2e3)
 
@@ -20,6 +24,4 @@ Voici un ping de mon ordinateur personnel vers `mail.l2-3.ephec-ti.be` :
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/f0ff99af-9d3f-41ae-b237-04ca1b0dcd38)
 
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/7a3c428d-a304-49d1-9f14-3e1475b23cbd)
-
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/353b6004-81fb-4960-846c-6ac77c12f090)
 
