@@ -16,18 +16,20 @@ Ce nmap montre les ports lié au mail fermé. Pour contourner ce problème j'ai 
 - 2 : Problème avec GCP au niveau des ports servant au services mail. Cette option aussi est très peu probable étant donné que je serais un des seuls à l'avoir après moulte recherche sur internet pour trouver d'autres utilisateurs dans le même cas.   
 - 3 : Problème de configuration dans un des fichiers lié au mail dans le réseau. Option la plus probable mais problématique étant donné que le problème n'est pas indiqué dans les logs des services. 
 
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/3aed81dc-cab6-486a-93fd-f63e0c467474)
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/3aed81dc-cab6-486a-93fd-f63e0c467474)   
 outlook
 
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/15c070e7-1a0e-4cfc-92f0-f78ba62a3d2f)
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/15c070e7-1a0e-4cfc-92f0-f78ba62a3d2f)   
 mutt
 
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/aa70d47f-3197-4403-a330-45f72f2bf580)
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/aa70d47f-3197-4403-a330-45f72f2bf580)   
 connexion avec client ssl
 
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/1fd19de4-3306-4eed-833d-304db081e013)
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/1fd19de4-3306-4eed-833d-304db081e013)   
+telnet
 
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/f0ff99af-9d3f-41ae-b237-04ca1b0dcd38)
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/f0ff99af-9d3f-41ae-b237-04ca1b0dcd38)   
+ping depuis un client
 
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/7a3c428d-a304-49d1-9f14-3e1475b23cbd)
-
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/7a3c428d-a304-49d1-9f14-3e1475b23cbd)   
+docker container ls
