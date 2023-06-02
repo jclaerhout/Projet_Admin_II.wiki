@@ -2,18 +2,18 @@ Maxence Demaiffe 2TL2-3
 
 ***
 
-# Besoins exprimé dans le cahier des charges   
+# Besoins exprimés dans le cahier des charges   
 Le client souhaite 3 sites web différents :
 * Outil ERP web
 
 Un logiciel professionnel permettant de gérer un ensemble de processus au sein de l'entreprise afin de gérer plusieurs fonctions de gestion. Ce logiciel doit uniquement être accessible sur le réseau interne de l'entreprise.
 * Site web vitrine de leurs produits (https://www.l2-3.ephec-ti.be/)
 
-Site web qui servira pour toutes les personnes qui tentent d'accéder au site de l'entreprise afin de voir les produits qu'ils proposent. Ce site sera fait en HTML/CSS
+Un site web qui servira à toutes les personnes qui tentent d'accéder au site de l'entreprise afin de voir les produits qu'ils proposent. Ce site sera fait en HTML/CSS.
 
 * Site de vente en ligne B2B (https://b2b.l2-3.ephec-ti.be/) 
 
-Site de vente en ligne qui doit être uniquement accessible aux revendeurs potentiels. Ce site est dynamique et sera fait en PHP/MySQL
+Un site de vente en ligne qui doit être uniquement accessible aux revendeurs potentiels. Ce site est dynamique et sera fait en PHP/MySQL.
 
 ***
 
@@ -25,7 +25,7 @@ Il faudra mettre en place les éléments techniques suivants :
 
 # Choix de logiciel   
 ## Identification des critères de sélection    
-Il est essentiel de disposer d'un serveur web sécurisé qui assure la confidentialité maximale des données de l'entreprise et de ses clients. Cela implique un serveur régulièrement maintenu et utilisant le protocole HTTPS.   
+Il est essentiel de disposer d'un serveur web sécurisé qui assure la confidentialité maximale des données de l'entreprise et de ses clients. Cela implique un serveur régulièrement maintenu et utilisant le protocole HTTPS.      
 - La préférence est donnée à un serveur open source, car Woodytoys attache de l'importance au développement durable.      
 - Le logiciel doit être compatible avec un système Linux.      
 - Le serveur web doit être compatible avec PHP et MySQL pour la configuration des sites dynamiques. 
