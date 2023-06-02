@@ -13,9 +13,10 @@ Le problème ne vient donc pas de cette partie du DNS, et le A record est donc c
 
 # Problèmes rencontrer   
 - Voici un nmap effectué depuis mon ordinateur personnel afin de voir les ports accessibles de l'extérieur :   
-![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/6f5b5b04-6907-450e-9669-14ef44457e61)
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/6f5b5b04-6907-450e-9669-14ef44457e61)   
 Ce nmap montre les ports lié au mail fermé. Pour contourner ce problème j'ai cherché à contourner les ports potentiellement problématiques avec GCP et utiliser d'autres ports(entre autre 465/587/2525). A partir de  ce moment la plusieurs possibilité pourrait en être la cause.   
-      
+
+## Possibilité de problèmes :         
 - 1 : SMTP lui-même refuse la connexion avec notre réseau et l'extérieur ce qui me semble peu probable vu les commentaires d'autres utilisateurs sur internet.   
 - 2 : Problème avec GCP au niveau des ports servant au services mail. Cette option aussi est très peu probable étant donné que je serais un des seuls à l'avoir après moulte recherche sur internet pour trouver d'autres utilisateurs dans le même cas.   
 - 3 : Problème de configuration dans un des fichiers lié au mail dans le réseau. Option la plus probable mais problématique étant donné que le problème n'est pas indiqué dans les logs des services. 
