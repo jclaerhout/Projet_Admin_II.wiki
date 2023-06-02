@@ -98,9 +98,9 @@ Points négatif :
 
 ***
 
-# Choix de la technologies
+# Choix et Conclusion :   
 
-Il est difficile de choisir entre Apache et Nginx, mais dans notre projet, nous pouvons opter pour Apache Web Server, car il est mieux adapté pour servir les sites statiques et reste très populaire pour les sites dynamiques. De plus, Apache Web Server offre une consommation de ressources optimisée, ce qui est bénéfique en termes de développement durable.
+Il est difficile de choisir entre Apache et Nginx, mais dans notre projet, nous pouvons opter pour Apache Web Server, car il est mieux adapté pour servir les sites statiques et reste très populaire pour les sites dynamiques. De plus, Apache Web Server offre une consommation de ressources optimisée, ce qui est bénéfique en termes de développement durable.   
 
 ***
 
@@ -116,7 +116,8 @@ Il est difficile de choisir entre Apache et Nginx, mais dans notre projet, nous 
 [8] Wikipedia, https://en.wikipedia.org/wiki/Comparison_of_web_server_software, consulté le 30/05/2023              
 [9] PlanetHoster : https://blog.planethoster.com/les-avantages-dun-hebergement-web-avec-planethoster/ consulté le 05/03/2023         
 [10] Infomaniak : https://lesmakers.fr/infomaniak/ consulté le 05/03/2023         
-[11] Comparaison Green Web Hosting : https://www.journaldugeek.com/hebergeur/ecologique/ consulté le 05/03/2023            
+[11] Comparaison Green Web Hosting : https://www.journaldugeek.com/hebergeur/ecologique/ consulté le 05/03/2023     
+[12] Vidéo Youtube Apache vs NGINX : https://www.youtube.com/watch?v=9nyiY-psbMs&ab_channel=IBMTechnology consulté le 1/03/2023            
 
 
 
