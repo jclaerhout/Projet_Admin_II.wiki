@@ -1,0 +1,13 @@
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/6f5b5b04-6907-450e-9669-14ef44457e61)
+
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/3aed81dc-cab6-486a-93fd-f63e0c467474)
+
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/15c070e7-1a0e-4cfc-92f0-f78ba62a3d2f)
+
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/aa70d47f-3197-4403-a330-45f72f2bf580)
+
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/1fd19de4-3306-4eed-833d-304db081e013)
+
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/f0ff99af-9d3f-41ae-b237-04ca1b0dcd38)
+
+![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/7a3c428d-a304-49d1-9f14-3e1475b23cbd)
