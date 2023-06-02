@@ -5,7 +5,7 @@ Le réseau est implémenter sur google cloud platform. GCP bloque certains ports
 ## La résolution DNS est correcte et fonctionnelle.   
 Voici un ping de mon ordinateur personnel vers `mail.l2-3.ephec-ti.be` :   
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/353b6004-81fb-4960-846c-6ac77c12f090)   
-Le problème ne vient donc pas du DNS, et le A record est donc correcte comme vérifier avec https://dnschecker.org/        
+Le problème ne vient donc pas de cette partie du DNS, et le A record est donc correcte comme vérifier avec https://dnschecker.org/        
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/a9d76da1-d5f6-412a-abe0-92074722b2e3)
 
 ![image](https://github.com/jclaerhout/Projet_Admin_II/assets/115147258/6f5b5b04-6907-450e-9669-14ef44457e61)
