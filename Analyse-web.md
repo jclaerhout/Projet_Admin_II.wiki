@@ -59,15 +59,13 @@ Schéma d'architecture :
 
 ***
 
-# Comparaison des différents choix
+# Comparaison des différents choix[7]
 
 logiciel | https | Virtual hosting | IPv6 | HTTP2 | HTTP3 | PHP 
 -------- |---|---|---|---|---|---
 APACHE Web Server | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ 
 NGINX | ✅ | ✅ | ✅ | ✅ | ✅ | ✅
 LIGHTTPD | ✅ | ✅ | ✅ | ✅ | ❌ | ✅   
-
-[7]
 
 - Détails de comparaisons :   
 Les serveurs Web Apache et NGINX se différencient par leur approche du traitement des demandes client. Apache, grâce à son architecture orientée processus, offre une grande flexibilité dans la gestion des connexions. Bien que NGINX soit réputé pour son architecture événementielle efficace, Apache propose également des fonctionnalités événementielles depuis sa version 2.4. Apache jouit d'une grande popularité et d'une vaste communauté de développeurs. Il est largement utilisé pour fournir des pages Web dynamiques et dispose d'une multitude de modules pour interpréter et exécuter le code. Apache est adapté à une variété de projets, offrant une configuration flexible et la possibilité de limiter les ressources utilisées par les processus. Malgré sa part de marché légèrement inférieure à celle de NGINX, Apache reste une option fiable et performante pour héberger des sites Web.[1][3][6][7][8]   
