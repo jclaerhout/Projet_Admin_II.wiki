@@ -98,7 +98,7 @@ Les lignes suivantes correspondent aux enregistrements DNS liés à DKIM pour le
 ## Accès aux logs   
 * Depuis le serveur mail : `cat /var/log/postfix.log`   
 ## Erreurs possible   
-* Problème d'accès au ports 25 : Se résolve en indiquant `EXPOSE 25` dans le Dockerfile ou en précisant les ports dans le docker-compose.
+* Problème d'accès au ports : Se résolve en indiquant `EXPOSE *port*` dans le Dockerfile et/ou en précisant les ports dans le docker-compose.
 * Problème de configuration du service postfix : Vérifier la configuration et l'ortographe cfr ci dessus.
 
 
