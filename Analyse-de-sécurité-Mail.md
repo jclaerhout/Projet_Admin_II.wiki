@@ -28,27 +28,10 @@ Cela permet l'ajout d'une whitelist et d'une blacklist ce qui permet d'empêcher
 ## Stockages des mails   
 * Ajout d'un volume   
 Cela permet de séparer les données sensibles, telles que les emails envoyés, du reste de l'infrastructure. Cela renforce la sécurité en réduisant les points d'accès potentiels aux données sensibles. Par exemple, si le serveur de messagerie est compromis, les données stockées dans le volume peuvent être mieux protégées, car elles sont isolées du reste du système.   
-## Spoofing   
-* Ajout de DKIM    
-Les e-mails sont authentifiés et vérifiés, ce qui permet de protéger contre le spoofing et de renforcer la confiance dans les communications par e-mail. Les destinataires peuvent s'assurer de l'origine légitime des e-mails en vérifiant la signature DKIM. Ce qui permet de limiter les risques de fraude, de phishing et d'autres attaques basées sur l'usurpation d'identité. 
-
-# Contre-mesures       
-- Pour la sécurisation de notre serveur mail, nous avons décidé de le positionner en DMZ. Cela permet une meilleur communication avec l'extérieur tout en protégeant le réseau interne de menaces pouvant provenir de mail depuis l'extérieur.   
-
-- L'utilisation de TLS pour renforcer la sécurité des messages en chiffrant les connexions et en prévenant l'interception des emails. La configuration adéquate avec TLS assure la confidentialité des communications, protégeant ainsi les informations sensibles contre les attaques potentielles.   
-
-- Utiliser DKIM pour la signature de nos mails afin qu'aucune usurpation d'identité ne sois possible.        
-
-## Connexion au serveur   
-  
-## Gain d'accès aux mails   
+## Spoofing/Phishing  
+* Ajout de DMARC, SPF et DKIM    
+L'implémentation conjointe de DMARC, SPF et DKIM permet de renforcer la sécurité en protégeant contre l'usurpation d'identité, le phishing et les courriels frauduleux. DMARC assure l'authentification du domaine d'expédition, SPF vérifie l'autorisation de l'expéditeur à envoyer des e-mails au nom du domaine, tandis que DKIM vérifie l'intégrité et l'authenticité du contenu du message. Ensemble, ces protocoles réduisent les risques d'attaques malveillantes, améliorent la délivrabilité des e-mails légitimes et renforcent la confiance dans les communications électroniques.   
    
-## Les Spams   
-  
-## Stockages des mails   
-
-## Spoofing      
-
 # Contre-mesures possible[3]   
 ## Connexion au serveur      
 * Ajout d'un pare-feu   
