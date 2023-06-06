@@ -32,17 +32,6 @@ Cela permet de séparer les données sensibles, telles que les emails envoyés, 
 * Ajout de DMARC, SPF et DKIM    
 L'implémentation conjointe de DMARC, SPF et DKIM permet de renforcer la sécurité en protégeant contre l'usurpation d'identité, le phishing et les courriels frauduleux. DMARC assure l'authentification du domaine d'expédition, SPF vérifie l'autorisation de l'expéditeur à envoyer des e-mails au nom du domaine, tandis que DKIM vérifie l'intégrité et l'authenticité du contenu du message. Ensemble, ces protocoles réduisent les risques d'attaques malveillantes, améliorent la délivrabilité des e-mails légitimes et renforcent la confiance dans les communications électroniques.   
    
-# Contre-mesures possible[3]   
-## Connexion au serveur      
-* Ajout d'un pare-feu   
-Cela permet d'avoir une barrière de sécurité entre le serveur mail et Internet. Il examine et filtre le trafic entrant, permettant ainsi de bloquer les connexions provenant d'adresses IP suspectes ou non autorisées. Cela empêche les personnes non autorisées d'accéder directement au serveur mail.   
-## Gain d'accès aux mails   
-* Ajout de S/MIME   
-Cela permet de protéger l'accès aux mails de personnes non autorisées en cryptant les messages, en authentifiant les expéditeurs, en garantissant l'intégrité des messages et en offrant une protection contre les attaques d'interception. Ces fonctionnalités renforcent la confidentialité, l'authenticité et l'intégrité des communications   
-## Les Spams   
-* Ajout de Spamassassin   
-Cela permet l'ajout d'une whitelist et d'une blacklist ce qui permet d'empêcher les spams d'atteindre une boîte mail en contrôlant les expéditeurs autorisés ou bloqués. Spamassassin utilise aussi un ensemble de règles et de critères prédéfinis pour évaluer les e-mails entrants comme l'analyse du contenu, la vérification des en-têtes, la détection de caractéristiques des spams connus et bien d'autres.  
-
 - Utiliser DMARC renforce la sécurité d'un serveur de messagerie en authentifiant les emails sortants, réduisant ainsi le risque de spam, de phishing et d'usurpation d'identité, tout en fournissant des rapports détaillés sur la délivrabilité des emails.
 
 # Tableau récapitulatif   
