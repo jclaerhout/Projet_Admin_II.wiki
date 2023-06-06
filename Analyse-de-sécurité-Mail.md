@@ -18,10 +18,10 @@ Il est possible pour une personne malveillante d'usurper l'identité de l'entrep
 # Contre-mesures possible[3]   
 ## Connexion au serveur      
 * Ajout d'un pare-feu   
-Cela permet d'avoir une barrière de sécurité entre le serveur mail et Internet. Il examine et filtre le trafic entrant, permettant ainsi de bloquer les connexions provenant d'adresses IP suspectes ou non autorisées. Cela empêche les personnes non autorisées d'accéder directement au serveur mail.   
+Cela permet d'avoir une barrière de sécurité entre le serveur mail et Internet. Il examine et filtre le trafic entrant, permettant ainsi de bloquer les connexions provenant d'adresses IP suspectes ou non autorisées. Cela empêche les personnes non autorisées d'accéder directement au serveur mail.  
 ## Gain d'accès aux mails   
-* Ajout de S/MIME   
-Cela permet de protéger l'accès aux mails de personnes non autorisées en cryptant les messages, en authentifiant les expéditeurs, en garantissant l'intégrité des messages et en offrant une protection contre les attaques d'interception. Ces fonctionnalités renforcent la confidentialité, l'authenticité et l'intégrité des communications   
+* Implémentation de TLS      
+L'implémentaion de TLS sur un serveur de messagerie sécurise les communications en chiffrant les données lors de leur transit, garantissant ainsi la confidentialité et l'intégrité des emails échangés, ce qui renforce la protection contre l'interception et la manipulation des messages.   
 ## Les Spams   
 * Ajout de Spamassassin   
 Cela permet l'ajout d'une whitelist et d'une blacklist ce qui permet d'empêcher les spams d'atteindre une boîte mail en contrôlant les expéditeurs autorisés ou bloqués. Spamassassin utilise aussi un ensemble de règles et de critères prédéfinis pour évaluer les e-mails entrants comme l'analyse du contenu, la vérification des en-têtes, la détection de caractéristiques des spams connus et bien d'autres.   
@@ -32,21 +32,57 @@ Cela permet de séparer les données sensibles, telles que les emails envoyés, 
 * Ajout de DKIM    
 Les e-mails sont authentifiés et vérifiés, ce qui permet de protéger contre le spoofing et de renforcer la confiance dans les communications par e-mail. Les destinataires peuvent s'assurer de l'origine légitime des e-mails en vérifiant la signature DKIM. Ce qui permet de limiter les risques de fraude, de phishing et d'autres attaques basées sur l'usurpation d'identité. 
 
-# Contre-mesures mises en place    
+# Contre-mesures       
 - Pour la sécurisation de notre serveur mail, nous avons décidé de le positionner en DMZ. Cela permet une meilleur communication avec l'extérieur tout en protégeant le réseau interne de menaces pouvant provenir de mail depuis l'extérieur.   
 
 - L'utilisation de TLS pour renforcer la sécurité des messages en chiffrant les connexions et en prévenant l'interception des emails. La configuration adéquate avec TLS assure la confidentialité des communications, protégeant ainsi les informations sensibles contre les attaques potentielles.   
 
 - Utiliser DKIM pour la signature de nos mails afin qu'aucune usurpation d'identité ne sois possible.        
 
+## Connexion au serveur   
+  
+## Gain d'accès aux mails   
+   
+## Les Spams   
+  
+## Stockages des mails   
+
+## Spoofing      
+
+# Contre-mesures possible[3]   
+## Connexion au serveur      
+* Ajout d'un pare-feu   
+Cela permet d'avoir une barrière de sécurité entre le serveur mail et Internet. Il examine et filtre le trafic entrant, permettant ainsi de bloquer les connexions provenant d'adresses IP suspectes ou non autorisées. Cela empêche les personnes non autorisées d'accéder directement au serveur mail.   
+## Gain d'accès aux mails   
+* Ajout de S/MIME   
+Cela permet de protéger l'accès aux mails de personnes non autorisées en cryptant les messages, en authentifiant les expéditeurs, en garantissant l'intégrité des messages et en offrant une protection contre les attaques d'interception. Ces fonctionnalités renforcent la confidentialité, l'authenticité et l'intégrité des communications   
+## Les Spams   
+* Ajout de Spamassassin   
+Cela permet l'ajout d'une whitelist et d'une blacklist ce qui permet d'empêcher les spams d'atteindre une boîte mail en contrôlant les expéditeurs autorisés ou bloqués. Spamassassin utilise aussi un ensemble de règles et de critères prédéfinis pour évaluer les e-mails entrants comme l'analyse du contenu, la vérification des en-têtes, la détection de caractéristiques des spams connus et bien d'autres.  
+
+- Utiliser DMARC renforce la sécurité d'un serveur de messagerie en authentifiant les emails sortants, réduisant ainsi le risque de spam, de phishing et d'usurpation d'identité, tout en fournissant des rapports détaillés sur la délivrabilité des emails.
+
 # Tableau récapitulatif   
 | Menaces                                            | Probabilité | Impact | Estimation du risque | Contre-mesures                                                                                                                                      |
 |----------------------------------------------------|-------------|--------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
 | Connexion au serveur                         | Élevé       | Élevé         | Élevé          |  Ajout d'un pare-feu                                    |
-| Gain d'accès aux mails                       | Moyenne     | Moyen à élevé | Élevé          |  Mise en place de S/MIME ou PGP                         |
+| Gain d'accès aux mails                       | Moyenne     | Moyen à élevé | Élevé          |  Mise en place de S/MIME ou PGP / TLS                   |
 | Les Spams                                    | Moyenne     | Moyen         | Moyen          |  Ajout d'une white/black-list pour trier les arrivées   |                
 | Stockages des mails                          | Faible      | Élevé         | Élevé          |  Mise en place d'un volume servant à stocker les e-mails|   
 | Spoofing                                     | Moyenne     | Moyen         | Élevé          |  Utilisation de SPF/DKIM                                |
+
+# Risques résiduels
+* Gain d'accès aux mails
+    - Mettre en place S/MIME ou PGP serait le plus efficace mais leurs implémentain n'est pas nécessaire dans le cadre du projet. TLS sera suffisant pour protéger l'accès aux mails dans notre cas   
+* Les Spams   
+    - La mise en place de Spamassassin serait idéal pour protéger le réseaux d'email non désiré. Mais cela n'est pas nécessaire dans le cadre de notre projet.   
+
+# Plan de maintenance   
+1. Mises à jour régulières des différents services.   
+2. Regarder les logs du serveur régulièrement.   
+3. Regarder les logs du pare-feu.   
+4. Vérification du bon fonctionnement des différents services de protection.
+
 
 # Bibliographie   
 [1] Wikipedia TCP (https://fr.wikipedia.org/wiki/Transport_Layer_Security), Date de consultation : 12/05/2023   
