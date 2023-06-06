@@ -48,7 +48,14 @@ L'implémentation conjointe de DMARC, SPF et DKIM permet de renforcer la sécuri
 | Gain d'accès aux mails                       | Moyenne     | Moyen à élevé | Élevé          |  Mise en place de S/MIME / PGP / TLS                    |
 | Les Spams                                    | Moyenne     | Moyen         | Moyen          |  Ajout d'une white/black-list pour trier les arrivées   |                
 | Stockages des mails                          | Faible      | Élevé         | Élevé          |  Mise en place d'un volume servant à stocker les e-mails|   
-| Spoofing                                     | Moyenne     | Moyen         | Élevé          |  Utilisation de SPF/DKIM                                |
+| Spoofing / Phishing                          | Moyenne     | Moyen         | Élevé          |  Utilisation de SPF/DKIM/DMARC                          |
+
+# Classement des menaces en fonction du risque   
+- Spoofing/phishing   
+- Gain d'accès aux e-mails   
+- Stockage des e-mails   
+- Connexion au serveur   
+- Spam   
 
 # Risques résiduels
 * Gain d'accès aux mails
