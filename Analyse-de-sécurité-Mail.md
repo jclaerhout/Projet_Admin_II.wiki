@@ -1,4 +1,4 @@
-# Bien à protéger[1][2]
+# Menaces et risques associés[1][2]
 
 ## Connexion au serveur   
 Notre système de courrier électronique est géré via les services Postfix et Dovecot. Cependant, l'utilisation d'un MTA tel que Postfix présente une vulnérabilité importante. Pour éviter les utilisations malveillantes du nom de domaine de notre entreprise, nous recommandons de configurer un MSA qui exige une authentification pour envoyer des e-mails. Cette mesure de sécurité permettra de protéger l'accès au MTA et de prévenir les utilisations malveillantes du nom de domaine de notre entreprise.   
