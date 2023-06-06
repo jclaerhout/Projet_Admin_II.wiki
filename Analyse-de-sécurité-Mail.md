@@ -1,3 +1,10 @@
+# Biens à protéger   
+- La confidentialité des informations   
+- L'intégrité des données   
+- L'authenticité de l'expéditeur   
+- La protection contre les logiciels malveillants   
+- Les informations de l'utilisateur   
+
 # Menaces et risques associés[1][2]
 
 ## Connexion au serveur   
