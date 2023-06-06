@@ -60,7 +60,7 @@ L'implémentation conjointe de DMARC, SPF et DKIM permet de renforcer la sécuri
 1. Mises à jour régulières des différents services.   
 2. Regarder les logs du serveur régulièrement.   
 3. Regarder les logs du pare-feu.   
-4. Vérification du bon fonctionnement des différents services de protection.
+4. Vérification régulière du bon fonctionnement des différents services de protection.
 
 
 # Bibliographie   
